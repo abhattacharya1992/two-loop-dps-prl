@@ -255,7 +255,7 @@ F_A(x)&=\frac1{x(1-x)}-2x(1-x),\label{eq:FA}\\
 \M_1^{(1)}\big|_{\rm DPS}^{HH}&=-\pi N_cm^2F_S(x)\ln\frac{p_T^2}{m^2}+\dots,&
 F_S(x)&=\frac1{x(1-x)}+2x(1-x),\label{eq:FS}\\
 \M_2^{(1)}\big|_{\rm DPS}&=m^2K_1(x),&
-K_1(x)&=\pi N_cW(x),\quad W(x)=\frac{x^4+(1-x)^4}{x(1-x)},\label{eq:K1}
+K_1(x)&=\pi N_cW(x),\quad W(x)=\frac{x^4+(1-x)^4}{x(1-x)}.\label{eq:K1}
 \end{align}
 The dots in the first two lines denote terms
 finite as $p_T\to0$. The opposite-helicity
@@ -788,6 +788,10 @@ For this pinch class, we use the soft
 function defined by the Wilson-line
 matrix element of the four daughter lines.
 
+The Feynman-gauge hard-exchange and soft-attachment
+checks at $(x,y)=(3/7,2/5)$ and $(3/5,2/5)$
+are provided in \texttt{checks/prl\_items/}.
+
 An exchange within one hard vertex is
 scaleless. An exchange between partons
 entering different vertices changes the
@@ -799,7 +803,7 @@ $T_k+T_r=T_{\bar k}+T_{\bar r}=0$,
 $T_k+T_{\bar k}=T_{p_1}$ and
 $T_r+T_{\bar r}=T_{p_2}$. Hence
 \begin{equation}
-T_k\cdot T_{\bar r}=T_{\bar k}\cdot T_r=-T_k\cdot T_{\bar k}=\tfrac12\big(C_{R_1}+C_{R_2}-C_a\big)=\tfrac12\DD ,
+T_k\cdot T_{\bar r}=T_{\bar k}\cdot T_r=-T_k\cdot T_{\bar k}=\tfrac12\big(C_{R_1}+C_{R_2}-C_a\big)=\tfrac12\DD .
 \label{eq:softcolour}
 \end{equation}
 Setting $e^{i\boldsymbol\ell\cdot\bb}=1$
@@ -1534,7 +1538,7 @@ Taking the $\ell^+$ residue restricts $\ell^->0$.
 The remaining integration gives
 \begin{equation}
 \int\frac{d\ell^+d\ell^-}{(\ell^+\ell^--\boldsymbol\ell^2+i0)(\ell^--\sigma_1+i0)(-\ell^+-\sigma_2+i0)}
-=\frac{2\pi i}{\boldsymbol\ell^2+\sigma_1\sigma_2}\Big[\ln\frac{\boldsymbol\ell^2}{\sigma_1\sigma_2}-i\pi\Big],
+=\frac{2\pi i}{\boldsymbol\ell^2+\sigma_1\sigma_2}\Big[\ln\frac{\boldsymbol\ell^2}{\sigma_1\sigma_2}-i\pi\Big].
 \label{eq:glauberint}
 \end{equation}
 The pole at $\ell^-=\sigma_1$ lies within the integration
@@ -1902,7 +1906,7 @@ colour structures:
 &\G^3\ (A_1):\ \ N^2\!:\ \tfrac83\pi F_S;\qquad
 \G^2\ (A_1):\ \ N^2\!:\ \tfrac{44}3\pi F_S,\quad Nn_f\!:\ -\tfrac83\pi F_S;\\
 &\G^2\ (A_2):\ \ N^2\!:\ -4\pi W;\qquad
-\G\ (A_2):\ \ N^2\!:\ -\tfrac{32}3\pi W,\quad Nn_f\!:\ \tfrac83\pi W,
+\G\ (A_2):\ \ N^2\!:\ -\tfrac{32}3\pi W,\quad Nn_f\!:\ \tfrac83\pi W.
 \end{aligned}
 \label{eq:colourpred}
 \end{equation}
@@ -1963,7 +1967,7 @@ $L=\ln(m_H^2/\mu_R^2)$ yields
 \M^{(2)}=\M^{(2)}\big|_{L=0}
 -\big[3\beta_0\M^{(1)}\big|_{L=0}
 +\varrho\,\M^{(0)}\big]L
-+3\beta_0^2\M^{(0)}L^2,
++3\beta_0^2\M^{(0)}L^2.
 \label{eq:Ldep}
 \end{equation}
 %
@@ -2476,9 +2480,11 @@ Sec.~\ref{sec:K1complete}.
 $gg\to ZZ$ DPS logarithms in the $\Delta J_z=0$ component.
 Lines are the predictions of Eq.~(\Lref{eq:rg}); symbols are
 coefficients extracted from the complete amplitudes at the
-three fitted velocities. The ratio is $c_j/C_1$, with
-$c_j=2f_j$ for each colour component: the factor two converts
-the published $\alpha_s/(2\pi)$ convention to $a_s=\alpha_s/(4\pi)$.}
+three fitted velocities. The plotted ratio is $c_j/C_1$.
+Writing the published $\alpha_s/(2\pi)$ coefficients as
+$c_1$ (one loop) and $f_j$ (two loops), conversion to
+$a_s=\alpha_s/(4\pi)$ gives $C_1=2c_1$ and $c_j=4f_j$,
+hence $c_j/C_1=2f_j/c_1$.}
 \label{fig:zz_prediction}
 \end{figure}
 
@@ -2688,7 +2694,7 @@ finite remainders differ from the
 minimally subtracted amplitudes by
 $-[2I^{(1)}]_{\epsilon^0}\M^{(1)}$, with
 \begin{equation}
-[2I^{(1)}]_{\epsilon^0}=-C_AL_s^2+C_A\zeta_2-\beta_0L_s,\qquad L_s=\ln\frac{\mu^2}{s}+i\pi,
+[2I^{(1)}]_{\epsilon^0}=-C_AL_s^2+C_A\zeta_2-\beta_0L_s,\qquad L_s=\ln\frac{\mu^2}{s}+i\pi.
 \label{eq:I1finite}
 \end{equation}
 At $\mu^2=s$, this coefficient is
@@ -3334,7 +3340,7 @@ in Sec.~\ref{sec:zz}.
 \includegraphics[width=0.91\textwidth]{figures/fit_windows.pdf}
 \caption{Dependence of the extracted leading logarithmic
 coefficients on the fit window and the degree of the
-power correction in $gg\to HH$ and $gg\to ZZ$.
+power correction in $gg\to HH$ and $gg\to ZZ$ at $\beta=1/2$.
 The plotted deviations are relative to the analytic
 predictions; the fit windows contain the retained
 amplitude points.}
@@ -3723,7 +3729,7 @@ At $x=1/2$, explicit four-dimensional
 metric traces reproduce this conversion
 to $\nFourFDH$ for each tensor structure
 through the required orders in $\epsilon$.
-The total parton self-energy contribution
+The combined self-energy bracket in Eq.~(\ref{eq:sigma})
 reduces to $-2C_A$, and $\beta_0=0$.
 
 The two incoming splittings have independent
@@ -3800,7 +3806,7 @@ $\mathcal E=A_6/A_6^{\rm BDS\mbox{-}like}$
 includes a subtraction
 $-\hat M_6/2$ at one loop.
 The combination
-$\hat M_6=M_6^{(1)}+Y$
+$\hat M_6=2M_6^{(1)}+Y$
 depends only on two-particle invariants~\cite{Dixon:2016epj}.
 Combining the one-loop box representation~\cite{Bern:1994zx} with $Y$ gives
 \begin{equation}
@@ -3824,13 +3830,15 @@ to $\mathcal E$, normalised to the
 lowest-order DPS term
 $a\widetilde{\mathcal K}_0$, is
 \begin{equation}
-h_1+h_2-\tfrac12\hat M_6+\frac{\widetilde{\mathcal K}^{(1)}}{\widetilde{\mathcal K}_0},
+h_1+h_2-\tfrac12\hat M_6+\frac{\widetilde{\mathcal K}^{(1)}}{2C_A\widetilde{\mathcal K}_0},
 \label{eq:e2}
 \end{equation}
 where $h_1,h_2$ are the one-loop
 hard corrections. The kernel is
 evaluated at $\mu_b$, with
-$a=2C_Aa_s$.
+$a=2C_Aa_s$. The factor $1/(2C_A)$ converts
+the kernel correction defined in the $a_s$
+expansion to the planar coupling $a$.
 
 \paragraph{Pole cancellation and finite matching: }
 The double poles cancel between the

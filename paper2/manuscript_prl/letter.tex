@@ -170,9 +170,11 @@ the DPS pinch, retaining the leading power in
 $\lambda=p_T/\sqrt{s}$ at fixed momentum fractions
 away from the endpoints. Hard corrections confined
 to either fusion subprocess enter $\mathcal H_i$.
-The factorised description assumes the cancellation
-of leading hard exchanges between the subprocesses
-and the eikonal reduction of soft attachments.
+Hard exchanges between the subprocesses give analytic
+single-scattering contributions; soft attachments at effective vertices
+reduce to eikonal couplings at the tested momenta in Feynman gauge,
+using Ward identities for the longitudinal part and an exact
+evaluation of the transverse remainder~\cite{SM}.
 We calculate the collinear, soft, Glauber and ultrasoft
 contributions to the kernel and test the resulting
 description against complete two-loop amplitudes
@@ -282,7 +284,7 @@ on the helicities~\cite{Gaunt:2011xd,SM}.
 
 
 \textit{Boundary term and phase:}
-The potential $X^2$ contribution (Eq.~(\ref{eq:kernel})) comes from ultrasoft exchange. An ultrasoft gluon cannot resolve the transverse separation of the
+The potential $X^2$ contribution [Eq.~(\ref{eq:kernel})] comes from ultrasoft exchange. An ultrasoft gluon cannot resolve the transverse separation of the
 two hard vertices and couples to the combined colour charge of each
 splitting.
 %The regulated sum must therefore include attachments to both daughters and their parent. In the static limit, the exchange between the parents cancels the corresponding exchange between the daughters when the same rapidity regulator is used throughout.
@@ -309,7 +311,7 @@ Eq.~(\ref{eq:kernel}), with $\operatorname{Im}X=-\pi$.
 The imaginary part of the bare kernel is therefore
 \begin{equation}
 i\,{\rm Im}\,\frac{\Kt^{(1)}_{\rm bare}}{\Kt_0}
-=2\pi i\DD\Big[\frac1\epsilon+X_\mu\Big]+O(\epsilon),
+=2\pi i\DD\Big[\frac1\epsilon+X_\mu\Big]+O(\epsilon).
 \label{eq:imK}
 \end{equation}
 The $1/\epsilon$ pole is accounted for by the IR subtraction
@@ -399,7 +401,9 @@ $\beta=\scanBetas$, relative to the nonzero predictions
 for $gg\to HH$ and $gg\to AA$, and in units of $C_1$
 or $K$ for $gg\to ZZ$.
 The second row gives the largest changes upon shifting
-the fit window, with the same normalisations as the first row.
+the fit window: for $gg\to HH$ the shifts are normalised to
+the $N_c^2$ coefficient of each logarithmic power; for
+$gg\to AA$ and $gg\to ZZ$ the first-row normalisations apply.
 The remaining rows give the absolute deviations of $r_0$
 from Eqs.~(\ref{eq:r0g}) and~(\ref{eq:r0q}) at the
 fitted velocities, at additional velocities
@@ -451,7 +455,7 @@ We obtain
 r_0^{g\to gg}&=C_A\Big[\tfrac{134}9-5\zeta_2-4\ln x\ln(1-x)\Big]-\tfrac{40}9T_Fn_f\notag\\
 &\quad+\frac{2(C_A-2T_Fn_f)}{3F_\nu(x)},\label{eq:r0g}\\
 r_0^{g\to q\bar q}&=C_F\Big[12-6\zeta_2+2\ln^2\tfrac{x}{1-x}\Big]\notag\\
-&\quad+C_A\Big[2+\zeta_2-2\ln^2x-2\ln^2(1-x)\Big],\label{eq:r0q}
+&\quad+C_A\Big[2+\zeta_2-2\ln^2x-2\ln^2(1-x)\Big].\label{eq:r0q}
 \end{align}
 Here $x$ is the splitting momentum fraction and $F_\nu$
 the helicity overlap ($F_0$ or $F_2$).
@@ -645,7 +649,6 @@ The additional $gg\to V_1^*V_2^*$ scan records and precision checks are in \text
 Re-evaluation from the original published two-loop amplitudes requires
 the external inputs identified in the repository README.
 
-\input{sm_nocite.tex}
 \bibliography{references,sm}
 
 \section*{End Matter}\phantomsection\label{sec:endmatter}
@@ -784,4 +787,5 @@ The phase cancels for incoming--outgoing pairs
 
 %\input{tables/table_threeloop_letter.tex}
 
+\input{sm_nocite.tex}
 \end{document}
