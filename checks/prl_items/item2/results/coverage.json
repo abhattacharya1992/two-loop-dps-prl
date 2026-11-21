@@ -1,0 +1,1334 @@
+{
+ "diagram classes used": {
+  "H1->H2": 1,
+  "H1->T1": 2,
+  "H1->T2": 1,
+  "H1->k": 2,
+  "H1->kb": 2,
+  "H1->r": 2,
+  "H1->rb": 2,
+  "H2->H1": 1,
+  "H2->T1": 1,
+  "H2->T2": 2,
+  "H2->k": 2,
+  "H2->kb": 2,
+  "H2->r": 2,
+  "H2->rb": 2,
+  "T1->H1": 2,
+  "T1->H2": 1,
+  "T1->T2": 1,
+  "T1->k": 1,
+  "T1->kb": 1,
+  "T1->r": 1,
+  "T1->rb": 1,
+  "T2->H1": 1,
+  "T2->H2": 2,
+  "T2->T1": 1,
+  "T2->k": 1,
+  "T2->kb": 1,
+  "T2->r": 1,
+  "T2->rb": 1,
+  "a1->H1": 2,
+  "a1->H2": 2,
+  "a1->T1": 1,
+  "a1->T2": 1,
+  "a2->H1": 2,
+  "a2->H2": 2,
+  "a2->T1": 1,
+  "a2->T2": 1,
+  "k->H1": 2,
+  "k->H2": 2,
+  "k->T1": 1,
+  "k->T2": 1,
+  "kb->H1": 2,
+  "kb->H2": 2,
+  "kb->T1": 1,
+  "kb->T2": 1,
+  "leg1->H1": 2,
+  "leg1->H2": 2,
+  "leg1->T1": 1,
+  "leg1->T2": 1,
+  "leg2->H1": 2,
+  "leg2->H2": 2,
+  "leg2->T1": 1,
+  "leg2->T2": 1,
+  "r->H1": 2,
+  "r->H2": 2,
+  "r->T1": 1,
+  "r->T2": 1,
+  "rb->H1": 2,
+  "rb->H2": 2,
+  "rb->T1": 1,
+  "rb->T2": 1
+ },
+ "failures": [],
+ "graphs": [
+  "k|k",
+  "k|kb",
+  "k|r",
+  "k|rb",
+  "k|leg1",
+  "k|leg2",
+  "k|a1",
+  "k|a2",
+  "k|H1",
+  "k|H2",
+  "kb|kb",
+  "kb|r",
+  "kb|rb",
+  "kb|leg1",
+  "kb|leg2",
+  "kb|a1",
+  "kb|a2",
+  "kb|H1",
+  "kb|H2",
+  "r|r",
+  "r|rb",
+  "r|leg1",
+  "r|leg2",
+  "r|a1",
+  "r|a2",
+  "r|H1",
+  "r|H2",
+  "rb|rb",
+  "rb|leg1",
+  "rb|leg2",
+  "rb|a1",
+  "rb|a2",
+  "rb|H1",
+  "rb|H2",
+  "leg1|leg2",
+  "leg1|a1",
+  "leg1|a2",
+  "leg1|H1",
+  "leg1|H2",
+  "leg2|a1",
+  "leg2|a2",
+  "leg2|H1",
+  "leg2|H2",
+  "a1|a2",
+  "a1|H1",
+  "a1|H2",
+  "a2|H1",
+  "a2|H2",
+  "H1|H2",
+  "T1|H1",
+  "T2|H2",
+  "T1|T2",
+  "T1|H2",
+  "H1|T2"
+ ],
+ "graphs with such surfaces": [
+  "H1|H2",
+  "H1|T2",
+  "T1|H1",
+  "T1|H2",
+  "T1|T2",
+  "T2|H2",
+  "a1|H1",
+  "a1|H2",
+  "a2|H1",
+  "a2|H2",
+  "kb|H1",
+  "kb|H2",
+  "kb|a2",
+  "kb|leg2",
+  "kb|r",
+  "kb|rb",
+  "k|H1",
+  "k|H2",
+  "k|a2",
+  "k|leg2",
+  "k|r",
+  "k|rb",
+  "leg1|H1",
+  "leg1|H2",
+  "leg2|H1",
+  "leg2|H2",
+  "rb|H1",
+  "rb|H2",
+  "rb|a1",
+  "rb|leg1",
+  "r|H1",
+  "r|H2",
+  "r|a1",
+  "r|leg1"
+ ],
+ "rows": [
+  {
+   "diagram (src->dst)": [
+    "k->T1",
+    "T1->k"
+   ],
+   "graph": "k|r",
+   "labels": {
+    "ell": "1+",
+    "k_1": "1+",
+    "k_2": "S",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "H",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k_2",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "r->T1",
+    "T1->r"
+   ],
+   "graph": "k|r",
+   "labels": {
+    "ell": "2-",
+    "k_1": "1+",
+    "k_2": "H",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "S",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r_2",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg1->T2"
+   ],
+   "graph": "k|rb",
+   "labels": {
+    "ell": "1+",
+    "k_1": "1+",
+    "k_2": "1+",
+    "kb": "S",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg2->T1"
+   ],
+   "graph": "k|rb",
+   "labels": {
+    "ell": "2-",
+    "k_1": "1+",
+    "k_2": "H",
+    "kb": "1+",
+    "r": "S",
+    "rb_1": "2+",
+    "rb_2": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "T1->rb",
+    "rb->T1"
+   ],
+   "graph": "k|leg2",
+   "labels": {
+    "ell": "2-",
+    "k_1": "1+",
+    "k_2": "H",
+    "kb": "1+",
+    "leg2_in": "2+",
+    "r": "S",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a2->T1"
+   ],
+   "graph": "k|a2",
+   "labels": {
+    "ell": "2-",
+    "k_1": "1+",
+    "k_2": "H",
+    "kb": "1+",
+    "r": "S",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "k->H1",
+    "H1->k"
+   ],
+   "graph": "k|H1",
+   "labels": {
+    "ell": "1+",
+    "k_1": "1+",
+    "k_2": "S",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k_2",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "k->H1",
+    "H1->k"
+   ],
+   "graph": "k|H1",
+   "labels": {
+    "ell": "S",
+    "k_1": "1+",
+    "k_2": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg1->H2"
+   ],
+   "graph": "k|H2",
+   "labels": {
+    "ell": "1+",
+    "k_1": "1+",
+    "k_2": "1+",
+    "kb": "S",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "k->H2",
+    "H2->k"
+   ],
+   "graph": "k|H2",
+   "labels": {
+    "ell": "S",
+    "k_1": "1+",
+    "k_2": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg1->T1"
+   ],
+   "graph": "kb|r",
+   "labels": {
+    "ell": "1+",
+    "k": "S",
+    "kb_1": "1+",
+    "kb_2": "1+",
+    "r_1": "2+",
+    "r_2": "H",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg2->T2"
+   ],
+   "graph": "kb|r",
+   "labels": {
+    "ell": "2-",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "H",
+    "r_1": "2+",
+    "r_2": "2+",
+    "rb": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "kb->T2",
+    "T2->kb"
+   ],
+   "graph": "kb|rb",
+   "labels": {
+    "ell": "1+",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "S",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb_2",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "rb->T2",
+    "T2->rb"
+   ],
+   "graph": "kb|rb",
+   "labels": {
+    "ell": "2-",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "H",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb_2",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "r->T2",
+    "T2->r"
+   ],
+   "graph": "kb|leg2",
+   "labels": {
+    "ell": "2-",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "H",
+    "leg2_in": "2+",
+    "r": "2+",
+    "rb": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a2->T2"
+   ],
+   "graph": "kb|a2",
+   "labels": {
+    "ell": "2-",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "H",
+    "r": "2+",
+    "rb": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg1->H1"
+   ],
+   "graph": "kb|H1",
+   "labels": {
+    "ell": "1+",
+    "k": "S",
+    "kb_1": "1+",
+    "kb_2": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->kb",
+    "kb->H1"
+   ],
+   "graph": "kb|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "kb->H2",
+    "H2->kb"
+   ],
+   "graph": "kb|H2",
+   "labels": {
+    "ell": "1+",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "S",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb_2",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "kb->H2",
+    "H2->kb"
+   ],
+   "graph": "kb|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb_1": "1+",
+    "kb_2": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "T1->kb",
+    "kb->T1"
+   ],
+   "graph": "r|leg1",
+   "labels": {
+    "ell": "1-",
+    "k": "S",
+    "kb": "1+",
+    "leg1_in": "1+",
+    "r_1": "2+",
+    "r_2": "H",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a1->T1"
+   ],
+   "graph": "r|a1",
+   "labels": {
+    "ell": "1-",
+    "k": "S",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "H",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "r->H1",
+    "H1->r"
+   ],
+   "graph": "r|H1",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "S",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r_2",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "r->H1",
+    "H1->r"
+   ],
+   "graph": "r|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg2->H2"
+   ],
+   "graph": "r|H2",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "2+",
+    "rb": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "r->H2",
+    "H2->r"
+   ],
+   "graph": "r|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "k->T2",
+    "T2->k"
+   ],
+   "graph": "rb|leg1",
+   "labels": {
+    "ell": "1-",
+    "k": "1+",
+    "kb": "S",
+    "leg1_in": "1+",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a1->T2"
+   ],
+   "graph": "rb|a1",
+   "labels": {
+    "ell": "1-",
+    "k": "1+",
+    "kb": "S",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg2->H1"
+   ],
+   "graph": "rb|H1",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "r": "S",
+    "rb_1": "2+",
+    "rb_2": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->rb",
+    "rb->H1"
+   ],
+   "graph": "rb|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "rb->H2",
+    "H2->rb"
+   ],
+   "graph": "rb|H2",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb_2",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "rb->H2",
+    "H2->rb"
+   ],
+   "graph": "rb|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb_1": "2+",
+    "rb_2": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->kb",
+    "kb->H1"
+   ],
+   "graph": "leg1|H1",
+   "labels": {
+    "ell": "1+",
+    "k": "S",
+    "kb": "1+",
+    "leg1_in": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg1->H1"
+   ],
+   "graph": "leg1|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "leg1_in": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "k->H2",
+    "H2->k"
+   ],
+   "graph": "leg1|H2",
+   "labels": {
+    "ell": "1+",
+    "k": "1+",
+    "kb": "S",
+    "leg1_in": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg1->H2"
+   ],
+   "graph": "leg1|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "leg1_in": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->rb",
+    "rb->H1"
+   ],
+   "graph": "leg2|H1",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "leg2_in": "2+",
+    "r": "S",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg2->H1"
+   ],
+   "graph": "leg2|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "leg2_in": "2+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "r->H2",
+    "H2->r"
+   ],
+   "graph": "leg2|H2",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "leg2_in": "2+",
+    "r": "2+",
+    "rb": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "leg2->H2"
+   ],
+   "graph": "leg2|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "leg2_in": "2+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a1->H1"
+   ],
+   "graph": "a1|H1",
+   "labels": {
+    "ell": "1+",
+    "k": "S",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "k",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a1->H1"
+   ],
+   "graph": "a1|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a1->H2"
+   ],
+   "graph": "a1|H2",
+   "labels": {
+    "ell": "1+",
+    "k": "1+",
+    "kb": "S",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "kb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a1->H2"
+   ],
+   "graph": "a1|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a2->H1"
+   ],
+   "graph": "a2|H1",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "r": "S",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "r",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a2->H1"
+   ],
+   "graph": "a2|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a2->H2"
+   ],
+   "graph": "a2|H2",
+   "labels": {
+    "ell": "2+",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "rb",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "a2->H2"
+   ],
+   "graph": "a2|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->H2",
+    "H2->H1"
+   ],
+   "graph": "H1|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ],
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->T1",
+    "T1->H1"
+   ],
+   "graph": "T1|H1",
+   "labels": {
+    "ell": "H",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip1": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "tip1",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->T1",
+    "T1->H1"
+   ],
+   "graph": "T1|H1",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip1": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H2->T2",
+    "T2->H2"
+   ],
+   "graph": "T2|H2",
+   "labels": {
+    "ell": "H",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip2": "S"
+   },
+   "soft line at the effective vertex": [
+    [
+     "tip2",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H2->T2",
+    "T2->H2"
+   ],
+   "graph": "T2|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "T1->T2",
+    "T2->T1"
+   ],
+   "graph": "T1|T2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip1": "H",
+    "tip2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ],
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "T1->H2",
+    "H2->T1"
+   ],
+   "graph": "T1|H2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip1": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ],
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  },
+  {
+   "diagram (src->dst)": [
+    "H1->T2",
+    "T2->H1"
+   ],
+   "graph": "H1|T2",
+   "labels": {
+    "ell": "S",
+    "k": "1+",
+    "kb": "1+",
+    "r": "2+",
+    "rb": "2+",
+    "tip2": "H"
+   },
+   "soft line at the effective vertex": [
+    [
+     "ell",
+     "H1"
+    ],
+    [
+     "ell",
+     "H2"
+    ]
+   ]
+  }
+ ],
+ "sha256": "32a3efbfa42521a0ad4d2d4077584108c1a904d4e23c19e9bf634644462112a1",
+ "surfaces": 56,
+ "what": "DPS-type pinch surfaces of the 54 graphs with a soft line at an effective vertex, matched to diagrams.Diagram"
+}

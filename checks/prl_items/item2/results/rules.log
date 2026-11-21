@@ -1,0 +1,15 @@
+su(2) dimension 3 antisymmetric and Jacobi: True
+so(5) dimension 10 antisymmetric and Jacobi: True
+vertices derived from the Lagrangian and equal to the closed forms: {('QCD ggg', 'su(2)'): 3, ('QCD gggg', 'su(2)'): 3, ('H gg', 'su(2)'): 3, ('H ggg', 'su(2)'): 3, ('A gg', 'su(2)'): 3, ('A ggg', 'su(2)'): 3, ('A gggg = 0', 'su(2)'): 3, ('QCD ggg', 'so(5)'): 3, ('QCD gggg', 'so(5)'): 3, ('H gg', 'so(5)'): 3, ('H ggg', 'so(5)'): 3, ('A gg', 'so(5)'): 3, ('A ggg', 'so(5)'): 3, ('A gggg = 0', 'so(5)'): 3}
+  W1 transverse: 8 exact checks passed
+  W2 effective vertex: 8 exact checks passed
+  W2 cyclic: 8 exact checks passed
+  W3 QCD vertex: 4 exact checks passed
+  W4 Pi D V2 = V2: 48 exact checks passed
+  W8 splitting: 4 exact checks passed
+  W5 soft: 96 exact checks passed
+  W5 soft, written out: 24 exact checks passed
+  W6 collinear k: 96 exact checks passed
+  W6 collinear r: 96 exact checks passed
+  W7 double: 96 exact checks passed
+  W9 eikonal far end: 16 exact checks passed

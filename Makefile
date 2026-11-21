@@ -59,6 +59,7 @@ reproduce: test derivation-tests archive-check
 
 pinch-checks:
 	$(MAKE) -C checks/pinch_regions check PY="$(PY)"
+	$(MAKE) -C checks/prl_items test PY="$(PY)"
 
 manuscript-tests:
 	$(MAKE) -C paper2/manuscript_prl all PY="$(PY)"

@@ -1,0 +1,21 @@
+  DPS-type pinch: 17520
+  DPS-type pinch, K = dps, L hard: 48
+  DPS-type pinch, K = dps, L hard, q in a non-hard denominator at leading power: 48
+  DPS-type pinch, K = dps, L not hard: 10020
+  DPS-type pinch, K = dps, L not hard, q in a non-hard denominator at leading power: 6800
+  DPS-type pinch, K = dps_hc, L hard: 48
+  DPS-type pinch, K = dps_hc, L not hard: 7404
+  bridge: a hard line off the path with n.p = 0 at t = 0: 116
+  bridge: a line of the path with n.p = 0 at t = 0: 140
+  bridge: control no non-hard line: 12116
+  bridge: control rejected: 95908
+  bridge: n.p of a line of the path of order t^2: 280
+  on a pinch surface: 59700
+  on a pinch surface, with bridge: 42180
+  on a pinch surface, without bridge: 17520
+  regions: 136152
+  with bridge: 108024
+  without bridge: 28128
+distinct hard paths 140 | numerator checks 1436 | max degree 8
+hard lines off the path with n.p = 0 at t = 0 in 116 bridge regions
+sha256 33450f1702fba40a509208fc9685a4bdaade89f50954426977e5cb3ec49ab585 seconds 298.5

@@ -18,7 +18,7 @@ Sign witnesses are constructive and rational. Local saddle powers use `(A D-B C)
 
 ## Provenance
 
-The input enumeration originates from an exploratory momentum-space survey separate from this release. Its full scan programs are not distributed here, so the released scalar checks are independently reproducible *conditional on the supplied virtuality vectors*, but the original momentum-space selection is not independently regenerated. The graph routing is adapted from BSD-3-Clause source code.
+The input enumeration originates from an exploratory momentum-space survey separate from this release. The companion momentum-space scan programs and stored pinch labellings are released in `../pinch_scan/` and checked in `../prl_items/`. The scalar package's original virtuality vectors remain supplied inputs: this release does not provide a bit-for-bit regeneration of `vectors.json.xz` from the full historical survey. The graph routing is adapted from BSD-3-Clause source code.
 
 `vectors.json.xz` is a pinned compact transcription of the supplied virtuality records. Its source replay file SHA256 is `41c4747fba61fbb274ab89c7cfce00f973eb2483cf3512f290ce26d05780d207`. The JSON records its schema, graph/mode dictionaries, source commit and label warning; the compressed-byte SHA256 is enforced by the checker. The historical surface labels are *input*, not a region-by-region classification independently derived by this package. Alternate loop routings are not regenerated from the original momentum-space survey.
 

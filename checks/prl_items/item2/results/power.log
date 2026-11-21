@@ -1,0 +1,7 @@
+# Archive annotation, not the unmodified stdout of `make power`.
+# Historical calculation time is quoted below; the following checks were run with `--reverify`.
+run_power.py results/power.json 2: 80 configurations computed in 5375.1 s on 2 cores; failures below from run_power.py --reverify
+80 configurations (reverified); 0 failures
+  covariant xi=3 | soft : A H1->H2, A H1->T2, A H1->kb, A H1->rb, A H2->H1, A H2->T1, A H2->k, A H2->r, A T1->H2, A T1->T2, A T1->kb, A T1->rb, A T2->H1, A T2->T1, A T2->k, A T2->r, A k->H2, A k->T2, A kb->H1, A kb->T1, A leg1->H1, A leg2->H1, A r->H2, A r->T2, A rb->H1, A rb->T1, H H1->H2, H H1->T2, H H1->kb, H H1->rb, H H2->H1, H H2->T1, H H2->k, H H2->r, H T1->H2, H T1->T2, H T1->kb, H T1->rb, H T2->H1, H T2->T1, H T2->k, H T2->r, H k->H2, H k->T2, H kb->H1, H kb->T1, H leg1->H1, H leg1->T1, H leg2->H1, H leg2->T1, H r->H2, H r->T2, H rb->H1, H rb->T1
+  feynman | soft : A H1->H2, A H1->kb, A H1->rb, A H2->H1, A H2->k, A H2->r, A k->H2, A kb->H1, A r->H2, A rb->H1, H H1->H2, H H1->kb, H H1->rb, H H2->H1, H H2->k, H H2->r, H T1->kb, H T1->rb, H T2->k, H T2->r, H k->H2, H k->T2, H kb->H1, H kb->T1, H r->H2, H r->T2, H rb->H1, H rb->T1
+sha256 f33bf0cb66ea45b0ee7579873ff577b3a95511efb1429d37a56b332972101136

@@ -1,0 +1,4 @@
+54 graphs; 212633 labellings tested; 4690 pinch labellings; 4702 saturated (4117 with bridge, 585 without)
+distinct surfaces 1254: with bridge 1122, without 132
+raw versus saturated: {'raw labelling bridge=True, saturated bridge=True': 4117, 'raw labelling bridge=False, saturated bridge=False': 585}
+sha256 6f409b97513671395da71a1237401fb32c78dfa0f634fc1591d5fd045b2deb8b seconds 110.6

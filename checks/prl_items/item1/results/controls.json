@@ -1,0 +1,74 @@
+{
+ "controls": {
+  "collinear_routing": {
+   "lines": {
+    "ell": "H",
+    "k": "H",
+    "kb": "H",
+    "r": "2+",
+    "rb": "2+"
+   },
+   "r: valuation in t, leading coefficient depends on q": [
+    4,
+    true
+   ],
+   "region": "H1|H2/0/dps/hard/1,1,1",
+   "route through hard lines": [
+    "ell:-1"
+   ],
+   "shift": [
+    0,
+    1
+   ],
+   "stored routing (p3 through r)": "fails: non-hard line r carries p3"
+  },
+  "dps_region": {
+   "cut": [
+    "k_1",
+    "r_1"
+   ],
+   "cut lines carrying p3": {
+    "r_1": {
+     "its degree in s": 2,
+     "leading coefficient depends on q": true,
+     "valuation in t": 4
+    }
+   },
+   "flux in nine routings": [
+    1
+   ],
+   "kind": "DPS",
+   "lines": {
+    "ell": "H",
+    "k_1": "1+",
+    "k_2": "H",
+    "kb": "1+",
+    "r_1": "2+",
+    "r_2": "H",
+    "rb": "2+"
+   },
+   "region": "k|r/0/dps/hard/-1,-1,-1",
+   "route through hard lines": "fails: no path of hard lines from H2 to H1",
+   "routing test on the stored routing": "fails: non-hard line r_1 carries p3"
+  },
+  "fake_bridge": {
+   "momentum test": "fails: hard line k_1: squared momentum vanishes or depends on q at t = 0",
+   "path": [
+    "kb:-1",
+    "k_1:+1",
+    "k_2:+1"
+   ],
+   "region": "k|r/0/dps/hard/-1,-1,-1",
+   "relabelled": [
+    "k_1",
+    "kb"
+   ]
+  },
+  "not_polynomial": {
+   "finite difference of order 7 of 1/p^2": "nonzero",
+   "line": "ell",
+   "p^2 at t=0": "(1075970909294770237963383643/99147992618150490380880000)t^0s^0"
+  }
+ },
+ "sha256": "8c506f8c945da3497a3880c24d576b56573d73f3377efefddfd54fc153f2e24d"
+}

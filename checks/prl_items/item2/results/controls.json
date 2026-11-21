@@ -1,0 +1,39 @@
+{
+ "controls": {
+  "no_contact": {
+   "W5": "fails"
+  },
+  "no_tip": {
+   "W5": "holds (as it must)",
+   "W6": "fails",
+   "W7": "fails"
+  },
+  "symmetric_colour": {
+   "W5": "fails"
+  },
+  "two_loop_no_contact": {
+   "P(sum - eik) without the contact": {
+    "0": "0",
+    "2": "1"
+   }
+  },
+  "two_loop_wrong_A3": {
+   "P(sum - eik) with -V3A": {
+    "0": "0",
+    "2": "1"
+   }
+  },
+  "wrong_colour_contact": {
+   "W5": "fails"
+  },
+  "wrong_lorentz_contact": {
+   "W2": "fails",
+   "W5": "fails"
+  },
+  "wrong_sign_A3": {
+   "W2": "fails",
+   "W5": "fails"
+  }
+ },
+ "sha256": "6864e92894083b48d83a83119d16fa3156387b4cd1505a81ee0190e21b06666f"
+}

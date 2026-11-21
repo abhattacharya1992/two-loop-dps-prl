@@ -1,0 +1,20 @@
+{
+ "Clifford algebra": true,
+ "checks": {
+  "off shell": 36,
+  "on shell": 36
+ },
+ "controls": {
+  "contact term": "fails",
+  "octet colour": "fails",
+  "wrong propagator sign": "fails"
+ },
+ "failures": [],
+ "seeds": [
+  11,
+  12,
+  13
+ ],
+ "sha256": "a55c9bf75b1e427522f4d001b70cbff57414d5877333d1db76e922d1e2af8fed",
+ "what": "ZZ: tree-level Ward identity of a soft gluon at the Z vertex (quark lines k, r), exact"
+}
