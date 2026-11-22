@@ -210,9 +210,8 @@ def hh_figure():
 def zz_prediction_figure():
     """Predicted leading two-loop ZZ coefficients and fits at three velocities.
 
-    The plotted c_j/C_1 equals 2*f_j/c1_source from the input's
-    alpha_s/(2*pi) convention, since c_j=4*f_j and C_1=2*c1_source
-    in the a_s=alpha_s/(4*pi) convention.
+    The plotted c_j/C_1 equals 2*f_j/C_1 from the input's alpha_s/(2*pi)
+    convention, since the common amplitude expansion uses a_s=alpha_s/(4*pi).
     """
     data=load('zz'); pred=zz_predictions()
     betas=betas_of(data['betas'])
@@ -239,7 +238,7 @@ def zz_prediction_figure():
     frame(ax)
     ax.set_xlim(.18,.74)
     ax.set_xlabel(r'$\beta$')
-    ax.set_ylabel(r'$c_j/C_1$')   # ratio = 2*f_j/c1_source; c_j=4*f_j and C_1=2*c1_source
+    ax.set_ylabel(r'$c_j/C_1$')   # c_j = 2 f_j, converting published alpha_s/(2pi) to a_s
     ax.legend(fontsize=7,loc='lower left',ncol=2,handletextpad=.3,columnspacing=.85)
     fig.tight_layout(pad=.6)
     save(fig,'zz_prediction')

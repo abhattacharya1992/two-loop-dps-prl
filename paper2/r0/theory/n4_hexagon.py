@@ -3,16 +3,15 @@ at its own scale in the self-crossing limit of the six-gluon amplitude of Dixon 
 two-loop single logarithm as kappa_1 = zeta_2).
 
 The singular terms of E = A_6/A_6^{BDS-like} (DE eq. (2.12)) in b space, at two loops and in units of the one-loop DPS
-term a K_0(b):  E^(2)/(a K_0) = h_1 + h_2 - M6hat/2 + K^(1)/(2 C_A K_0),  with
+term a K_0(b):  E^(2)/(a K_0) = h_1 + h_2 - M6hat/2 + K^(1)/K_0,  with
     h_k = M_4^(1)(s_k, t_k) = -(1/eps^2)[(mu^2/-s_k)^eps + (mu^2/-t_k)^eps] + ln^2(s_k/t_k)/2 + 4 zeta_2   (BDS normalisation,
           a = g^2 N_c/(8 pi^2) (4 pi e^-gamma)^eps, FDH scheme), the one-loop four-gluon amplitudes of the two hard
           2 -> 2 subprocesses, with their adjacent invariants in the planar ordering (6',1,2,3') and (3'',4,5,6''),
-    M6hat = 2 M_6^{1-loop} + Y = sum_i [-(1/eps^2)(mu^2/S_i)^eps] + Q(ln S_i) + 9 zeta_2,  S_i = -s_{i,i+1},
+    M6hat = 2 (M_6^{1-loop} + Y) = sum_i [-(1/eps^2)(mu^2/S_i)^eps] + Q(ln S_i) + 9 zeta_2,  S_i = -s_{i,i+1},
           Q = (1/2) sum_i l_i^2 - sum_i l_i l_{i+1} + (1/2) sum_i l_i l_{i+3}  (bdslike_check.py: from the one-mass and
           two-mass-easy box functions of the one-loop MHV amplitude and Y = sum Li_2(1-u_i) + (1/2) sum ln^2 u_i, the
           three-particle invariants cancel; the BDS-like normalisation depends on two-particle invariants only),
-    K^(1)/K_0 = C_A [2/eps^2 + 2 L_*/eps + r_0/C_A]; with a = 2 C_A a_s, the contribution is
-           a K^(1)/(2 C_A K_0) = a [1/eps^2 + L_*/eps + r_0/(2 C_A)] at mu = mu_b, L_* = -X,
+    K^(1)/K_0 = a_s C_A [2/eps^2 + 2 L_*/eps + r_0/C_A] = a [1/eps^2 + L_*/eps + r_0/(2 C_A)] at mu = mu_b, L_* = -X,
           r_0 = r_0^{N=4}(x1, x2) from the regions (combine_n4.py).
 In 3 -> 3 kinematics (DE: particles 1, 3, 5 incoming) every invariant above is negative, so everything is real and
 X = ln(|Q_*^2| b^2/b_0^2).  The self-crossing kinematics (DE eqs. (2.17)-(2.22)): s_12 = (1-x)(1-y) s, s_45 = x y s,
