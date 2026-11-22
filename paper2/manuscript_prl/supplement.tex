@@ -3012,10 +3012,11 @@ to $\rzEta$. The remaining poles in $\epsilon$
 agree with $2I^{(1)}_{\mathcal K}$ to $\rzPole$.
 The finite terms reproduce
 Eqs.~(\Lref{eq:r0g}) and~(\Lref{eq:r0q})
-within $\rzRegG$ for gluon splittings and
-$\rzRegQ$ for quark splittings, separately
-for each colour contribution and angular
-component (Table~\ref{tab:r0}).
+within $\rzRegG$ for gluon splittings,
+resolved by colour and angular component,
+and within $\rzRegQ$ for quark splittings
+across all four helicity projections
+(Table~\ref{tab:r0}).
 %
 The amplitude-based extraction independently
 gives imaginary parts consistent with zero
@@ -3801,14 +3802,25 @@ $p_3,p_6$ split with fractions $x,y$
 as in Fig.~1 and Eq.~(2.19) of
 Ref.~\cite{Dixon:2016epj}.
 %
-The BDS-like normalised amplitude
-$\mathcal E=A_6/A_6^{\rm BDS\mbox{-}like}$
-includes a subtraction
-$-\hat M_6/2$ at one loop.
-The combination
-$\hat M_6=2M_6^{(1)}+Y$
-depends only on two-particle invariants~\cite{Dixon:2016epj}.
-Combining the one-loop box representation~\cite{Bern:1994zx} with $Y$ gives
+In $\mathcal E=A_6/A_6^{\rm BDS\mbox{-}like}$,
+the one-loop BDS-like exponent supplies
+$-\hat M_6/2$, where
+$\hat M_6=2M_6^{(1)}+Y$~\cite{Dixon:2016epj}.
+We use the common dimensional conversion
+\begin{equation}
+r_\Gamma=e^{\gamma_E\epsilon}
+\frac{\Gamma(1+\epsilon)\Gamma^2(1-\epsilon)}
+{\Gamma(1-2\epsilon)}
+=1-\tfrac12\zeta_2\epsilon^2+O(\epsilon^3).
+\label{eq:rgamma}
+\end{equation}
+Relative to the box convention of
+Ref.~\cite{Dixon:2016epj}, it adds
+$3\zeta_2$ to the finite term of
+$\hat M_6$ and $\zeta_2$ to each
+four-point ratio in Eq.~(\ref{eq:m4}).
+Combining the one-loop boxes~\cite{Bern:1994zx}
+with $Y$ then gives
 \begin{equation}
 \hat M_6=\sum_{i=1}^6\Big[-\frac1{\epsilon^2}\Big(\frac{\mu^2}{-s_{i,i+1}}\Big)^\epsilon
 +\frac12\ell_i^2-\ell_i\ell_{i+1}+\frac12\ell_i\ell_{i+3}\Big]+9\zeta_2,\qquad
@@ -3833,12 +3845,16 @@ $a\widetilde{\mathcal K}_0$, is
 h_1+h_2-\tfrac12\hat M_6+\frac{\widetilde{\mathcal K}^{(1)}}{2C_A\widetilde{\mathcal K}_0},
 \label{eq:e2}
 \end{equation}
-where $h_1,h_2$ are the one-loop
-hard corrections. The kernel is
-evaluated at $\mu_b$, with
-$a=2C_Aa_s$. The factor $1/(2C_A)$ converts
-the kernel correction defined in the $a_s$
-expansion to the planar coupling $a$.
+Here $h_1,h_2$ are one-loop hard-to-tree
+ratios; these and $\widetilde{\mathcal K}^{(1)}$
+retain their $\epsilon$ poles until the terms
+in Eq.~(\ref{eq:e2}) are combined.
+The kernel is evaluated at $\mu_b$, and
+$a=2C_Aa_s$ gives its factor $1/(2C_A)$.
+The same $r_\Gamma$ conversion shifts
+the finite kernel term by $-\zeta_2/2$
+in planar-coupling units; the combined shift is
+$2\zeta_2-\tfrac32\zeta_2-\tfrac12\zeta_2=0$.
 
 \paragraph{Pole cancellation and finite matching: }
 The double poles cancel between the
@@ -4029,7 +4045,7 @@ complete three-loop region system.
 In particular, strict space-like
 collinear factorisation can be
 violated by spectator colour
-correlations~\cite{Catani:2011spacelike,Forshaw:2012breaking}.
+correlations~\cite{Catani:2011spacelike,Forshaw:2012breaking,Buccioni:2026mfg}.
 This does not rule out a joint
 two-splitting kernel, but the
 colour-singlet nature of the

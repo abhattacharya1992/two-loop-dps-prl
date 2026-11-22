@@ -64,7 +64,7 @@ E-46980 Paterna, Valencia, Spain}
 %\affiliation{Theory Division, IFIC, University of Valencia-CSIC, E-46980 Paterna, Valencia, Spain}
 
 \begin{abstract}
-We determine a common two-loop amplitude kernel for the double parton scattering singularity in gluon fusion to massive colour-singlet pairs as $p_T\to0$, and its analytic finite matching functions for gluon and quark splittings. Its renormalisation group fixes the logarithms. One colour factor, subleading in colour and opposite in sign for quark splitting, controls the cubic logarithm and a Glauber phase that agrees with known infrared evolution. Complete two-loop $gg\to HH$, $AA$ and $ZZ$ amplitudes confirm the predictions, which extend to $\gamma^*\gamma^*$ and $W^+W^-$.
+We determine a common two-loop amplitude kernel for the double parton scattering singularity in gluon fusion to massive colour-singlet pairs as $p_T\to0$, and its analytic finite matching functions for gluon and quark splittings. Evolution and matching fix its logarithms. One colour factor, subleading in colour and opposite in sign for quark splitting, controls the cubic logarithm and a Glauber phase that agrees with known infrared evolution. Complete two-loop $gg\to HH$, $AA$ and $ZZ$ amplitudes confirm the predictions, which extend to $\gamma^*\gamma^*$ and $W^+W^-$.
 \end{abstract}
 
 \maketitle
@@ -99,7 +99,9 @@ Our $gg\to AA$ threshold study~\cite{P1} supplies the
 gluon-channel precursor. We calculate the two-loop matching
 for both splitting channels at fixed momentum fractions
 away from the endpoints. A common tensor kernel is contracted with the
-two hard subprocess amplitudes. The two-loop terms follow from its
+two hard subprocess amplitudes. This joint treatment
+correlates the splittings in the same spirit as
+generalised space-like splitting amplitudes~\cite{Henn:2024scl,Duhr:2025dsl}. The two-loop terms follow from its
 renormalisation group, its one-loop correction and the one-loop
 subprocess amplitudes, using the calculated DPS regions
 and infrared evolution. We derive the kernel correction analytically
@@ -411,7 +413,8 @@ from Eqs.~(\ref{eq:r0g}) and~(\ref{eq:r0q}) at the
 fitted velocities, at additional velocities
 $\beta=\aaBlindBetas$ for $gg\to HH,AA$ and
 $\beta=\frac45$ for $gg\to ZZ$, and from numerical integration of the same
-region contributions, respectively.
+region contributions (quarks: all four helicity
+projections), respectively.
 For $gg\to AA$, the modifications described in the
 text are applied.}
 \label{tab:tests}
@@ -459,7 +462,11 @@ r_0^{g\to gg}&=C_A\Big[\tfrac{134}9-5\zeta_2-4\ln x\ln(1-x)\Big]-\tfrac{40}9T_Fn
 r_0^{g\to q\bar q}&=C_F\Big[12-6\zeta_2+2\ln^2\tfrac{x}{1-x}\Big]\notag\\
 &\quad+C_A\Big[2+\zeta_2-2\ln^2x-2\ln^2(1-x)\Big].\label{eq:r0q}
 \end{align}
-Here $x$ is the splitting momentum fraction and $F_\nu$
+For the stated equal-mass projections, these functions
+construct two-loop DPS asymptotics from the two hard
+subprocesses, avoiding a separate complete two-loop
+calculation for each final state.
+For equal masses, $x$ is the splitting fraction and $F_\nu$
 the helicity overlap ($F_0$ or $F_2$).
 The collinear integrals determine the common finite terms,
 while the one-loop splitting tensors and their contraction
@@ -469,9 +476,6 @@ whereas $r_0^{g\to q\bar q}$ is helicity independent.
 For $gg\to AA$, $F_A$ replaces $F_0$ for $\nu=0$,
 while the last term changes sign for $\nu=2$.
 
-The amplitude reconstruction uses three velocities
-and is tested at additional velocities
-(Table~\ref{tab:tests}).
 The collinear and soft rapidity poles cancel analytically
 for $0<x<1$. Numerical integration of the same
 region contributions at $x=0.1$, $0.3$ and $0.5$
@@ -493,6 +497,9 @@ amplitudes, related to the evolution of
 intersecting Wilson lines~\cite{Korchemskaya:1994qp,Dixon:2016epj},
 provides a separate setting in which to test
 the angular decomposition~\cite{CaronHuot:2019vjl}.
+Generalised space-like splitting amplitudes
+in $\mathcal N=4$ theory likewise encode
+spectator and two-direction correlations~\cite{Henn:2024scl,Duhr:2025dsl}.
 We use the BDS-like normalisation of the six-gluon amplitude,
 which divides out a modified Bern-Dixon-Smirnov (BDS)
 factor~\cite{Dixon:2016epj}. For $a=g^2N_c/(8\pi^2)$,
@@ -520,12 +527,6 @@ $\G=\tfrac12\ln|\delta_*|$, with
 $\delta_*=p_T^2/Q_*^2$.
 The MHV singularity corresponds to $\nu=0$,
 with $C_1=2\pi i$.
-With the normalisation and eight parameters fitted
-to MHV data, the representation agrees with
-\nFourPass{} other logarithmic coefficients
-through five loops
-(Table~\ref{tab:n4letter},
-\hyperref[sec:endmatter]{End Matter}).
 
 
 In the $v\to0^-$ overlap with multi-Regge kinematics, the selected
@@ -621,7 +622,7 @@ in colour and opposite in sign.
 The finite matching retains the helicity and parity
 dependence of the one-loop splitting tensors.
 For fixed daughter representations and singlet hard
-projections, the kernel supplies analytic DPS benchmarks
+projections, the kernel supplies logarithmic DPS benchmarks
 for massive colour-singlet pairs, including off-shell
 vector bosons of unequal masses.
 The separate planar $\mathcal N=4$ comparisons confirm
