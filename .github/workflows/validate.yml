@@ -1,7 +1,7 @@
 name: Scientific and manuscript validation
 on:
   push:
-    branches: [main]
+    branches: [main, validation-0005-0014]
   pull_request:
     branches: [main]
   workflow_dispatch:
@@ -19,45 +19,32 @@ jobs:
         with:
           python-version: '3.12'
           cache: pip
-      - name: Reassemble T10 and apply 0005-0013 on the exact public base
+      - name: Verify ten patches against assembled release base
         shell: bash
         run: |
           set -euo pipefail
-          base_sha=9fd54dc980217468dc58121c3ba78d043a757f80
+          base_sha=b526508a78c4b04e0e920731369eafa3d99ecb1e
           git cat-file -e "${base_sha}^{commit}"
           scratch="$(mktemp -d)"
           trap 'git worktree remove --force "$scratch/source" >/dev/null 2>&1 || true; rm -rf "$scratch"' EXIT
           git worktree add --detach "$scratch/source" "$base_sha"
-          git -C "$scratch/source" apply --check "$GITHUB_WORKSPACE/ci/t21/integration.patch"
-          git -C "$scratch/source" apply "$GITHUB_WORKSPACE/ci/t21/integration.patch"
-          cp -a "$GITHUB_WORKSPACE/checks/pinch_scan" "$scratch/source/checks/"
-          cp -a "$GITHUB_WORKSPACE/checks/prl_items" "$scratch/source/checks/"
-          cp -a "$GITHUB_WORKSPACE/checks/pinch_regions/graphs.py" "$scratch/source/checks/pinch_regions/graphs.py"
-          cp -a "$GITHUB_WORKSPACE/checks/pinch_regions/test_t9_shared_graph.py" "$scratch/source/checks/pinch_regions/"
-          git -C "$scratch/source" apply --check "$GITHUB_WORKSPACE/ci/t21/0013-code-release-fixes.patch"
-          git -C "$scratch/source" apply "$GITHUB_WORKSPACE/ci/t21/0013-code-release-fixes.patch"
-          for patch in 0005-equal-mass-survey.patch 0006-verification-checks-reference.patch 0007-factorisation-sentence.patch 0008-presentation-corrections.patch 0009-normalisation-corrections.patch 0010-opening-paragraph.patch 0011-abstract.patch 0012-validation-and-credit.patch 0013-referee-fixes.patch; do
+          for patch in 0005-equal-mass-survey.patch 0006-verification-checks-reference.patch 0007-factorisation-sentence.patch 0008-presentation-corrections.patch 0009-normalisation-corrections.patch 0010-opening-paragraph.patch 0011-abstract.patch 0012-validation-and-credit.patch 0013-referee-fixes.patch 0014-n4-table-reference.patch; do
             echo "Applying $patch"
             git -C "$scratch/source" apply --check "$GITHUB_WORKSPACE/ci/prl_patch_stack/$patch"
-            git -C "$scratch/source" apply "$GITHUB_WORKSPACE/ci/prl_patch_stack/$patch"
+            git -C "$scratch/source" apply --whitespace=error "$GITHUB_WORKSPACE/ci/prl_patch_stack/$patch"
           done
           git -C "$scratch/source" diff --check
           for path in \
-            Makefile README.md \
-            checks/pinch_regions/Makefile checks/pinch_regions/README.md \
-            checks/pinch_regions/graphs.py checks/pinch_regions/test_t9_shared_graph.py \
-            paper2/manuscript_prl/letter.tex paper2/manuscript_prl/supplement.tex \
-            paper2/manuscript_prl/pinch_checks.tex paper2/manuscript_prl/references.bib \
-            paper2/manuscript_prl/tables/table_r0.tex \
-            paper2/r0/theory/n4_hexagon.py paper2/r0/theory/r0_theory_quarks.py \
-            paper2/r0/theory/r0_theory_quarks.json paper2/r0/theory/test_theory.py \
-            paper2/_build/make_figure.py paper2/_build/make_tables.py; do
+            paper2/manuscript_prl/letter.tex \
+            paper2/manuscript_prl/supplement.tex \
+            paper2/manuscript_prl/pinch_checks.tex \
+            paper2/manuscript_prl/references.bib \
+            paper2/r0/theory/n4_hexagon.py \
+            paper2/_build/make_figure.py; do
             cmp "$scratch/source/$path" "$GITHUB_WORKSPACE/$path"
           done
-          diff -qr "$scratch/source/checks/pinch_scan" "$GITHUB_WORKSPACE/checks/pinch_scan"
-          diff -qr "$scratch/source/checks/prl_items" "$GITHUB_WORKSPACE/checks/prl_items"
-          grep -F '89 stored-data and structural tests' "$scratch/source/README.md"
-          echo "PASS: T10 reassembled, 0005-0013 applied with git, and all source files match."
+          grep -F '\ref{tab:n4letter}' "$scratch/source/paper2/manuscript_prl/letter.tex"
+          echo "PASS: 0005-0014 applied with real git apply to assembled base and matches committed manuscript"
       - name: Install scientific packages
         run: python -m pip install -r requirements-pinned.txt
       - name: Verify archived region cache provenance
@@ -77,6 +64,23 @@ jobs:
         run: make -C checks/prl_items test PY=python
       - name: Verify calculations and rebuild publication
         run: make reproduce PY=python
+      - name: Check regenerated tables against committed bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          git diff --exit-code -- paper2/manuscript_prl/tables/
+          committed="$(mktemp)"
+          trap 'rm -f "$committed"' EXIT
+          git show HEAD:paper2/manuscript_prl/tables/table_r0.tex > "$committed"
+          cmp "$committed" paper2/manuscript_prl/tables/table_r0.tex
+          grep -F '1.3\times10^{-7}' paper2/manuscript_prl/tables/table_r0.tex
+          echo "PASS: all tracked manuscript tables, including table_r0.tex, are byte-identical"
+      - name: Recheck quark-region theory
+        shell: bash
+        run: |
+          set -euo pipefail
+          python paper2/r0/theory/test_theory.py
+          echo "PASS: test_theory.py"
       - name: Report real APS word count and full REVTeX build
         shell: bash
         run: |

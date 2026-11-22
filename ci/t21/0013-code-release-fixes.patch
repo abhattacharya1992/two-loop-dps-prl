@@ -29,7 +29,7 @@ diff --git a/paper2/_build/make_tables.py b/paper2/_build/make_tables.py
            'gluon splittings ($gg\\to HH$); by the symmetry $x\\to1-x$, $x=0.7$ and $0.9$ give the same. The '
 -          'last row gives the largest difference between numerical region integrations and the analytic '
 -          'expressions of eqs.~(\\ref{eq:r0g}) and~(\\ref{eq:r0q}) over the three values of $x$.}',
-+          'quark values shown use $J_1:ek,J_2:ek$. The last row gives the largest difference between '
++          'quark entries shown use $J_1:ek,J_2:ek$. The last row gives the largest difference between '
 +          'region integrations and eqs.~(\\ref{eq:r0g}) and~(\\ref{eq:r0q}) across all four helicity '
 +          'projections for quark splitting and both angular components for gluon splitting, '
 +          'over the three values of $x$.}',

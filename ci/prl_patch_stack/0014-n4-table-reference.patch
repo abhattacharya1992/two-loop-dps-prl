@@ -1,0 +1,14 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -527,6 +527,10 @@
+ $\delta_*=p_T^2/Q_*^2$.
+ The MHV singularity corresponds to $\nu=0$,
+ with $C_1=2\pi i$.
++The planar representation agrees with \nFourPass{} further
++logarithmic coefficients through five loops
++(Table~\ref{tab:n4letter},
++\hyperref[sec:endmatter]{End Matter}).
+ 
+ 
+ In the $v\to0^-$ overlap with multi-Regge kinematics, the selected
