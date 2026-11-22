@@ -976,7 +976,7 @@ def r0_part(fits, bhh, bzz, rq, rg):
           '\\caption{The constant $r_0$ of the one-loop kernel from the regions (appendix~\\ref{app:regions}), '
           'coefficient by colour factor, for quark splittings ($gg\\to ZZ$) and for the two components of '
           'gluon splittings ($gg\\to HH$); by the symmetry $x\\to1-x$, $x=0.7$ and $0.9$ give the same. The '
-          'quark values shown use $J_1:ek,J_2:ek$. The last row gives the largest difference between '
+          'quark entries shown use $J_1:ek,J_2:ek$. The last row gives the largest difference between '
           'region integrations and eqs.~(\\ref{eq:r0g}) and~(\\ref{eq:r0q}) across all four helicity '
           'projections for quark splitting and both angular components for gluon splitting, '
           'over the three values of $x$.}',
