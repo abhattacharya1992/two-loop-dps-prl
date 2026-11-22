@@ -89,7 +89,7 @@ diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
 diff --git a/paper2/manuscript_prl/references.bib b/paper2/manuscript_prl/references.bib
 --- a/paper2/manuscript_prl/references.bib
 +++ b/paper2/manuscript_prl/references.bib
-@@ -805,3 +805,43 @@ @misc{Barcaro:2026glauber
+@@ -805,3 +805,42 @@ @misc{Barcaro:2026glauber
      primaryClass = "hep-ph",
      year = "2026"
  }
@@ -132,7 +132,6 @@ diff --git a/paper2/manuscript_prl/references.bib b/paper2/manuscript_prl/refere
 +    reportNumber = "CERN-TH-2026-066",
 +    year = "2026"
 +}
-+
 diff --git a/paper2/manuscript_prl/supplement.tex b/paper2/manuscript_prl/supplement.tex
 --- a/paper2/manuscript_prl/supplement.tex
 +++ b/paper2/manuscript_prl/supplement.tex
