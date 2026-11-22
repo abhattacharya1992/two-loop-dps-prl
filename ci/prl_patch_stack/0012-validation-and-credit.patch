@@ -1,0 +1,32 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -75,7 +75,7 @@
+ Landau singularity: each gluon splits into two nearly on-shell
+ massless partons that fuse pairwise into two massive colour
+ singlets at two hard vertices, realising the Coleman--Norton
+-classical picture~\cite{Coleman:1965xm} [Fig.~\ref{fig:dps}].
++classical picture~\cite{Coleman:1965xm,Diehl:2011yj} [Fig.~\ref{fig:dps}].
+ We determine a common two-loop amplitude DPS kernel for
+ gluon and quark splittings, with analytic finite matching
+ functions. Complete two-loop $gg\to HH$, $AA$ and $ZZ$
+@@ -101,7 +101,7 @@
+ away from the endpoints. A common tensor kernel is contracted with the
+ two hard subprocess amplitudes. The two-loop terms follow from its
+ renormalisation group, its one-loop correction and the one-loop
+-subprocess amplitudes, from the calculated DPS regions
++subprocess amplitudes, using the calculated DPS regions
+ and infrared evolution. We derive the kernel correction analytically
+ from the collinear and soft contributions and parton self-energy
+ corrections, including their helicity and parity dependence.
+@@ -477,6 +477,10 @@
+ region contributions at $x=0.1$, $0.3$ and $0.5$
+ confirms the matching functions in the tested colour
+ and helicity channels.
++At $x=1/2$ and $\mu_R=m_A$, the $gg\to AA$ prediction
++from Eq.~(\ref{eq:r0g}) reproduces the coefficient of
++$\G$ in Eq.~(4.6) of Ref.~\cite{P1} exactly, including
++the hard contribution and finite IR-scheme conversion.
+ The helicity-dependent term of Eq.~(\ref{eq:r0g}) originates from the
+ rational part of the one-loop $g\to gg$ splitting amplitudes~\cite{Bern:1999ry}, with colour factor $C_A-2T_Fn_f$.
+ For $\nu=2$, the helicity-flip contribution carries the

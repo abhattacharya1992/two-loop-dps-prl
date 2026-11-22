@@ -1,0 +1,12 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -64,7 +64,7 @@
+ %\affiliation{Theory Division, IFIC, University of Valencia-CSIC, E-46980 Paterna, Valencia, Spain}
+ 
+ \begin{abstract}
+-Gluon fusion to two massive colour singlets can develop a double parton scattering (DPS) singularity as $p_T\to0$, where each gluon splits and its daughters fuse pairwise. We determine its two-loop logarithms from the renormalisation group of a common kernel and derive the finite matching functions analytically, for gluon and quark splittings. A single colour factor, of opposite sign for the two splittings, controls the cubic logarithm and a Glauber phase. Complete two-loop $gg\to HH$, $AA$ and $ZZ$ amplitudes confirm the predictions, which extend to pairs such as $\gamma^*\gamma^*$ and $W^+W^-$.
++We determine a common two-loop amplitude kernel for the double parton scattering singularity in gluon fusion to massive colour-singlet pairs as $p_T\to0$, and its analytic finite matching functions for gluon and quark splittings. Its renormalisation group fixes the logarithms. One colour factor, subleading in colour and opposite in sign for quark splitting, controls the cubic logarithm and a Glauber phase that agrees with known infrared evolution. Complete two-loop $gg\to HH$, $AA$ and $ZZ$ amplitudes confirm the predictions, which extend to $\gamma^*\gamma^*$ and $W^+W^-$.
+ \end{abstract}
+ 
+ \maketitle

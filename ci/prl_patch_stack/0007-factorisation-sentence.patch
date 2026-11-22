@@ -1,0 +1,18 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -170,9 +170,11 @@
+ $\lambda=p_T/\sqrt{s}$ at fixed momentum fractions
+ away from the endpoints. Hard corrections confined
+ to either fusion subprocess enter $\mathcal H_i$.
+-The factorised description assumes the cancellation
+-of leading hard exchanges between the subprocesses
+-and the eikonal reduction of soft attachments.
++Hard exchanges between the subprocesses give analytic
++single-scattering contributions; soft attachments at effective vertices
++reduce to eikonal couplings at the tested momenta in Feynman gauge,
++using Ward identities for the longitudinal part and an exact
++evaluation of the transverse remainder~\cite{SM}.
+ We calculate the collinear, soft, Glauber and ultrasoft
+ contributions to the kernel and test the resulting
+ description against complete two-loop amplitudes
