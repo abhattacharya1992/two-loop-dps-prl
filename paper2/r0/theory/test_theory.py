@@ -81,7 +81,11 @@ def main():
                 ex = rec[c]['expected poles']
                 assert abs(t['eps^-2'] - ex['eps^-2']) < 1e-8 and abs(t['eps^-1'] - ex['eps^-1']) < 1e-8
                 assert rec[c]['max spread of eps^0 over the four helicity configurations'] < 1e-6
-                worst = max(worst, abs(rec[c]['difference']))
+                helicities = rec[c]['r0 by four helicity projections']
+                assert set(helicities) == {'J1:ek,J2:ek', 'J1:ek,J2:ke', 'J1:ke,J2:ek', 'J1:ke,J2:ke'}
+                all_dev = max(abs(v - rec[c]['r0 closed form (data)']) for v in helicities.values())
+                assert abs(all_dev - rec[c]['max |difference| over four helicity projections']) < TOL
+                worst = max(worst, all_dev)
         for xk, rec in g['x'].items():
             for c in ('CA', 'nf'):
                 for nu, t in rec[c].items():

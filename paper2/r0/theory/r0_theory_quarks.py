@@ -101,9 +101,13 @@ def main():
         for c in DC:
             th = out[('ek', 'ek')][c]
             spread = max(out[h][c]['eps^0'] for h in out) - min(out[h][c]['eps^0'] for h in out)
+            helicity_r0 = {f'J1:{s1},J2:{s2}': out[(s1, s2)][c]['eps^0'] for s1, s2 in out}
+            max_difference = max(abs(value - data[c]) for value in helicity_r0.values())
             print(f'{xx:5.2f} {c:>3} {th["eps^-2"]:13.9f} {expect[c][0]:9.4f} {th["eps^-1"]:14.9f} {expect[c][1]:14.9f}'
-                  f' {th["eps^0"]:14.9f} {data[c]:14.9f} {th["eps^0"] - data[c]:9.1e}   helicity spread {spread:.1e}')
+                  f' {th["eps^0"]:14.9f} {data[c]:14.9f} {th["eps^0"] - data[c]:9.1e}   helicity spread {spread:.1e}   all-helicity maximum {max_difference:.1e}')
             rec[c] = {'theory, J1 structure ek, J2 structure ek': th,
+                      'r0 by four helicity projections': helicity_r0,
+                      'max |difference| over four helicity projections': max_difference,
                       'max spread of eps^0 over the four helicity configurations': spread,
                       'expected poles': {'eps^-2': expect[c][0], 'eps^-1': expect[c][1]},
                       'r0 closed form (data)': data[c], 'difference': th['eps^0'] - data[c],
