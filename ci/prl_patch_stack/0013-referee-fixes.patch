@@ -123,7 +123,7 @@ diff --git a/paper2/manuscript_prl/references.bib b/paper2/manuscript_prl/refere
 +    year = "2025"
 +}
 +
-+@article{Buccioni:2026mfg,
++@misc{Buccioni:2026mfg,
 +    author = "Buccioni, Federico and Fang, Hanyu and Yan, Kai",
 +    title = "{Two-Loop Spacelike Splitting Amplitudes in Full-Color QCD}",
 +    eprint = "2603.27123",
