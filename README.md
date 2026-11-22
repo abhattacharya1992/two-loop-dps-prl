@@ -48,7 +48,7 @@ The complete classification of pinched surfaces and matching onto renormalised o
 | `checks/threshold_ggAA/` | Comparison with the published pseudoscalar threshold expansion |
 | `checks/pinch_regions/` | Exact scalar-pinch identities and bounded checks on supplied momentum-region data |
 | `checks/pinch_scan/` | Shared source graph, pinch-enumeration and exact scan routines |
-| `checks/prl_items/` | 65 stored-data and structural tests for hard exchanges and soft-gluon Ward identities at two momentum-fraction points |
+| `checks/prl_items/` | 89 stored-data and structural tests for hard exchanges and soft-gluon Ward identities at two momentum-fraction points |
 | `checks/dps_links/` | Exact checks of the coupling structure of the massless quark loop and of the relation of the one-loop DPS term to the lowest-order splitting kernels of double parton distributions |
 | `common/aa_source/` | Published pseudoscalar amplitude evaluator and input checksums, retained as a shared dependency |
 
