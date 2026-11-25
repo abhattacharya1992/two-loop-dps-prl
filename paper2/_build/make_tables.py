@@ -1270,7 +1270,7 @@ def glauber_part(g):
     order = [p for p in ('gg -> HH', 'gg -> AA', 'gg -> ZZ') if p in procs]
     plist = ', '.join(names[p] for p in order[:-1]) + ' and ' + names[order[-1]]
     macros = {'glauberGraph': sci(graph, 1), 'glauberImag': sci(q['largest |Im r0|'], 1),
-              'glauberImagRatio': f"{q['largest |Im r0|/uncertainty']:.2f}", 'glauberPair': sci(pair['worst rel diff'], 1),
+              'glauberImagRatio': f"{math.ceil(1000*q['largest |Im r0|/uncertainty'])/1000:.3f}", 'glauberPair': sci(pair['worst rel diff'], 1),
               'glauberSum': sci(r['worst rel diff of the sum from J at A/|s1 s2| = 5e5'], 1),
               'glauberRatio': sci(ratio, 0), 'glauberG': sci(r['worst rel deviation of G from 2 pi^2/A'], 1),
               'glauberCancel': sci(r['worst rel deviation of the 3 -> 3 cancellation'], 1)}

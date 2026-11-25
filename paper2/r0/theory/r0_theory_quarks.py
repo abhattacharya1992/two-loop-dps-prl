@@ -4,7 +4,8 @@ The one-loop kernel at mu = mu_b, in units p1^+ = p2^- = mu = nu = 1, b = b0 (L_
     K1/K0 = J1(x) + J2(x) + S + (self-energies of the four daughters),
 J2(x) = J1(1 - x) with the helicity structures exchanged (charge conjugation), S the soft function of
 section C3 of ../README.md.  The renormalisation of the coupling and of the external gluon field adds pure poles and no finite
-part.  The Glauber region and the Coulomb phase of the soft function are not computed: the regions computed are real
+part.  This script assembles the real finite matching; the Glauber region and the Coulomb phase of the soft
+function are computed separately in glauber.py and glauber_regions.py.  The regions assembled here are real
 and lack the pole 2 pi i Delta_C/eps of 2 I_K, so the comparison is for the real parts (Im r0 = 0 in the data).
 Reads gqq_laurent_x*.json (assemble_gqq.py) and writes r0_theory_quarks.json.
 

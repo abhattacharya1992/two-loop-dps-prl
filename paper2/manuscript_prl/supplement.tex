@@ -85,8 +85,7 @@ vector bosons of different invariant masses, and presents
 the independent reconstruction from amplitudes and numerical
 region checks. Part~III contains scalar pinch checks, comparisons with
 known planar $\mathcal N=4$ amplitudes and the conditional three-loop
-predictions. We distinguish analytical derivations, numerical
-reconstructions and consistency tests throughout. Equations, tables and
+predictions.  Equations, tables and
 figures here carry the prefix~S; unprefixed references refer to the Letter.
 
 \partheading{Part I. The DPS singularity and its two-loop structure}
@@ -1365,15 +1364,17 @@ momentum regions.
 An explicit two-loop diagram with a gluon
 exchanged between daughter partons, with
 numerator $\kk\cdot(\kk+\boldsymbol\ell-\qq)$
-at $x=\kernX$, confirms a leading ultrasoft
-contribution. For
+at $x=\kernX$, has a leading ultrasoft contribution
+for $|\boldsymbol\ell|\sim\lambda^2\sqrt{s}$.
+In a separate test at
 $|\boldsymbol\ell|\sim\lambda\sqrt{s}$,
-the coefficient of the single logarithm agrees
-with its eikonal expression to $\kernSlopeDev$
+the coefficient of the single rapidity logarithm
+agrees with its soft-collinear eikonal expression
+to $\kernSlopeDev$
 over \kernSlopePoints{} configurations.
-At $\lambda=\kernUsLam$, the complete
+Returning to ultrasoft scaling, the complete
 one-exchange sum agrees with
-$T_{p_1}/(c+i0)$ to $\kernUsDev$,
+$T_{p_1}/(c+i0)$ to $\kernUsDev$ at $\lambda=\kernUsLam$,
 although the individual terms remain nonzero.
 
 We verify the identities in
@@ -1423,9 +1424,7 @@ $\widetilde{\mathcal K}=a_s\widetilde{\mathcal K}_0+
 The evolution terms vanish at this scale. With the boundary condition
 supported in Sec.~\ref{app:boundary}, the finite real correction in
 minimal subtraction is $r_0\widetilde{\mathcal K}_0$.
-We calculate the collinear, soft and Glauber contributions and
-parton self-energy corrections separately, checking the cancellation of their poles
-and the resulting finite terms. With $p_1^+=p_2^-=\mu=1$ and $b=b_0$,
+ With $p_1^+=p_2^-=\mu=1$ and $b=b_0$,
 the bare correction, normalised to the lowest-order kernel, is
 \begin{equation}
 \dfrac{\widetilde{\mathcal K}^{(1)}_{\rm bare}}{\widetilde{\mathcal K}_0}=J_1+J_2+S+\sum_{\rm daughters}\Sigma+G,
@@ -1495,8 +1494,7 @@ function is therefore real in this scheme. At $\mu=\mu_b$,
 S=2\DD\,e^{-\epsilon\gamma_E}\Gamma(-\epsilon)\Big[\frac2\eta+\ln\frac{\nu_{\rm r}^2b^2}{b_0^2}-\gamma_E-\psi(-\epsilon)\Big].
 \label{eq:softeta}
 \end{equation}
-The separation of the off-shell daughter exchange into momentum
-regions below provides a further check of the phase assignment.
+
 
 \paragraph{Parton self-energy corrections: }
 At the DPS residue, a daughter carrying fraction $x$ has
@@ -1712,9 +1710,7 @@ r_0^{g\to q\bar q}
 \end{equation}
 which reproduces Eq.~(\Lref{eq:r0q}).
 
-For $g\to gg$, we evaluate the gluon, ghost and quark
-triangles, four-gluon vertex bubbles and Wilson-line
-contributions. Including the terms related by exchange
+For $g\to gg$, including the terms related by exchange
 of the two outgoing partons, the 23 diagram entries give
 \begin{equation}
 \begin{aligned}
@@ -1798,8 +1794,7 @@ $r_0$ agree to $\rzSpread$.
 In both splitting channels, the rapidity poles are proportional
 to the tree splitting, with coefficient
 $2\DD/(\eta\epsilon)$ for each collinear function and no
-$\eta^{-1}\epsilon^0$ term. The helicity structures first
-appearing at one loop are kept separately. These poles cancel
+$\eta^{-1}\epsilon^0$ term.  These poles cancel
 against the soft contribution in Eq.~(\ref{eq:softeta}).
 The finite results are in Table~\ref{tab:r0}.
 
@@ -1880,10 +1875,7 @@ with $(J,P)=(3,2)$ for $\M_1$ and
 $(2,2)$ for $\M_2$. We assess the stability
 of the fitted coefficients by shifting the fit
 window one point towards larger $\delta$
-(Sec.~\ref{app:fits}). Omitting the
-$p_T^2$ terms increases the deviations of
-the leading coefficients to approximately
-$\plainDevMax$.
+(Sec.~\ref{app:fits}).
 
 \subsection{Leading logarithms by colour factor}
 
@@ -1998,8 +1990,9 @@ to $\treeMax$.
 Using these independently extracted one-loop
 coefficients, we recover the logarithmic
 ratios of Eq.~(\Lref{eq:rg}) at all three
-velocities. The numerical checks are
-in the released code.
+velocities. The script
+\texttt{paper2/hh/hh\_two\_loop/analyse\_one\_loop.py}
+performs these checks.
 
 \subsection{Scale independence of the leading logarithms}
 \label{sec:scale}
@@ -2592,11 +2585,7 @@ points. These comparisons test numerical
 stability but do not provide rigorous
 error bounds.
 
-The agreement in both configurations,
-for two helicities and separately for
-$C_F$ and $C_A$, supports the predicted
-two-loop logarithms for vector bosons
-with different invariant masses.
+
 %
 We also extract the single logarithm at two loops.
 After converting the $q_T$ remainder to minimal
@@ -2624,14 +2613,13 @@ numerical results.
 \section{Finite matching from the two-loop amplitudes}
 \label{sec:r0}
 
-The analytic collinear calculation in Sec.~\ref{app:regions}
-determines the finite boundary coefficient $r_0$.
-It enters the coefficient of $\G$ in
-$\M_1^{(2)}$ and the constant term
-in $\M_2^{(2)}$.
-We independently extract this coefficient from the complete
-two-loop amplitudes by converting to a common IR subtraction
-scheme and subtracting the known hard contributions.
+The finite matching coefficient $r_0$ enters the
+coefficient of $\G$ in $\M_1^{(2)}$ and the constant
+term in $\M_2^{(2)}$. We extract it from the complete
+two-loop amplitudes, independently of the analytic
+calculation of Sec.~\ref{app:regions}, by converting
+to a common IR subtraction scheme and subtracting the
+known hard contributions.
 The extracted values test Eqs.~(\Lref{eq:r0g})
 and~(\Lref{eq:r0q}) at several momentum fractions.
 
@@ -2736,9 +2724,8 @@ component, including the eight $ZZ$
 helicity configurations.
 The largest residual is $\glauberImag$
 over \glauberValues{} extracted values
-across \glauberProcs, approximately
-$\glauberImagRatio$ of the corresponding
-fit-window variation.
+across \glauberProcs; each residual is at most
+$\glauberImagRatio$ of its own fit-window variation.
 %
 The extracted complex values agree with the closed forms
 of Eqs.~(\Lref{eq:r0g}) and
@@ -2798,9 +2785,7 @@ near-relations with coefficients of
 order 100 among the basis constants.
 The reconstruction reproduces the matching functions
 derived in Sec.~\ref{app:regions}.
-Additional momentum fractions test the reconstruction
-against complete amplitudes; numerical integration
-separately checks the same region contributions.
+
 
 
 We test the reconstructed functions at
@@ -2938,16 +2923,13 @@ $F_S=1/[x(1-x)]+2x(1-x)$,
 $F_A=1/[x(1-x)]-2x(1-x)$
 and $W=[x^4+(1-x)^4]/[x(1-x)]$.
 %
-These rational contributions follow
-analytically from the one-loop
-splitting amplitudes~\cite{Bern:1999ry,Kosower:1999xi}.
-The remaining collinear contributions are evaluated
-analytically in Sec.~\ref{app:regions}.
-Together with the soft and parton self-energy terms,
-they determine the complete finite matching functions.
-Comparisons with complete amplitudes and numerical
-integrations of the region contributions are
-presented in Secs.~\ref{sec:r0} and~\ref{sec:r0regions}.
+These rational contributions follow analytically
+from the one-loop splitting
+amplitudes~\cite{Bern:1999ry,Kosower:1999xi};
+adding the remaining collinear contributions and
+the soft and parton self-energy terms of
+Sec.~\ref{app:regions} gives the complete finite
+matching functions.
 %
 \input{tables/table_r0_amp.tex}
 %
@@ -2962,10 +2944,7 @@ C_A\Big(\frac{134}9-5\zeta_2\Big)
 where
 $\gamma_{\rm cusp}
 =\sum_n\gamma_{\rm cusp}^{(n)}a_s^{n+1}$.
-The gluon constant can also be expressed
-in terms of the two-loop cusp anomalous dimension.
-The analytical matching coefficients are checked against
-numerical region integrations in Sec.~\ref{sec:r0regions}.
+
 
 
 
@@ -2975,18 +2954,13 @@ numerical region integrations in Sec.~\ref{sec:r0regions}.
 \section{Finite matching from the momentum regions}
 \label{sec:r0regions}
 
-The analytic calculation of Sec.~\ref{app:regions}
-determines the real finite matching coefficient $r_0$
-from the collinear and soft contributions and parton
-self-energy corrections at $\mu=\mu_b$.
-Here we compare the analytical results with numerical
-integrations of the same region contributions and
-with coefficients extracted from complete two-loop
-amplitudes in Sec.~\ref{sec:r0}.
+We compare the analytic $r_0$ of Sec.~\ref{app:regions}
+with numerical integrations of the same collinear,
+soft and self-energy contributions at $\mu=\mu_b$, and
+with the amplitude extraction of Sec.~\ref{sec:r0}.
 Hard corrections are included in $\mathcal H_1$ and
-$\mathcal H_2$, while the regulated static ultrasoft
-contribution cancels as described in
-Sec.~\ref{app:boundary}.
+$\mathcal H_2$; the regulated static ultrasoft
+contribution cancels (Sec.~\ref{app:boundary}).
 
 The collinear and soft functions and the daughter
 self-energies are real to $\rzImag$. The Glauber
@@ -3018,13 +2992,8 @@ and within $\rzRegQ$ for quark splittings
 across all four helicity projections
 (Table~\ref{tab:r0}).
 %
-The amplitude-based extraction independently
-gives imaginary parts consistent with zero
-to $\glauberImag$ over \glauberValues{}
-values from \glauberProcs. The largest
-residual is approximately $\glauberImagRatio$
-of the corresponding fit-window variation
-(Sec.~\ref{sec:r0}).
+The amplitude extraction gives imaginary parts
+consistent with zero (Sec.~\ref{sec:r0}).
 %
 For quark splittings, the finite coefficient
 is independent of the four combinations of
@@ -3077,11 +3046,7 @@ corresponding region calculation.
 
 We evaluate the published two-loop amplitudes
 for each colour contribution and helicity
-component separately. We describe the numerical
-implementations and the extraction of the
-forward coefficients, including tests of
-precision, fit-window stability and dependence
-on the fit model.
+component separately.
 
 
 
@@ -3362,9 +3327,7 @@ velocities.
 %
 Moving the window towards smaller
 $\delta$ improves the agreement for
-all fit models. Including the
-$p_T^2$ corrections reduces the
-deviations by several orders of magnitude.
+all fit models.
 Selecting the model by the smallest
 window shift, without using the
 theoretical predictions, favours
@@ -3390,14 +3353,15 @@ influence of neglected power corrections.
 \section{Independent checks of the DPS pinch}
 \label{sec:pinchchecks}
 
-We also examine the DPS pinch and its local power counting
-in Feynman parameter space. The calculations verify the
-Symanzik polynomial identities and local pinch structure
-for candidate scalings obtained from a separate momentum-space
-survey. They provide independent algebraic checks, but do not
-constitute a complete classification of momentum regions or
-replace the regulated calculations of
-Secs.~\ref{app:boundary}--\ref{app:regions}.
+We check the DPS pinch and its local scalar powers
+in Feynman parameter space, for candidate scalings
+taken from a separate momentum-space survey. The
+Symanzik polynomial identities and local pinch powers
+are verified independently of the fitted amplitude
+coefficients. These algebraic checks complement the
+regulated region calculations of
+Secs.~\ref{app:boundary}--\ref{app:regions}
+and~\ref{sec:r0regions}.
 
 \input{pinch_checks.tex}
 
@@ -3685,12 +3649,9 @@ $\ln|v|$ reproduce all
 \nFourNmhvLower{} lower-loop and
 \nFourNmhvFiveCount{} five-loop
 entries without fitted parameters.
-These comparisons test the known
-multi-Regge representation and
-helicity map in the self-crossing
-overlap, providing an additional
-check of their consistency with
-the DPS angular decomposition.
+The coefficients obtained from the known multi-Regge
+representation and helicity map agree with the DPS
+angular decomposition in the self-crossing overlap.
 
 
 
@@ -3949,9 +3910,7 @@ Ref.~\cite{Dixon:2016epj}.
 This agreement follows with
 $\kappa_1=\zeta_2$ and no
 additional finite Glauber matching
-constant. It provides a separate
-check of the phase after IR
-subtraction.
+constant.
 
 
 \section{Conditional three-loop logarithms}
@@ -4131,17 +4090,16 @@ conformal limit.
 
 
 \paragraph{Conclusion: }
-The two-loop amplitude comparisons establish
-the logarithmic coefficients in the channels
-studied, while the separate momentum-region
-calculations reproduce the finite matching
-functions and Glauber phase.
-The tests with off-shell vector bosons of different
-invariant masses and the planar $\mathcal N=4$
-comparisons provide further checks of the same structure.
-Its evolution then fixes the stated
-higher-order logarithms under the
-specified boundary conditions.
+The two-loop logarithms agree with the $gg\to HH$
+and $gg\to AA$ amplitudes with effective gluon vertices
+and with the massless-quark vector-boson amplitudes,
+including different invariant masses; the
+momentum-region calculations reproduce the finite
+matching functions and the Glauber phase. The planar
+$\mathcal N=4$ comparisons confirm the angular
+structure. Under the boundary conditions of
+Sec.~\ref{sec:threeloop}, the kernel evolution fixes
+the three-loop logarithms given there.
 
 
 \paragraph{Use of AI tools: }
