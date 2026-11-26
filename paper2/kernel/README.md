@@ -81,8 +81,10 @@ so their ℓ⁻ integral **vanishes** (`us_telescoping.py` (4a): 2 × 10⁻²⁸
 r₀ (an earlier version of this note said they did). The daughter attachments fall like 1/ℓ⁻ at both
 ends; with a cutoff symmetric in ℓ_z their ℓ⁻ integral tends to −iπ times the coefficient of the
 tail, independent of σ₁ (checked at two values of K_⊥, (4b)) and, by boost invariance, of p₁⁺: no
-logarithm of the hard scale. With an asymmetric regulator the tails would give ln p₁⁺: the statement
-needs a regulator symmetric in the two light-cone directions, like the η regulator.
+logarithm of the hard scale. With an asymmetric regulator the tails would give ln p₁⁺: the statement needs a regulator symmetric in the two light-cone directions, like the η regulator.
+This contour argument concerns the unregulated ℓ⁻ integral. The joint regulator |ℓ⁺ − ℓ⁻|^{−η} of the
+Supplement couples the two contours; with finite energy offsets the static parent–parent term is then +2π²
+and cancels the daughter–daughter term −2π² (Supplement, "Regulated static overlap").
 
 ## B0. What fixes r₂ and r₁ (structural argument, as first written; see the correction above)
 

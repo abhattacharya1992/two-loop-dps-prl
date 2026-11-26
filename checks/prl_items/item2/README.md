@@ -78,7 +78,7 @@ Now take a jet end at a splitting, in the routing where the soft momentum flows 
 - Every graph except the attachment to that daughter itself is suppressed.
 - That attachment is a same-jet exchange without an effective vertex. It can be leading outside Feynman gauge, where its cancellation is not claimed by this check. In Feynman gauge, the stronger verifier requires every graph and the full sum minus eikonal to have P >= 1 for this routing. Both checked points pass.
 
-**Other scalings** (ultrasoft, Glauber, hybrids). Every such single graph is suppressed.
+**Other scalings** (ultrasoft, Glauber, hybrids). Every single graph with the soft line at an effective vertex is suppressed.
 
 **ZZ.** None of the 19 ZZ graphs has a gluon at a hard vertex. The tree-level identity at the Z vertex holds exactly (36 off-shell cases), with no contact term; its three controls fail.
 

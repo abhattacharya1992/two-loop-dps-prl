@@ -21,7 +21,8 @@ X_mu = X + L_*, L_* = ln[mu^2/(Q_*^2 e^{-i pi})], as in eq. (7.1).
 
 Conditional result: in units of C_1 (nu = 0) and K (nu = 2), the three-loop amplitude is a polynomial in G whose coefficients of
 G^5, G^4, G^3 (nu = 0) and G^4, G^3, G^2 (nu = 2) depend only on Dc, beta0, B, g1, r0, h and L_*, all known; the
-next coefficient contains DG1, beta1, h2 and the boundary term r1_3, which this analysis does not fix. An independent
+next coefficient contains DG1, beta1 and the boundary term r1_3, which this analysis does not fix; the two-loop
+hard constant h2 first enters one power lower, as 2 h2 G (nu = 0) and 2 h2 (nu = 2), together with r0_3. An independent
 r2_3 X^2 term would shift the G^3 coefficient by 4 r2_3/3 (nu = 0) and the G^2 coefficient by 4 r2_3 (nu = 2).
 The checks below verify the algebra within the boundary ansatz, not the absence of such a term. The script
 prints the coefficients for gluon splittings (gg -> HH: Dc = C_A, B = 2 beta0, h = C_A(-L^2 + zeta2) with
