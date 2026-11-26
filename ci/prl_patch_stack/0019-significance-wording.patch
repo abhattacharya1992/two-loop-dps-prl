@@ -1,0 +1,58 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+index b1ead53..96e096c 100644
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -84,8 +84,9 @@ common cusp colour factor $\DD$: gluon splitting has
+ $\DD=C_A$, connecting the leading-colour channel to planar
+ $\mathcal N=4$ self-crossing~\cite{Korchemskaya:1994qp,Dixon:2016epj},
+ while quark splitting has $\DD=-1/N_c$.
+-The normalised quark-channel cubic coefficient is subleading
+-in colour and opposite in sign.
++The quark channel therefore distinguishes $\DD$ from $C_A$: its
++normalised cubic coefficient is subleading in colour and has the
++opposite sign.
+ The Glauber term $4i\pi\DD$ in the anomalous dimension
+ agrees with known one-loop infrared evolution and colour
+ conservation~\cite{Becher:2009qa,Becher:2009cu},
+@@ -105,9 +106,10 @@ away from the endpoints. A common tensor kernel, which correlates the two
+ splittings, is contracted with the two hard subprocess
+ amplitudes. The two-loop terms follow from the kernel's
+ evolution and one-loop correction and from the one-loop
+-subprocess amplitudes. We derive the kernel correction analytically
+-from the collinear and soft contributions and parton self-energy
+-corrections, including their helicity and parity dependence.
++subprocess amplitudes. Infrared evolution fixes the scale dependence of the kernel but
++not its finite matching. We derive the matching analytically from
++the collinear and soft contributions and parton self-energy
++corrections, including its helicity and parity dependence.
+ For fixed daughter-parton representations and colour-singlet
+ hard projections, the calculated DPS regions give the
+ same tensor kernel; hard amplitudes and helicity contractions fix the remaining
+@@ -618,18 +620,17 @@ matching functions and the leading logarithms.
+ The two-loop $gg\to HH$, $AA$ and $ZZ$
+ amplitudes confirm the colour and helicity dependence.
+ The cubic logarithm and Glauber phase carry the common
+-colour factor $\DD$, with the quark channel subleading
+-in colour and opposite in sign.
++colour factor $\DD$, which changes sign for quark splitting.
+ The finite matching retains the helicity and parity
+ dependence of the one-loop splitting tensors.
+-For fixed daughter representations and singlet hard
+-projections, the kernel supplies logarithmic DPS benchmarks
+-for massive colour-singlet pairs, including off-shell
+-vector bosons of unequal masses.
+-The separate planar $\mathcal N=4$ comparisons confirm
+-the angular structure; kernel evolution also gives
+-conditional predictions for leading three-loop logarithms
+-under the stated boundary assumptions.
++For the equal-mass projections studied, the kernel and
++lower-loop subprocess amplitudes determine the two-loop DPS
++asymptotics. The kernel also provides logarithmic benchmarks
++for off-shell vector bosons of unequal masses.
++The planar $\mathcal N=4$ comparisons confirm the angular
++structure. The conditional three-loop logarithms provide
++explicit predictions against which three-loop amplitudes
++can test the factorised form and its boundary conditions.
+ 
+ \begin{acknowledgments}
+ I thank IFIC, University of Valencia, and Prof. Francisco Campanario for providing the computing resources used in this work.
