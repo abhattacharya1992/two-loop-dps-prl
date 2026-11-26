@@ -1,0 +1,86 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+index 96e096c..8be0bb4 100644
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -69,8 +69,10 @@ We determine a common two-loop amplitude kernel for the double parton scattering
+ 
+ \maketitle
+ 
+-\textit{Introduction:} The $p_T\to0$ double parton scattering
+-(DPS) singularity in gluon fusion, analysed at one loop by
++\textit{Introduction:} Gluon fusion into pairs of Higgs, $Z$ or
++$W$ bosons is a central process at the LHC, and its two-loop
++amplitudes are singular at small transverse momentum. This
++$p_T\to0$ double parton scattering (DPS) singularity, analysed at one loop by
+ Gaunt and Stirling~\cite{Gaunt:2011xd}, is a physical-region
+ Landau singularity: each gluon splits into two nearly on-shell
+ massless partons that fuse pairwise into two massive colour
+@@ -256,10 +258,7 @@ for $g\to gg$, reflecting the colour factors in
+ $\DD$; $\beta_0$ does not enter the quadratic
+ coefficient, and
+ $Q_*^2=s^{N_c^2}/m^{2(N_c^2-1)}$.
+-For $g\to q\bar q$, the Fourier transform is
+-performed order by order in $a_s$, since the
+-unexpanded large-$b$ exponent does not yield
+-a convergent real-$b$ Fourier integral.
++
+ 
+ 
+ The one-loop coefficients follow from the residues of the pinch~\cite{Gaunt:2011xd}.
+@@ -544,18 +543,7 @@ $\M_2(\G)/K=\int_0^\infty ds\,e^{-s}C_1^{-1}
+ factor~\cite{Basso:2014bfkl,CaronHuot:2019vjl}.
+ 
+ 
+-The region calculation in planar $\mathcal N=4$ theory,
+-combined with the hard amplitudes and BDS-like
+-normalisation, yields $\kappa_1=\zeta_2$, with
+-deviations below \kappaOneReg{} for \nFourRegPairs{}
+-pairs of splitting fractions in the four-dimensional
+-helicity scheme. The $\mathcal N=4$ field content
+-cancels the rational helicity-dependent term, giving
+-identical finite matching coefficients for the two
+-angular components. The Supplemental Material details
+-the normalisation and analytic continuation to $2\to4$
+-kinematics, including the phase in
+-Eq.~(\ref{eq:imK}).
++
+ 
+ 
+ 
+@@ -785,6 +773,20 @@ The phase cancels for incoming--outgoing pairs
+ ($\sigma_2<0$). Direct longitudinal integration checks
+ \glauberConfigs{} configurations in a two-loop graph~\cite{SM}.
+ 
++\textit{Appendix D: Finite matching in planar $\mathcal N=4$ theory:}
++The region calculation in planar $\mathcal N=4$ theory,
++combined with the hard amplitudes and BDS-like
++normalisation, yields $\kappa_1=\zeta_2$, with
++deviations below \kappaOneReg{} for \nFourRegPairs{}
++pairs of splitting fractions in the four-dimensional
++helicity scheme. The $\mathcal N=4$ field content
++cancels the rational helicity-dependent term, giving
++identical finite matching coefficients for the two
++angular components. The Supplemental Material details
++the normalisation and analytic continuation to $2\to4$
++kinematics, including the phase in
++Eq.~(\ref{eq:imK}).
++
+ %\input{tables/table_threeloop_letter.tex}
+ 
+ \input{sm_nocite.tex}
+diff --git a/paper2/manuscript_prl/supplement.tex b/paper2/manuscript_prl/supplement.tex
+index 208f323..ba9d7d6 100644
+--- a/paper2/manuscript_prl/supplement.tex
++++ b/paper2/manuscript_prl/supplement.tex
+@@ -2196,7 +2196,10 @@ The logarithm in Eq.~(\Lref{eq:rg}) is therefore
+ \label{eq:Gq}
+ \end{equation}
+ where $\G$ is defined in Eq.~(\ref{eq:Gdef})
+-and $x=(1+\beta)/2$.
++and $x=(1+\beta)/2$. For $g\to q\bar q$, the Fourier
++transform is performed order by order in $a_s$, since
++the unexpanded large-$b$ exponent does not yield a
++convergent real-$b$ Fourier integral.
+ 
+ At leading power, the sum of ultrasoft gluon
+ attachments to the parent and daughter partons
