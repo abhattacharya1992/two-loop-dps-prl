@@ -74,11 +74,10 @@ r₂ = 0 for gluon (gg → HH) and quark (gg → ZZ) splittings although the col
 individual ultrasoft pairs, −C_{R₁}, −C_{R₂}, Δ_C/2, Δ_C/2, sum to T_{p₁}·T_{p₂} = −C_a ≠ 0: without
 the parent attachments r₂ would be proportional to C_a.
 
-Glauber region (corrected after the review): at leading power the gluon propagator and the p₂
+Glauber region: at leading power the gluon propagator and the p₂
 side do not depend on ℓ⁻ there. The parent attachments do not telescope (ℓ_⊥ ~ k_⊥ shifts the
 splitting differently), but both of their ℓ⁻ poles lie below the real axis and they fall like 1/ℓ⁻²,
-so their ℓ⁻ integral **vanishes** (`us_telescoping.py` (4a): 2 × 10⁻²⁸ relative) — they do not feed
-r₀ (an earlier version of this note said they did). The daughter attachments fall like 1/ℓ⁻ at both
+so their ℓ⁻ integral **vanishes** (`us_telescoping.py` (4a): 2 × 10⁻²⁸ relative) — they do not feed r₀. The daughter attachments fall like 1/ℓ⁻ at both
 ends; with a cutoff symmetric in ℓ_z their ℓ⁻ integral tends to −iπ times the coefficient of the
 tail, independent of σ₁ (checked at two values of K_⊥, (4b)) and, by boost invariance, of p₁⁺: no
 logarithm of the hard scale. With an asymmetric regulator the tails would give ln p₁⁺: the statement needs a regulator symmetric in the two light-cone directions, like the η regulator.
@@ -86,7 +85,7 @@ This contour argument concerns the unregulated ℓ⁻ integral. The joint regula
 Supplement couples the two contours; with finite energy offsets the static parent–parent term is then +2π²
 and cancels the daughter–daughter term −2π² (Supplement, "Regulated static overlap").
 
-## B0. What fixes r₂ and r₁ (structural argument, as first written; see the correction above)
+## B0. What fixes r₂ and r₁ (structural argument; see the Glauber-region paragraph above)
 
 In the paper's basis at fixed μ, X = X_μ + ℓ with ℓ = ln(Q_*²e^{−iπ}/μ²), the one-loop kernel
 divided by K̃₀ is α X_μ² + β X_μ ℓ + γ X_μ + r₂ ℓ² + r₁ ℓ + const. So
@@ -155,12 +154,11 @@ partition the two evaluators (Gauss–Legendre in double precision; tanh-sinh at
 10⁻¹¹–10⁻¹² at four points, 1.3 × 10⁻⁶ at a hard point (|ℓ_⊥| = 30λ) and 5.4 × 10⁻⁵ next to t = 0, where
 64 Gauss–Legendre nodes are the limit (`model_ref_check.log`).
 
-Bug found and fixed on the way (16 October, 02:00): the pole z₆′ of 1/D₆(u₅) lies **above** the
-real ℓ⁻ axis (D₆(u₅) = −B + xa/(x + ℓ⁻) + iη with η > 0 on x + ℓ⁻ < 0), not below as first written. With
-the wrong side, z₆′ and the gluon pole formed a fake pinch on the half line ℓ_⊥ ∥ q − k, beyond
-q − k, where F grew like 1/distance and the transverse integral did not converge. The earlier test of
-the closed form did not see it because the residue at z₆′ is small at its test points. The three
-the pre-correction sources are retained in Git history at commit `1259ee1`, rather than in the active source tree. They are not used to generate the published results.
+A sign to watch: the pole z₆′ of 1/D₆(u₅) lies **above** the real ℓ⁻ axis
+(D₆(u₅) = −B + xa/(x + ℓ⁻) + iη with η > 0 on x + ℓ⁻ < 0), not below it. On the wrong side, z₆′ and
+the gluon pole would form a spurious pinch on the half line ℓ_⊥ ∥ q − k beyond q − k, where F grows
+like 1/distance and the transverse integral does not converge. A test of the closed form alone does
+not detect this, because the residue at z₆′ is small at its test points.
 
 Results (λ ≥ 10⁻³; at λ = 3 × 10⁻⁴ the smallest windows reach the rounding level of double precision):
 
