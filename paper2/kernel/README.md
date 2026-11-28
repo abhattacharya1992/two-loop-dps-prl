@@ -158,7 +158,8 @@ A sign to watch: the pole z₆′ of 1/D₆(u₅) lies **above** the real ℓ⁻
 (D₆(u₅) = −B + xa/(x + ℓ⁻) + iη with η > 0 on x + ℓ⁻ < 0), not below it. On the wrong side, z₆′ and
 the gluon pole would form a spurious pinch on the half line ℓ_⊥ ∥ q − k beyond q − k, where F grows
 like 1/distance and the transverse integral does not converge. A test of the closed form alone does
-not detect this, because the residue at z₆′ is small at its test points.
+not detect this, because the residue at z₆′ is small at its test points. The sources from before this
+correction remain in the Git history at commit `1259ee1`; they are not used for the published results.
 
 Results (λ ≥ 10⁻³; at λ = 3 × 10⁻⁴ the smallest windows reach the rounding level of double precision):
 

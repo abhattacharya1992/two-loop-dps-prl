@@ -20,7 +20,10 @@
 %prstper,
 %floatfix,
 ]{revtex4-2}
+\usepackage{xcolor}
 \usepackage{psfrag,slashed,cancel,array,graphicx,hyperref}
+% Text new in this revision is shown in red for checking; the wrappers are removed before release.
+\newcommand{\nw}[1]{\textcolor{red}{#1}}
 \usepackage{subfigure}
 %\usepackage[justification=justified]{subcaption}
 % \usepackage[labelfont=bf,labelsep=quad,justification=justified]{caption}
@@ -97,6 +100,9 @@ figures here carry the prefix~S; unprefixed references refer to the Letter.
 The crossed box develops a DPS pinch when the four
 internal partons become nearly on shell and collinear
 to the incoming gluons~\cite{Gaunt:2011xd}.
+\nw{We rederive it here because its normalisation, including the
+one-loop coefficients and helicity overlaps defined below, enters
+every two-loop comparison in the Letter.}
 We first consider effective scalar and pseudoscalar
 vertices, followed by massless quark loops.
 
@@ -284,7 +290,7 @@ unpolarised, two longitudinally polarised and two
 linearly polarised gluons,
 $T_{g\to gg}=2C_A[\frac{1-x}{x}+\frac{x}{1-x}+x(1-x)]$,
 $T_{g\to\Delta g\Delta g}=2C_A[2-x(1-x)]$ and
-$T_{g\to\delta g\delta g}=2C_Ax(1-x)$,
+$T_{g\to\delta g\delta g}=2C_Ax(1-x)$, \nw{the overlaps satisfy}
 \begin{equation}
 \begin{aligned}
 2C_AF_S&=T_{g\to gg}+T_{g\to\Delta g\Delta g}
@@ -412,9 +418,9 @@ the Coleman-Norton interpretation~\cite{Coleman:1965xm}.
 %
 The reduced triangle and bubble integrals
 have no additional singularity at $p_T=0$.
-Infrared subtraction terms are proportional
+Infrared \nw{(IR)} subtraction terms are proportional
 to the tree amplitude,
-$\M_2^{(0)}=O(p_T^2)$.
+$\M_2^{(0)}=\nw{\mathcal{O}}(p_T^2)$.
 Spurious inverse Gram factors introduced
 by tensor reduction~\cite{Passarino:1978jh}
 cancel in the full amplitude.
@@ -514,11 +520,11 @@ with the hard amplitudes is
 H_1^{\lambda_k\lambda_r}\,H_2^{\lambda_{\bar k}\lambda_{\bar r}}\,
 \widetilde{\mathcal K}^{\lambda_1\lambda_2}_{\lambda_k\lambda_{\bar k}\lambda_r\lambda_{\bar r}}(\bb),
 \qquad
-\widetilde{\mathcal K}=a_s\widetilde{\mathcal K}_0+a_s^2\widetilde{\mathcal K}^{(1)}+O(a_s^3),
+\widetilde{\mathcal K}=a_s\widetilde{\mathcal K}_0+a_s^2\widetilde{\mathcal K}^{(1)}+\nw{\mathcal{O}}(a_s^3),
 \label{eq:tensorfact}
 \end{equation}
 where $H_i^{\lambda\lambda'}$ are the
-infrared-subtracted on-shell amplitudes
+\nw{IR-subtracted} on-shell amplitudes
 for the two $2\to1$ subprocesses. Colour
 indices are also contracted.
 Equation~(\Lref{eq:factorised}) suppresses
@@ -598,7 +604,7 @@ leaves the four DPS propagators near shell.
 Both longitudinal pinches are then preserved.
 Expanding the hard subgraph about the pinch
 gives the one-loop correction to the corresponding
-hard subprocess. Its infrared-subtracted part
+hard subprocess. Its \nw{IR-subtracted} part
 enters $H_1^{(1)}$ or $H_2^{(1)}$.
 %
 A hard correction to an incoming splitting
@@ -609,7 +615,7 @@ covariant gauge, the bare hard integral is
 scaleless in dimensional regularisation,
 and the splitting correction is assigned
 to the collinear region. This does not remove
-its separate ultraviolet (UV) and infrared (IR)
+its separate ultraviolet (UV) and \nw{IR}
 counterterms. The argument does not apply
 diagram by diagram in axial gauge, where
 $(n\cdot k)^2/n^2$ introduces another scale.
@@ -636,9 +642,12 @@ $\ell\to\ell+\beta p_3$, so that $p_3$ flows
 only through the hard path. All soft and
 collinear propagators then have no dependence
 on the transverse momentum $\qq$.
-The hard propagators have nonzero denominators
+\nw{In the hard region, the} hard propagators have nonzero denominators
 as $\qq\to0$ and can be expanded in powers
-of $\qq$. The integration variables of the
+of $\qq$\nw{. The endpoint of the momentum-fraction integration at
+which the connecting line becomes soft belongs to the soft region,
+where it is the soft coupling at the effective vertices treated
+under the soft contributions below}. The integration variables of the
 soft and collinear parts are unchanged by
 this expansion. Therefore each term from
 these regions, including the overlap
@@ -708,7 +717,7 @@ $k^2\sim\lambda^2s$, whereas
 $(k+\ell)^2\simeq2k\cdot\ell\sim\lambda s$.
 A soft gluon emitted before an incoming
 gluon splits instead changes the squared
-momentum of one daughter by $O(\lambda s)$.
+momentum of one daughter by $\nw{\mathcal{O}}(\lambda s)$.
 We treat these attachments separately.
 Couplings to the incoming gluons are leading
 at the Glauber and ultrasoft scalings and
@@ -757,7 +766,7 @@ The right-hand side vanishes for on-shell
 daughter gluons contracted with physical
 polarisation vectors. In the DPS region,
 $k^2,r^2\sim\lambda^2s$, its contribution
-is suppressed by $O(\lambda)$ after applying
+is suppressed by $\nw{\mathcal{O}}(\lambda)$ after applying
 the Ward identities of the incoming
 splittings. Thus the longitudinal ($K$)
 part of the soft propagator gives no
@@ -944,7 +953,7 @@ $r_1=r_2=0$ gives, at fixed $\bb$,
 \big|\widetilde{\mathcal K}\big|^2
 =a_s^2\big|\widetilde{\mathcal K}_0\big|^2
 \Big\{1+2a_s\,\mathrm{Re}\Big[\DD X_\mu^2
--2\DD X X_\mu+BX_\mu+r_0\Big]+O(a_s^2)\Big\}.
+-2\DD X X_\mu+BX_\mu+r_0\Big]+\nw{\mathcal{O}}(a_s^2)\Big\}.
 \label{eq:Ksquared}
 \end{equation}
 The amplitude and its complex conjugate have the same
@@ -998,7 +1007,7 @@ The lowest-order kernel contains one splitting
 from each incoming gluon and starts at
 $a_s(\mu_b)$, where $\mu_b=b_0/b$.
 Using
-$a_s(\mu_b)=a_s(\mu)[1+\beta_0a_s(\mu)X_\mu]+O(a_s^3)$
+$a_s(\mu_b)=a_s(\mu)[1+\beta_0a_s(\mu)X_\mu]+\nw{\mathcal{O}}(a_s^3)$
 and evolving Eq.~(\Lref{eq:gammaK}) from
 $\mu_b$ gives Eq.~(\Lref{eq:kernel}).
 Evolution fixes the scale dependence but leaves
@@ -1017,7 +1026,7 @@ independent of $b$.
 Expressing the lowest-order coupling at $Q_*$
 instead of $\mu_b$ requires a corresponding
 change in the boundary:
-$a_s(\mu_b)=a_s(Q_*)[1+\beta_0a_s(Q_*)(X+i\pi)]+O(a_s^3)$.
+$a_s(\mu_b)=a_s(Q_*)[1+\beta_0a_s(Q_*)(X+i\pi)]+\nw{\mathcal{O}}(a_s^3)$.
 Imposing a boundary without logarithms at
 $Q_*$ would instead replace $B$ by
 $B-\beta_0$. Throughout this work, the
@@ -1420,7 +1429,7 @@ of a Sudakov triangle with two off-shell legs.
 We calculate $\widetilde{\mathcal K}^{(1)}$ in impact parameter space at
 $\mu=\mu_b$, where
 $\widetilde{\mathcal K}=a_s\widetilde{\mathcal K}_0+
- a_s^2\widetilde{\mathcal K}^{(1)}+O(a_s^3)$.
+ a_s^2\widetilde{\mathcal K}^{(1)}+\nw{\mathcal{O}}(a_s^3)$.
 The evolution terms vanish at this scale. With the boundary condition
 supported in Sec.~\ref{app:boundary}, the finite real correction in
 minimal subtraction is $r_0\widetilde{\mathcal K}_0$.
@@ -1464,6 +1473,9 @@ corrections and Wilson-line couplings to the quark, antiquark and
 parent gluon. For $g\to gg$, the diagrams comprise gluon, ghost
 and quark triangles, four-gluon vertex bubbles on either daughter,
 and Wilson line couplings to the parent and daughter gluons.
+\nw{The Wilson-line couplings of $\mathcal B_{n\perp}$ include the
+terms from $W_n^\dagger A_\perp^\mu W_n$ and from
+$g_s^{-1}W_n^\dagger i\partial_\perp^\mu W_n$.}
 Both orientations of the ghost and quark loops are included.
 Diagrams containing both a Wilson line and a four-gluon vertex
 from $\mathcal B_{n\perp}$ vanish in Feynman gauge because
@@ -1674,14 +1686,14 @@ I_{-1,0}=
 \frac1{\epsilon^2}
 +\frac{\ln(1-x)}{\epsilon}
 +\zeta_2-2\operatorname{Li}_2(x)
--\frac12\ln^2(1-x)+O(\epsilon).
+-\frac12\ln^2(1-x)+\nw{\mathcal{O}}(\epsilon).
 \label{eq:r0masterex}
 \end{equation}
 
 For $g\to q\bar q$, the eight diagrams include vertex
 corrections and Wilson-line contributions.
 The additional Dirac structure cancels separately
-in the $C_F$ and $C_A$ parts, leaving the tree splitting
+in the $C_F$ and $C_A$ parts \nw{through $\mathcal{O}(\epsilon^0)$}, leaving the tree splitting
 multiplied by
 \begin{equation}
 \begin{aligned}
@@ -1746,9 +1758,12 @@ gg\to AA:\quad&
 \end{aligned}
 \]
 for $\nu=0$ and $\nu=2$, respectively.
-The terms proportional to $\rho_s$ and $c_4$,
-together with the Fourier transform of $T_4$,
-determine the helicity dependence.
+\nw{These coefficients are given before the Fourier transform of
+$T_4$ described under the helicity structures above. After it,
+$c_1\to c_1+c_4/2$, $c_2\to c_2-(1-x)c_4/2$, $c_3\to c_3-xc_4/2$
+and $c_4\to-c_4$. The terms proportional to $\rho_s$ and $c_4$
+then give the rational current of Eq.~(\ref{eq:r0rational}) and
+determine the helicity dependence.}
 Combining the one-loop corrections with the soft
 contribution and parton self-energy terms gives
 Eq.~(\Lref{eq:r0g}) for both angular components.
@@ -2080,7 +2095,7 @@ I^{(1)}=-\frac{e^{\epsilon\gamma_E}}{\Gamma(1-\epsilon)}
 Terms proportional to $\M^{(0)}$, including
 $4I^{(2)}\M^{(0)}$, do not generate leading
 DPS logarithms: $\M_1^{(0)}$ is independent
-of $p_T$, while $\M_2^{(0)}=O(p_T^2)$.
+of $p_T$, while $\M_2^{(0)}=\nw{\mathcal{O}}(p_T^2)$.
 %
 Expanding
 $(p_T^2/\mu_R^2)^{-\epsilon}
@@ -2123,7 +2138,7 @@ contributions are equal in magnitude and
 opposite in sign to the finite-remainder
 coefficients. The corresponding terms in
 the unrenormalised, unsubtracted two-loop
-amplitude at $O(\epsilon^0)$ therefore
+amplitude at $\nw{\mathcal{O}}(\epsilon^0)$ therefore
 have twice the finite-remainder coefficients.
 %
 For example, the UV counterterm
@@ -2219,7 +2234,7 @@ C_1\Big[\frac{4}{3N_c}\,\G_q^3
 -6C_F\,\G_q^2\Big]\\
 &=C_1\Big[\frac{4}{3N_c}\,\G^3
 +\Big(\frac{2(N_c^2+1)}{N_c}
-\ln[x(1-x)]-6C_F\Big)\G^2\Big]+O(\G).
+\ln[x(1-x)]-6C_F\Big)\G^2\Big]+\nw{\mathcal{O}}(\G).
 \end{aligned}
 \label{eq:quarks}
 \end{equation}
@@ -2927,13 +2942,28 @@ $F_A=1/[x(1-x)]-2x(1-x)$
 and $W=[x^4+(1-x)^4]/[x(1-x)]$.
 %
 The region calculation of Sec.~\ref{app:regions}
-gives these rational contributions. Their
+gives these rational contributions\nw{ directly, at momentum
+fraction $x$. In momentum space, the rational part of the incoming
+current, with the tree coefficient of $S_1$ set to one, is
+$\frac{C_A-2T_Fn_f}{3}(2T_4-S_2-S_3)$, and the Fourier transform
+of $T_4$ gives Eq.~(\ref{eq:r0rational})}. Their
 coefficient $(C_A-2T_Fn_f)/3$ is that of the
 rational part of the one-loop splitting
-amplitudes~\cite{Bern:1999ry,Kosower:1999xi};
-for the incoming splitting these amplitudes
-enter crossed, with splitting fraction $1/x$
-and reversed helicity of the crossed parent.
+amplitudes~\cite{Bern:1999ry,Kosower:1999xi,Buccioni:2026mfg}\nw{, given
+in time-like and space-like kinematics. In both cases the on-shell
+daughters are final-state partons, whereas here both daughters
+enter hard vertices. For} the incoming splitting these amplitudes
+enter crossed\nw{. At the pole of the DPS loop where the daughter
+with momentum fraction $1-x$ is on shell, the splitting fraction is
+$1/x$ and the helicity of the crossed parent is reversed; at the
+other pole the fraction is $1/(1-x)$. Compared with the time-like
+current, the like-helicity term is unchanged, while the
+helicity-flip term, which carries the spin-three structure, has the
+opposite sign. Inserting the time-like amplitude at fraction $x$
+without crossing would reverse the sign of the $\nu=2$ entries in
+Eq.~(\ref{eq:r0paritymatrix}). The on-shell amplitudes fix the
+coefficient and the signs; the complete off-shell current follows
+from the region calculation}.
 Adding the remaining collinear contributions and
 the soft and parton self-energy terms of
 Sec.~\ref{app:regions} gives the complete finite
@@ -3780,7 +3810,7 @@ We use the common dimensional conversion
 r_\Gamma=e^{\gamma_E\epsilon}
 \frac{\Gamma(1+\epsilon)\Gamma^2(1-\epsilon)}
 {\Gamma(1-2\epsilon)}
-=1-\tfrac12\zeta_2\epsilon^2+O(\epsilon^3).
+=1-\tfrac12\zeta_2\epsilon^2+\nw{\mathcal{O}}(\epsilon^3).
 \label{eq:rgamma}
 \end{equation}
 Relative to the box convention of
