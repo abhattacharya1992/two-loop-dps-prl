@@ -9,6 +9,7 @@ authors:
   - family-names: Bhattacharya
     given-names: Arunima
 repository-code: https://github.com/abhattacharya1992/two-loop-dps-prl
+doi: 10.5281/zenodo.24630401
 abstract: >-
   Reproducible code, retained numerical data and validation checks for
   leading two-loop double-parton-scattering logarithms and finite matching

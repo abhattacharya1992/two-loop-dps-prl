@@ -19,7 +19,7 @@ jobs:
         with:
           python-version: '3.12'
           cache: pip
-      - name: Verify twenty patches against assembled release base
+      - name: Verify twenty-one patches against assembled release base
         shell: bash
         run: |
           set -euo pipefail
@@ -28,7 +28,7 @@ jobs:
           scratch="$(mktemp -d)"
           trap 'git worktree remove --force "$scratch/source" >/dev/null 2>&1 || true; rm -rf "$scratch"' EXIT
           git worktree add --detach "$scratch/source" "$base_sha"
-          for patch in 0005-equal-mass-survey.patch 0006-verification-checks-reference.patch 0007-factorisation-sentence.patch 0008-presentation-corrections.patch 0009-normalisation-corrections.patch 0010-opening-paragraph.patch 0011-abstract.patch 0012-validation-and-credit.patch 0013-referee-fixes.patch 0014-n4-table-reference.patch 0015-post-review-edits.patch 0016-p1-increment-and-capability.patch 0017-qualify-equal-mass-asymptotics.patch 0018-audit-follow-ups.patch 0019-significance-wording.patch 0020-release-cleanup.patch 0021-motivation-and-end-matter.patch 0022-lead-with-result.patch 0023-final-read-and-review-edits.patch 0024-letter-final.patch; do
+          for patch in 0005-equal-mass-survey.patch 0006-verification-checks-reference.patch 0007-factorisation-sentence.patch 0008-presentation-corrections.patch 0009-normalisation-corrections.patch 0010-opening-paragraph.patch 0011-abstract.patch 0012-validation-and-credit.patch 0013-referee-fixes.patch 0014-n4-table-reference.patch 0015-post-review-edits.patch 0016-p1-increment-and-capability.patch 0017-qualify-equal-mass-asymptotics.patch 0018-audit-follow-ups.patch 0019-significance-wording.patch 0020-release-cleanup.patch 0021-motivation-and-end-matter.patch 0022-lead-with-result.patch 0023-final-read-and-review-edits.patch 0024-letter-final.patch 0025-abstract-and-doi.patch; do
             echo "Applying $patch"
             git -C "$scratch/source" apply --check "$GITHUB_WORKSPACE/ci/prl_patch_stack/$patch"
             git -C "$scratch/source" apply --whitespace=error "$GITHUB_WORKSPACE/ci/prl_patch_stack/$patch"
@@ -46,7 +46,7 @@ jobs:
             cmp "$scratch/source/$path" "$GITHUB_WORKSPACE/$path"
           done
           grep -F '\ref{tab:n4letter}' "$scratch/source/paper2/manuscript_prl/letter.tex"
-          echo "PASS: 0005-0024 applied with real git apply to assembled base and matches committed manuscript"
+          echo "PASS: 0005-0025 applied with real git apply to assembled base and matches committed manuscript"
       - name: Install scientific packages
         run: python -m pip install -r requirements-pinned.txt
       - name: Verify archived region cache provenance

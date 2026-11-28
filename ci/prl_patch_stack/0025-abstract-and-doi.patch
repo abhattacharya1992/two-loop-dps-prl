@@ -1,0 +1,23 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+index 2431e93..9483bff 100644
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -64,7 +64,7 @@ E-46980 Paterna, Valencia, Spain}
+ %\affiliation{Theory Division, IFIC, University of Valencia-CSIC, E-46980 Paterna, Valencia, Spain}
+ 
+ \begin{abstract}
+-Gluon-fusion amplitudes for massive colour-singlet pairs have a double parton scattering singularity as $p_T\to0$. We determine its two-loop kernel and analytic finite matching for gluon and massless-quark splittings. A single colour factor controls the cubic logarithm and a Glauber phase that agrees with known infrared evolution; for quark splitting it is subleading in colour and reverses sign. Two-loop $gg\to HH$ and $AA$ amplitudes with effective gluon vertices and massless-quark $gg\to ZZ$ amplitudes confirm the predictions, which apply equally to $\gamma^*\gamma^*$ and $W^+W^-$.
++We extend the factorised form of double parton scattering singularities in gluon fusion amplitudes for massive colour-singlet pairs to two loops. For the equal-mass projections studied, a common tensor kernel with analytic finite matching gives the singular terms from lower-loop subprocess amplitudes. The cubic logarithm and Glauber phase share a colour factor, $C_A$ for gluon and $-1/N_c$ for quark splitting; the phase agrees with infrared evolution. Two-loop $gg\to HH,AA$ amplitudes with effective gluon vertices and $gg\to ZZ$ amplitudes with massless-quark loops confirm the predictions.
+ \end{abstract}
+ 
+ \maketitle
+@@ -636,7 +636,8 @@ The author takes full responsibility for the content of this Letter.
+ \textit{Data availability:} The scripts, amplitude data, numerical
+ results and validation tests accompanying this work are supplied in the
+ \texttt{anc/} directory of the arXiv source archive and in the companion
+-repository at \url{https://github.com/abhattacharya1992/two-loop-dps-prl}.
++repository at \url{https://github.com/abhattacharya1992/two-loop-dps-prl},
++archived at \href{https://doi.org/10.5281/zenodo.24630401}{doi:10.5281/zenodo.24630401}.
+ The additional $gg\to V_1^*V_2^*$ scan records and precision checks are in \texttt{paper2/unequal\_virtuality/} of the companion repository.
+ Re-evaluation from the original published two-loop amplitudes requires
+ the external inputs identified in the repository README.
