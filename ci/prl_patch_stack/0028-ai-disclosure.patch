@@ -1,0 +1,52 @@
+diff --git a/paper2/manuscript_prl/letter.tex b/paper2/manuscript_prl/letter.tex
+index 8f5ffdf..54b0cdf 100644
+--- a/paper2/manuscript_prl/letter.tex
++++ b/paper2/manuscript_prl/letter.tex
+@@ -626,13 +626,12 @@ can test the factorised form and its boundary conditions.
+ 
+ \begin{acknowledgments}
+ I thank IFIC, University of Valencia, and Prof. Francisco Campanario for providing the computing resources used in this work.
+-ChatGPT (OpenAI) and Claude (Anthropic) were used to
+-draft notes, draft and debug code, and organise the Git
+-repository.
+-%Their use in the computational work and the verification procedures are described in the Supplemental Material~\cite{SM}.
++%
++Claude Opus 5.5 (Anthropic) and ChatGPT 6 (OpenAI) were used to facilitate and debug code, validate intermediate steps of the derivations, draft and edit parts of the text, and organise the Git repository.
+ The author takes full responsibility for the content of this Letter.
+ \end{acknowledgments}
+ 
++
+ \textit{Data availability:} The scripts, amplitude data, numerical
+ results and validation tests accompanying this work are supplied in the
+ \texttt{anc/} directory of the arXiv source archive and in the companion
+diff --git a/paper2/manuscript_prl/supplement.tex b/paper2/manuscript_prl/supplement.tex
+index 218635f..dfecb6e 100644
+--- a/paper2/manuscript_prl/supplement.tex
++++ b/paper2/manuscript_prl/supplement.tex
+@@ -2036,19 +2036,13 @@ For quark splittings, the predictions use $\DD$ and $B$ of Sec.~\ref{sec:quarkpr
+ 
+ \paragraph{Conclusion: }
+ The amplitude tests of Part~II, the region calculations and the planar $\mathcal N=4$ comparisons agree with the kernel description at two loops. Under the boundary conditions of Sec.~\ref{sec:threeloop}, its evolution fixes the three-loop logarithms given there.
+-\paragraph{Use of AI tools: }
+-ChatGPT (OpenAI) and Claude (Anthropic) assisted
+-with research notes,
+-code development and debugging, and
+-repository organisation. The implementations
+-were validated through symbolic checks,
+-separate amplitude-algebra calculations,
+-numerical precision controls and variations
+-of the fitting procedure. Shared dependencies
+-between checks are identified in the text.
+-The author reviewed the results and takes
+-responsibility for their accuracy and
+-scientific interpretation.
++%
++%
++%
++\paragraph{Use of AI tools:}
++The author designed the research and performed the core derivations. Claude Opus 5.5 (Anthropic) and ChatGPT 6 (OpenAI) were used primarily for validation and confirmation (repeating intermediate derivation steps as checks), as well as assisting with code debugging, text editing, and organising the Git repository. The author reviewed all outputs and takes full responsibility for the results.
++%
++The released scripts generate every table and quoted number, and the predictions are tested against published two-loop amplitudes~\cite{Banerjee:2018lfq,Bhattacharya:2019oun,vonManteuffel:2015msa,Dixon:2016epj,CaronHuot:2019vjl} calculated before these tools were available. The code was tested by the checks in Sec.~\ref{app:eval} and by the check without fits in Sec.~\ref{sec:r0}.
+ 
+ \bibliography{references}
+ 
