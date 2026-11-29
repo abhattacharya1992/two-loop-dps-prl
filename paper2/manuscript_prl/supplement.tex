@@ -1606,7 +1606,12 @@ The amplitude subtracted in the $q_T$ scheme is therefore the minimally subtract
 \paragraph{Extracted finite coefficients: }
 This paragraph gives the main result of the section. The constant $r_0$ read off the amplitudes is real and agrees with the closed forms of Eqs.~(\Lref{eq:r0g}) and~(\Lref{eq:r0q}).
 
-\textit{Imaginary part.} After the scheme conversion and the subtraction of the known terms in Eq.~(\ref{eq:r0read}), the imaginary parts are consistent with zero in every tested colour and helicity component, including the eight $ZZ$ helicity configurations. The largest of the \glauberValues{} values from \glauberProcs{} is $\glauberImag$, and each is at most $\glauberImagRatio$ of its own fit window change. The known phases, from Eq.~(\Lref{eq:imK}) and the hard functions, therefore account for the whole imaginary part, so the Glauber region adds no finite constant.
+\textit{Imaginary part.} After the scheme conversion and the subtraction of the known terms in Eq.~(\ref{eq:r0read}), the imaginary parts are consistent with zero in every tested colour and helicity component, including the eight $ZZ$ helicity configurations. The largest of the \glauberValues{} values from \glauberProcs{} is $\glauberImag$, and each is at most $\glauberImagRatio$ of its own fit window change.
+%The known phases, from Eq.~(\Lref{eq:imK}) and the hard functions, therefore account for the whole imaginary part, so the Glauber region adds no finite constant.
+The extracted imaginary parts therefore agree with the phases from Eq.~(\Lref{eq:imK}) and the hard functions in the tested projections.
+This tests the absence of an additional imaginary matching term
+at $\mu=\mu_b$ in the adopted prescription.
+
 
 \textit{Real part.} With $T_F=1/2$, the extracted values agree with the closed forms to $\rzFitHH$ for $HH$ and $\rzFitZZ$ for $ZZ$, smaller than the maximum fit window changes of $\rzBoundHH$ and $\rzBoundZZ$. The eight $ZZ$ projections, including parity partners, agree with one another to $\rzZZspread$, as expected because $r_0$ for quark splittings does not depend on the daughter helicities (Sec.~\ref{sec:r0regions}). Tables~\ref{tab:r0zz} and~\ref{tab:r0amp} list the values, and \texttt{paper2/r0/data/} of the released code reproduces the extraction.
 
@@ -1622,6 +1627,70 @@ between the last two points and the $|\nu|=2$ residual are
 below \resRatioMax{} of their magnitudes without $r_0$.
 The check uses the same amplitudes as the fits and is not
 an independent test. It is reproduced by \texttt{check/virtual\_interference/check\_residuals.py}.
+
+
+
+\paragraph{Virtual corrections at finite $p_T$: }
+To examine the accuracy of the DPS approximation at finite
+$p_T$, we calculate the interference of the finite two-loop
+amplitude with the corresponding Born amplitude,
+\begin{equation}
+\mathcal V[A]=
+2\,\operatorname{Re}\sum_\lambda R_\lambda^* A_\lambda,
+\end{equation}
+where $\lambda$ denotes the helicity configuration and
+$A_\lambda$ is the amplitude after IR subtraction.
+For class B in $gg\to HH$ and type II in $gg\to AA$,
+$R_\lambda=\M_\lambda^{(0)}$, while for $gg\to ZZ$
+through massless quark loops, $R_\lambda=\M_\lambda^{(1)}$.
+%
+Table~\ref{tab:virtualinterference} compares the results
+obtained using the two highest powers of $\G$ in each
+projection and the complete DPS terms with and without
+$r_0$.
+We use $N_c=3$, $n_f=5$, Catani's IR subtraction scheme
+at $\mu_R=m$ for $HH$ and $AA$, and the $q_T$ subtraction
+scheme at $\mu^2=s$ for $ZZ$.
+All helicity configurations are included in the sum.
+We set $m_H=m_A=125$~GeV and $m_Z=91.1876$~GeV,
+with $m_A$ chosen for illustration.
+%
+\begin{table}[!htb]
+\centering
+\begin{tabular}{lccccc}
+\toprule
+Process & $\beta$ & $p_T$ [GeV] &
+Two highest logs & $r_0=0$ & Full DPS \\
+\midrule
+$gg\to HH$ & $1/2$ & 0.884 & 0.256 & 0.846 & 0.831 \\
+$gg\to AA$ & $1/2$ & 0.884 & 0.282 & 0.831 & 0.815 \\
+$gg\to ZZ$ & $1/4$ & 4.187 & 0.366 & 0.815 & 0.899 \\
+$gg\to ZZ$ & $1/2$ & 5.265 & 0.309 & 0.848 & 0.904 \\
+$gg\to ZZ$ & $2/3$ & 4.586 & 0.300 & 0.882 & 0.893 \\
+\bottomrule
+\end{tabular}
+\caption{Ratios of the approximate and exact results,
+$\mathcal V[A_{\rm approx}]/\mathcal V[A_{\rm exact}]$.
+The $r_0=0$ column omits only the finite kernel matching.
+No coefficients are fitted in this comparison.}
+\label{tab:virtualinterference}
+\end{table}
+
+The complete DPS terms reproduce $82$--$90\%$ of the
+virtual contribution at these points, compared with
+$26$--$37\%$ from the two highest logarithms alone.
+For $ZZ$, including $r_0$ improves the agreement at all
+three points. Regular terms and power corrections also
+contribute at finite $p_T$.
+
+The results refer to the virtual contributions in the
+specified subtraction schemes.
+The calculation is reproduced by
+\texttt{check/virtual\_interference/dps\_virtual.py}.
+
+
+
+
 
 \paragraph{Reconstruction from the amplitudes: }
 We reconstruct the analytic matching functions from the two-loop amplitudes at the three momentum fractions \rzScanX{}, with an ansatz motivated by the one-loop collinear functions.
