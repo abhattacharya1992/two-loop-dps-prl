@@ -78,6 +78,18 @@ they do not silently fetch or recompute all published two-loop amplitudes.
 The HH bookkeeping and RG tests restore their original tracked output files
 after comparing freshly generated values.
 
+The residual check of Sec. S9 of the Supplement compares the stored amplitudes
+with the predicted DPS terms without fits. Its results are stored in
+`virtual_interference_results/`, and `make_tables.py` reads them. To rerun it:
+
+```bash
+python check/virtual_interference/dps_virtual.py --repo . --out virtual_interference_results
+python check/virtual_interference/check_residuals.py virtual_interference_results
+```
+
+The first command reads only the stored amplitude points.
+The second must report that all 56 checks pass before the manuscript is rebuilt.
+
 ## Regenerating the underlying inputs
 
 Fresh numerical evaluation of the published HH, AA and ZZ amplitudes is a

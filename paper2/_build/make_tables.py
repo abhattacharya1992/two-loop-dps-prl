@@ -902,11 +902,10 @@ def r0_fits_part(shh, szz, bhh, bzz):
           '\\bottomrule', '\\end{tabular}',
           '\\caption{The constant $r_0$ of the one-loop kernel read off the two-loop $gg\\to ZZ$ amplitudes with '
           'eq.~(\\ref{eq:r0read}), by colour factor, at the three velocities of the scans, against eq.~(\\ref{eq:r0q}). '
-          'The values shown are those of the first amplitude of each group; the other three amplitudes of each group '
-          f'agree with them to ${sci(spread_zz, 1)}$. The row marked largest difference gives, for each column, the '
-          'largest difference between the amplitudes and the closed form over the four amplitudes of the group and '
-          'the three velocities, and the row marked window shift the largest change of the fitted value when the fit window '
-          'is moved one step up in $\\delta$ (appendix~\\ref{app:fits}).}',
+          'The values are those of the first amplitude of each group, and the other three amplitudes agree with them to '
+          f'${sci(spread_zz, 1)}$. The row \\textit{{largest difference}} is the largest deviation from the closed form over the four '
+          'amplitudes and the three velocities, and the row \\textit{window shift} is the largest change of a fitted value when the '
+          'fit window moves one step up in $\\delta$ (appendix~\\ref{app:fits}).}',
           '\\label{tab:r0zz}', '\\end{table}']
     (HERE/'tables'/'table_r0_zz.tex').write_text('\n'.join(t)+'\n')
     assert groups['nu0'][0] == '++++' and groups['nu2'][0] == '+-++', groups
@@ -976,7 +975,7 @@ def r0_part(fits, bhh, bzz, rq, rg):
           '\\caption{The constant $r_0$ of the one-loop kernel from the regions (appendix~\\ref{app:regions}), '
           'coefficient by colour factor, for quark splittings ($gg\\to ZZ$) and for the two components of '
           'gluon splittings ($gg\\to HH$); by the symmetry $x\\to1-x$, $x=0.7$ and $0.9$ give the same. The '
-          'quark entries shown use $J_1:ek,J_2:ek$. The last row gives the largest difference between '
+          'quark entries are for the structure $\\slashed\\varepsilon_\\perp\\slashed k_\\perp$ in both collinear functions. The last row gives the largest difference between '
           'region integrations and eqs.~(\\ref{eq:r0g}) and~(\\ref{eq:r0q}) across all four helicity '
           'projections for quark splitting and both angular components for gluon splitting, '
           'over the three values of $x$.}',
@@ -1200,15 +1199,10 @@ def aa_part(aa, hh, check):
         t.append('\\multicolumn{2}{l}{window shift} & ' +
                  ' & '.join(f'${sci(bounds[pr, c], 1)}$' for c in cols[2*k:2*k + 2] for pr in ('HH', 'AA')) + '\\\\')
     t += ['\\bottomrule', '\\end{tabular}',
-          '\\caption{The constant $r_0$ of the one-loop kernel read off the two-loop $gg\\to HH$ and $gg\\to AA$ '
-          'amplitudes with eq.~(\\ref{eq:r0read}), for the two components and the two colour factors of '
-          'gluon splittings, at the three velocities of the scans, against the closed forms: eq.~(\\ref{eq:r0g}) '
-          'with $F_0=F_S$ for $HH$, and eq.~(\\ref{eq:r0aa}) for $AA$, which has $F_0=F_A$ for $\\nu=0$ and the '
-          'helicity-flip term with the opposite sign for $\\nu=2$. The two processes differ by the helicity term '
-          'alone in both components. The rows marked largest difference give, for each component, the largest '
-          'difference between the amplitudes and the closed forms over the three velocities, and the rows marked '
-          'window shift the largest change of the fitted value when the fit window is moved one step up in $\\delta$ '
-          '(appendix~\\ref{app:fits}).}',
+          '\\caption{The constant $r_0$ read off the two-loop $gg\\to HH$ and $gg\\to AA$ amplitudes with '
+          'eq.~(\\ref{eq:r0read}), for both angular components and both colour factors of gluon splittings, at the three '
+          'scan velocities. The closed forms are eq.~(\\ref{eq:r0g}) with $F_0=F_S$ for $HH$ and eq.~(\\ref{eq:r0aa}) for '
+          '$AA$. The rows \\textit{largest difference} and \\textit{window shift} are defined as in Table~\\ref{tab:r0zz}.}',
           '\\label{tab:r0amp}', '\\end{table}']
     (HERE/'tables'/'table_r0_amp.tex').write_text('\n'.join(t)+'\n')
     pts = aa['betas'][betas[0]]
@@ -1506,7 +1500,7 @@ def main():
             ds = f'${sci(dev, 1)}$' if pred != 0 else f'(${sci(dev, 1)}$)'
             t.append(f'{cname if j == 0 else ""} & {names[col]} & {ps} & {es} & {ds}\\\\')
     t += ['\\bottomrule', '\\end{tabular}',
-          f'\\caption{{Coefficients of the leading logarithms of the two-loop $gg\\to HH$ remainders in the '
+          f'\\caption{{Coefficients of the leading logarithms of the subtracted two-loop $gg\\to HH$ amplitudes in the '
           f'forward limit, by colour factor, at $\\beta={b}$ and $\\mu_R=m_H$, compared with eq.~(\\ref{{eq:colourpred}}). The deviations are '
           'relative. For terms predicted to vanish, the modulus of the extracted coefficient is given, '
           'with its size relative to the $N^2$ coefficient in brackets. Moving the fit window one step '
@@ -1522,16 +1516,16 @@ def main():
     assert stage2a['same_in_both_eps_conventions']
     t = ['\\begin{table}[t]', '\\centering', '\\small',
          '\\begin{tabular}{lccc}', '\\toprule',
-         'coefficient & finite & added by renormalisation & two-loop amplitude\\\\',
-         '& remainder & and $-2I^{(1)}\\M^{(1)}$ & at $O(\\epsilon^0)$\\\\', '\\midrule']
+         'coefficient & subtracted & added by renormalisation & unsubtracted\\\\',
+         '& amplitude & and $-2I^{(1)}\\M^{(1)}$ & amplitude at $\\mathcal{O}(\\epsilon^0)$\\\\', '\\midrule']
     for r in stage2a['rows']:
         t.append(f'{row_names[r["coefficient"]]} & ${coeff_tex(r["finite_remainder"])}$ & '
                  f'${coeff_tex(r["added_by_uv_and_catani"])}$ & ${coeff_tex(r["two_loop_amplitude"])}$\\\\')
     t += ['\\bottomrule', '\\end{tabular}',
-          '\\caption{Leading coefficients of the two-loop finite remainder, the contribution of '
-          'ultraviolet renormalisation and infrared subtraction acting on the one-loop DPS term, and the '
+          '\\caption{Leading coefficients of the subtracted two-loop amplitude, the contribution of '
+          'UV renormalisation and IR subtraction acting on the one-loop DPS term, and the '
           'resulting coefficients of the unrenormalised, unsubtracted two-loop amplitude at '
-          '$O(\\epsilon^0)$.}', '\\label{tab:stage2a}', '\\end{table}']
+          '$\\mathcal{O}(\\epsilon^0)$.}', '\\label{tab:stage2a}', '\\end{table}']
     (HERE/'tables'/'table_stage2a.tex').write_text('\n'.join(t)+'\n')
 
     print('numbers.tex:')

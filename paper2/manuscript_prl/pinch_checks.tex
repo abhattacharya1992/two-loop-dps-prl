@@ -1,5 +1,5 @@
 
-\subsection{Pinch structure and scalar cross-checks}
+\subsection{Pinch structure and scalar checks}
 \label{sec:pinch}
 
 
@@ -34,10 +34,10 @@ singularity in the original parameters.
 %
 In massless $2\to2$ scattering,
 Ref.~\cite{Gardi:2024dissecting}
-identified analogous parameter-space
-pinches beginning at three loops
+identified analogous pinches in Feynman parameter space
+beginning at three loops
 in particular nonplanar graphs.
-With two massive final-state particles,
+With two massive final state particles,
 the DPS box develops such a pinch
 already at one loop.
 It arises from cancellations between
@@ -59,11 +59,10 @@ The scalar singularity alone does not
 determine the power of the QCD amplitude.
 
 \paragraph{Input from momentum space: }
-The candidate scalings come from a
+The momentum scalings tested here come from a
 separate survey of 54 two-loop graphs
 containing the DPS box, together with
-16 additional loop-momentum
-parametrisations.
+16 additional parametrisations of the loop momenta.
 %
 The box momentum is assigned its
 DPS pinch or a hard, collinear, soft
@@ -79,53 +78,46 @@ of the squared momentum of each
 internal line $e$, the momentum
 routing and the type of reduced
 diagram. The supplied labels
-distinguish DPS-type configurations,
+distinguish DPS configurations,
 with two hard vertices, from
-single parton scattering (SPS)
+SPS
 configurations, with one hard
-vertex producing both final-state
+vertex producing both final state
 particles.
 %
 The pointwise power $P$ includes
 the integration measure, propagator
 denominators and QCD numerators,
 evaluated at generic points of the
-assigned scaling. The momentum-space survey
+assigned scaling. The survey in momentum space
 used $x=3/7$ and $y=2/5$, which are not on
-the equal-mass line $x+y=1$.
+the line $x+y=1$ of equal final masses.
 It used Feynman gauge and the axial gauges
 $n=p_1+p_2$ and $n=3p_1+2p_2$.
-We repeat the power and class surveys at
-$(x,y)=(3/5,2/5)$ on the equal-mass line
+We repeat the calculation of the powers and of the classes of pinch configurations, grouped by reduced diagram and region assignment, at
+$(x,y)=(3/5,2/5)$ on this line
 in Feynman gauge and for $n=3p_1+2p_2$.
-For $gg\to HH$, $AA$ and $ZZ$, the survey
-finds the same leading classes with a scale
-and the same powers for each class at the
-two points in these gauges, under the
+For $gg\to HH$, $AA$ and $ZZ$, both points give the same leading classes that are not scaleless, with the same power for each class in these gauges, under the
 extraction assumptions documented with the checks.
-Individual power-suppressed rows have
-different powers.
-On the equal-mass line, $n\cdot(p_3-p_2)=0$
-for $n=p_1+p_2$, so some axial-gauge
-denominators have a different scaling.
+Some individual subleading records have different powers.
+On this line, $n\cdot(p_3-p_2)=0$
+for $n=p_1+p_2$, so some denominators in axial gauge
+have a different scaling.
 Powers quoted for $n=p_1+p_2$ refer
 to the original survey point.
 The scalar power $P_{\rm den}$
 instead sets the numerators to unity.
 
 The released \texttt{vectors.json.xz}
-contains the squared-momentum scalings,
+contains the scalings of the squared momenta,
 momentum assignments and original
 surface labels. The polynomial
 checks below are reproducible from
-these inputs. The momentum-space modules
+these inputs. The modules for the momentum space survey
 are supplied in \texttt{checks/pinch\_scan/};
-the power and class drivers and their
-two-point checks are supplied in
+the scripts that compute the powers and classes at the two points, and their checks, are in
 \texttt{checks/prl\_items/}.
-The candidate scalings and their DPS/SPS
-labels remain inputs to the
-parameter-space calculation.
+These scalings and their DPS or SPS labels are inputs to the Feynman parameter calculation, not results of it.
 
 \paragraph{Two-loop polynomials and local powers: }
 For an $L$-loop scalar graph with
@@ -140,10 +132,10 @@ integrand without assuming that
 the scalar integral is finite.
 %
 We construct the first and second
-Symanzik polynomials from spanning
-trees and two-forests and independently
+Symanzik polynomials from the spanning trees and spanning 2-forests of each graph, that is, spanning forests with exactly two trees, and
+independently
 from the determinant and adjugate
-of the loop-momentum quadratic form.
+of the quadratic form in the loop momenta.
 The two constructions agree
 identically in $x,y,\lambda^2$
 for all 54 canonical two-loop
@@ -157,7 +149,7 @@ and $F\sim\lambda^{\mu_F}F_0$.
 
 The survey contains 2823 records,
 representing 2363 distinct
-graph-parameter vectors in
+pairs of graph and parameter scaling in
 70 parametrisations.
 Of these, 1709 records, corresponding
 to 1305 distinct vectors, have
@@ -170,13 +162,13 @@ with the two incoming parton families.
 This algebraic property does not
 by itself identify the reduced
 diagram. In particular, the same
-two-factor structure occurs in
+structure with two factors occurs in
 678 records labelled SPS.
-The parameter-space check verifies
+The Feynman parameter check verifies
 the factors without using the
-supplied DPS/SPS labels.
+supplied DPS and SPS labels.
 %
-For the 142 selected DPS-type
+For the 142 selected DPS
 scalings with the box at its
 DPS pinch and the additional
 loop hard, collinear or ultrasoft,
@@ -188,7 +180,7 @@ $P_{\rm den}\le0$; the remaining
 This agreement concerns the
 measure and propagators.
 It does not test the
-numerator-inclusive power $P$.
+power $P$, which includes the numerators.
 
 To determine the local power
 near an interior pinch, consider
@@ -239,7 +231,7 @@ performing this full dissection.
 For the 16 graphs in which the
 additional gluon connects the two
 incoming jets, we examine the
-common squared-momentum assignments
+common assignments of squared momenta
 at the Glauber scaling.
 The leading polynomial has no
 stationary point with all Feynman
@@ -265,13 +257,13 @@ found in Sec.~\ref{app:regions}.
 
 In other graphs, a Glauber
 assignment can give the same
-squared-momentum scalings as a
+scalings of the squared momenta as a
 collinear or soft assignment.
 These possibilities cannot be
 distinguished by the scalar
 polynomial check alone.
 %
-The momentum-space survey also
+The survey in momentum space also
 includes intermediate longitudinal
 scalings between the soft,
 collinear and Glauber regions.
@@ -288,16 +280,14 @@ in Feynman gauge at these
 scalings.
 %
 The half-integer powers arise
-from gauge-vector terms in
-the exchanged-gluon numerator.
+from terms with the axial gauge vector $n$ in the numerator of the exchanged gluon propagator.
 They characterise individual
 integrands rather than a
 demonstrated singularity of
-the gauge-invariant amplitude.
+the gauge invariant amplitude.
 Their cancellation in the
-complete axial-gauge sum,
-including axial-pole
-prescriptions and regulated
+complete sum in axial gauge,
+including prescriptions for the axial gauge poles and regulated
 overlaps, is not established
 by the pointwise survey.
 
@@ -309,12 +299,10 @@ vectors, exact Symanzik
 polynomial identities, algebraic
 sign checks and regression tests.
 %
-The scalar polynomial and
-local-power calculations are
+The calculations of the scalar polynomials and local powers are
 reproducible from these data.
-The original momentum-space
-enumeration that selected the
-candidate vectors is not
+The original enumeration in momentum space that selected the
+scaling vectors is not
 regenerated by this package.
 %
 The checks establish the
@@ -322,9 +310,7 @@ one-loop interior pinch,
 the stated two-loop polynomial
 identities, the local scalar
 powers and the absence of
-positive-interior stationary
-points in the selected
-interjet-exchange configurations.
+stationary points with all Feynman parameters positive in the selected configurations with an exchange between the two incoming jets.
 
 %
 A complete classification of

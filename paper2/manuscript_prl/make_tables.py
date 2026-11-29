@@ -17,6 +17,8 @@
 #     in the Letter bibliography while keeping the SM note concise.
 #
 #   python3 make_tables.py          (or `make tables`)
+import csv
+from decimal import Decimal, ROUND_CEILING
 import importlib.util
 from fractions import Fraction
 import pathlib
@@ -25,6 +27,7 @@ import re
 HERE = pathlib.Path(__file__).resolve().parent
 FULL = HERE.parent/'_build'
 LETTER_I = HERE.parent/'_build'
+RESIDUALS = HERE.parent.parent/'virtual_interference_results'
 SM_TEXT = (
     'See Supplemental Material at [URL will be inserted by publisher] for the two-loop DPS derivation, '
     'matching calculations, numerical validation, and '
@@ -81,6 +84,36 @@ def house_style(s):
     s = re.sub(r'\bref(s?)\.~', r'Ref\1.~', s)
     return re.sub(r'\btable~\\ref', r'Table~\\ref', s)
 
+
+
+def residual_macro():
+    """\\resRatioMax for the fit-free check of the Supplement, from residual_checks.csv.
+
+    The CSV is written by check/virtual_interference/check_residuals.py. Every check must have
+    passed; the macro is the largest ratio rounded upwards to two significant digits, as in that
+    script, and must agree with its residual_numbers.tex when that file is present.
+    """
+    path = RESIDUALS/'residual_checks.csv'
+    if not path.exists():
+        raise SystemExit(f'{path} is missing: run check/virtual_interference/check_residuals.py first')
+    with path.open(newline='') as stream:
+        rows = list(csv.DictReader(stream))
+    assert rows, f'{path} is empty'
+    assert {r['process'] for r in rows} == {'hh', 'aa', 'zz'}, 'expected hh, aa and zz residual checks'
+    failed = [r for r in rows if r['passed'] != 'True']
+    assert not failed, f'{len(failed)} residual checks failed in {path}'
+    top = max(Decimal(r['ratio']) for r in rows)
+    assert top > 0, 'expected a positive maximum ratio'
+    exponent = top.adjusted()
+    tenths = (top.scaleb(1 - exponent)).to_integral_value(rounding=ROUND_CEILING)
+    if tenths >= 100:
+        tenths, exponent = (tenths/10).to_integral_value(rounding=ROUND_CEILING), exponent + 1
+    value = f'{tenths/10:.1f}'
+    line = rf'\newcommand{{\resRatioMax}}{{\ensuremath{{{value}\times10^{{{exponent}}}}}}}'
+    tex = RESIDUALS/'residual_numbers.tex'
+    if tex.exists():
+        assert line in tex.read_text().splitlines(), f'{tex} disagrees with {path}; rerun check_residuals.py'
+    return '% Maximum residual ratio of the fit-free check, rounded upwards (residual_checks.csv).\n' + line + '\n'
 
 
 def letter_threeloop_table(mt):
@@ -178,8 +211,15 @@ if __name__ == '__main__':
     mt.HERE = HERE                   # numbers.tex and tables/ are written here; SOURCES stay as registered there
     mt.main()
     numbers = (HERE/'numbers.tex').read_text()
+    assert '\\resRatioMax' not in numbers, 'numbers.tex already defines \\resRatioMax'
+    numbers += residual_macro()
+    (HERE/'numbers.tex').write_text(numbers)
     for macro in ('rzFitAA', 'rzBlindAA', 'rzAAlead'):      # Table I of the Letter has a column for gg -> AA
         assert f'\\newcommand{{\\{macro}}}' in numbers, f'{macro} is not defined: the gg -> AA results are missing'
+    # Sec. S11 quotes one ratio 'for both gg -> HH and gg -> ZZ'; reword it there if the two ever differ
+    ratios = {m: re.search(r'\\newcommand\{\\' + m + r'\}\{(.*)\}', numbers).group(1)
+              for m in ('rzRatioHH', 'rzRatioZZ')}
+    assert ratios['rzRatioHH'] == ratios['rzRatioZZ'], f'the r0 window ratios differ: {ratios}'
     one = load(LETTER_I/'make_tables_letter.py', 'make_tables_letter')
     one.HERE = HERE
     n = one.letter_table(mt)

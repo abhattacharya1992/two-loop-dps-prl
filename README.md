@@ -51,6 +51,8 @@ The complete classification of pinched surfaces and matching onto renormalised o
 | `checks/prl_items/` | 89 stored-data and structural tests for hard exchanges and soft-gluon Ward identities at two momentum-fraction points |
 | `checks/dps_links/` | Exact checks of the coupling structure of the massless quark loop and of the relation of the one-loop DPS term to the lowest-order splitting kernels of double parton distributions |
 | `common/aa_source/` | Published pseudoscalar amplitude evaluator and input checksums, retained as a shared dependency |
+| `check/virtual_interference/` | Comparison of the predicted DPS terms with the stored two-loop amplitudes without fits (`dps_virtual.py`), and the residual check quoted in Sec. S9 of the Supplement (`check_residuals.py`) |
+| `virtual_interference_results/` | Output of these two programs; `make_tables.py` reads `residual_checks.csv` to write `\resRatioMax` |
 
 The repository contains one manuscript and its Supplemental Material. Earlier manuscript versions and unrelated development files are not included.
 
