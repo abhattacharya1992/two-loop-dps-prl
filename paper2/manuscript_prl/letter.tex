@@ -151,36 +151,51 @@ attachment), each panel is the one-loop diagram.}
 \label{fig:dps}
 \end{figure*}
 
-\textit{Two-loop DPS structure:} Let $\bb$ be the transverse
-position conjugate to $\boldsymbol p_T$, with $b=|\bb|$.
-At fixed momentum fractions away from the endpoints, we
-consider the leading-power part of the IR-subtracted amplitude
-that is nonanalytic in $\boldsymbol p_T$ at $\boldsymbol p_T=0$.
-For the DPS projections studied here, its impact-parameter
+
+
+\textit{Two-loop DPS structure:}
+Let $\bb$ be the transverse position conjugate to
+$\boldsymbol p_T$, with $b=|\bb|$.
+At fixed momentum fractions away from the endpoints,
+we consider the leading-power terms of the IR-subtracted
+amplitude that are nonanalytic in $\boldsymbol p_T$
+at $\boldsymbol p_T=0$.
+For the DPS projections studied here, the impact-parameter
 representation is
 %
 \begin{equation}
-\widetilde{\mathcal A}_{\rm DPS}(b)=\mathcal H_1\mathcal H_2\,\Kt(b),
+\widetilde{\mathcal A}_{\rm DPS}(\bb)=
+\sum_{I,J}\mathcal H_1^I\mathcal H_2^J
+\,\Kt_{IJ}(\bb).
 \label{eq:factorised}
 \end{equation}
-with $\mathcal H_{1,2}$ the IR-subtracted amplitudes of the two $2\to1$ subprocesses, of
-masses $m_1$ and $m_2$, and $\Kt$ a kernel that starts at order $a_s=\alpha_s/(4\pi)$ with one
-splitting of each incoming parton. The product denotes contraction over the daughter parton
-colour and helicity indices. At one loop this is the factorisation of
-Ref.~\cite{Gaunt:2011xd}. At two loops we expand about
-the DPS pinch, retaining the leading power in
-$\lambda=p_T/\sqrt{s}$ at fixed momentum fractions
-away from the endpoints. Hard corrections confined
-to either fusion subprocess enter $\mathcal H_i$.
+Here $\mathcal H_{1,2}$ are the IR-subtracted
+amplitudes of the two $2\to1$ subprocesses producing
+colour singlets of masses $m_1$ and $m_2$.
+The indices $I,J$ collectively denote the colour
+and helicity indices of the partons entering the
+respective hard vertices.
+The kernel starts at order $a_s=\alpha_s/(4\pi)$,
+with one splitting of each incoming gluon.
+%The colour and helicity indices of the incoming gluons are suppressed.
+Incoming-gluon colour and helicity indices are suppressed.
+At one loop, this reduces to the factorisation of
+Ref.~\cite{Gaunt:2011xd}.
+At two loops, we expand about the DPS pinch,
+retaining the leading power in $\lambda=p_T/\sqrt{s}$.
+Hard corrections confined to either fusion subprocess
+enter $\mathcal H_i$.
 Hard exchanges between the subprocesses give analytic
-single-scattering contributions; soft attachments at effective vertices
-reduce to eikonal couplings at the tested momenta in Feynman gauge,
-using Ward identities for the longitudinal part and an exact
-evaluation of the transverse remainder~\cite{SM}.
+single-scattering contributions.
+For soft attachments to the effective vertices,
+we establish the longitudinal Ward identities and
+verify the eikonal approximation by exact evaluation
+at selected momenta in Feynman gauge~\cite{SM}.
 We calculate the collinear, soft, Glauber and ultrasoft
 contributions to the kernel and test the resulting
 description against complete two-loop amplitudes
 in both splitting channels.
+
 
 The one-loop anomalous dimensions of IR-subtracted amplitudes are determined by the
 external partons~\cite{Becher:2009cu}; subtracting those of $\mathcal H_1$ and $\mathcal H_2$ from
@@ -497,15 +512,16 @@ constant terms.
 This complementary check requires no further coefficient
 fit~\cite{SM}.
 
-The DPS approximation also reproduces a substantial part
-of the virtual corrections at finite $p_T$.
-For $gg\to ZZ$ through massless quark loops, at three
-kinematic points with $p_T=4.2$--$5.3$~GeV, it reproduces
-$89$--$90\%$ of the interference between the finite two-loop
-and one-loop amplitudes in the $q_T$ subtraction scheme
-at $\mu^2=s$, compared with $30$--$37\%$ from the two
-highest logarithms alone and $82$--$88\%$ when only
-$r_0$ is omitted~\cite{SM}.
+For $gg\to ZZ$ through massless quark loops, the DPS
+approximation reproduces $89$--$90\%$ of the finite
+virtual interference at three kinematic points with
+$p_T=4.2$--$5.3$~GeV, compared with $30$--$37\%$
+from the two highest logarithms alone and $82$--$88\%$
+when only $r_0$ is omitted.
+These ratios refer to the $q_T$ subtraction scheme
+at $\mu^2=s$ and the separation of analytic and
+nonanalytic terms specified in the Supplemental
+Material~\cite{SM}.
 
 
 \textit{Planar $\mathcal N=4$ checks:}
@@ -638,8 +654,10 @@ $\DD$ controls the cubic logarithm and the Glauber phase
 and changes sign between gluon and quark splittings.
 The two-loop $gg\to HH$, $AA$ and $ZZ$ amplitudes
 confirm these results.
-The comparisons of virtual corrections demonstrate the
-accuracy of the DPS approximation at finite $p_T$.
+The comparisons of virtual corrections illustrate the
+size of the DPS contributions at finite $p_T$ in the
+specified convention.
+
 
 The kernel also provides logarithmic benchmarks for off-shell
 vector bosons with different invariant masses.

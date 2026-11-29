@@ -2,7 +2,15 @@
 
 These programs and stored results support the effective-vertex Ward-identity argument in the PRL Supplemental Material.
 
-**What is checked.** At the soft scaling, the sum of all attachments of a soft gluon to {k, r, H₁} equals the eikonal (Wilson-line) coupling up to O(λ). The attachments are on k, on r, at the effective-vertex contact (H g g g, A g g g), and at the tip, where k and r fuse into one gluon before the H g g vertex. Single contact and tip graphs are leading in covariant gauges. Their leading parts cancel by the Ward identities of the effective vertices.
+**What is checked.** We check whether the sum of all soft-gluon
+attachments to a hard subprocess reduces to the corresponding
+eikonal coupling at leading power. The attachments include those
+to the two incoming partons, the effective three-gluon Higgs
+vertex, and the diagram in which the two partons first join
+at a QCD three-gluon vertex. We verify the Ward identities
+analytically and check the leading-power behaviour of the
+two-loop diagrams using exact arithmetic at selected kinematic
+points, for both scalar and pseudoscalar production.
 
 **Requirements.** Python 3 with numpy; scipy is needed for the scan programs of `checks/pinch_scan`. Those programs (`power.py`, `graphs.py`, `labellings.py`, `reduced.py`, `lp_exact.py`) are imported unchanged, as is `poly.py` of `checks/prl_items/item1`; `poly.py` here is a symlink to it. All arithmetic is exact, with integers, `Fraction` and Gaussian rationals. No assertion uses a floating-point tolerance.
 

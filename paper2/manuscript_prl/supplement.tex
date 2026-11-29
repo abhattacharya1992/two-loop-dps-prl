@@ -1675,7 +1675,7 @@ The $r_0=0$ column omits only the finite kernel matching.
 No coefficients are fitted in this comparison.}
 \label{tab:virtualinterference}
 \end{table}
-
+%
 The complete DPS terms reproduce $82$--$90\%$ of the
 virtual contribution at these points, compared with
 $26$--$37\%$ from the two highest logarithms alone.
@@ -1683,11 +1683,18 @@ For $ZZ$, including $r_0$ improves the agreement at all
 three points. Regular terms and power corrections also
 contribute at finite $p_T$.
 
-The results refer to the virtual contributions in the
-specified subtraction schemes.
+The ratios depend on the IR subtraction scheme and
+on the convention used to separate analytic and
+nonanalytic terms. In the $ZZ$ comparison, we express
+the DPS terms in the logarithm
+$\G=\ln(p_T\sqrt{s}/m^2)+i\pi/2$
+and omit the constant term in the $\nu=0$ component.
+Changing the logarithmic scale at which this constant
+is omitted modifies the finite-$p_T$ approximation
+by an analytic term, without changing the nonanalytic
+behaviour of the amplitude.
 The calculation is reproduced by
 \texttt{check/virtual\_interference/dps\_virtual.py}.
-
 
 
 
