@@ -1,0 +1,7 @@
+{
+  "cases": 96,
+  "unique_integrands": 576,
+  "missing_contact_controls": 12,
+  "failures": 0,
+  "scope": "symbolic d, HV epsilon tensors, generic homogeneous integrands; no integrated overlap closure"
+}

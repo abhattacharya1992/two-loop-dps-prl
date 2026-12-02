@@ -16,7 +16,7 @@ def pair(v):
     return mp.mpc(mp.mpf(v[0]),mp.mpf(v[1]))
 
 def main():
-    data=json.loads((ROOT/'paper2/zz/results_zz.json').read_text())['betas']
+    data=json.loads((ROOT/'calculations/zz/results_zz.json').read_text())['betas']
     with mp.workdps(60):
         ca,cf=mp.mpf(3),mp.mpf(4)/3
         delta,B=2*cf-ca,6*cf

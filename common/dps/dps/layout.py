@@ -1,6 +1,6 @@
 """Where the stored points and results of the other processes are, in the three layouts this package
-lives in: the master folder (common/dps next to paper1/ and paper2/), the Paper 2 folder (paper2/dps
-next to paper2/hh, paper2/zz, paper2/r0) and the task folders (L_unified_code_ggAA/dps next to
+lives in: the master folder (common/dps next to paper1/ and calculations/), the Paper 2 folder (calculations/dps
+next to calculations/hh, calculations/zz, calculations/r0) and the task folders (L_unified_code_ggAA/dps next to
 B_colour_test_HH, J_ggZZ_quark_splitting, K_kernel_boundary_term); and where the P1 package is:
 `common/aa_source/` of the master folder, a legacy `paper1/` folder, or the
 directory named by the environment variable P1_ROOT."""
@@ -8,7 +8,7 @@ import os
 import pathlib
 
 PKG = pathlib.Path(__file__).resolve().parents[1]          # the dps/ directory
-P2 = PKG.parents[1] / 'paper2'                             # the master layout: <master>/common/dps
+P2 = PKG.parents[1] / 'calculations'                             # the master layout: <master>/common/dps
 MASTER = {
     'hh_points': P2 / 'hh' / 'hh_two_loop' / 'points',
     'hh_colour': P2 / 'hh' / 'hh_two_loop' / 'results_colour.json',
@@ -49,7 +49,7 @@ def p1_root():
     env = os.environ.get('P1_ROOT')
     if env:
         return pathlib.Path(env).resolve()
-    master = PKG.parents[1]                                  # <master> for common/dps, the P1 folder for paper2/dps
+    master = PKG.parents[1]                                  # <master> for common/dps, the P1 folder for calculations/dps
     for cand in (master / 'common' / 'aa_source', master / 'paper1', master):
         if (cand / 'src' / 'python' / 'ggaa').is_dir():
             return cand.resolve()

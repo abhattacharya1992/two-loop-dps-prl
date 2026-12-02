@@ -1,0 +1,182 @@
+
+\subsection{Pinch structure and scalar checks}
+\label{sec:pinch}
+
+\paragraph{The one-loop pinch:}
+For $p_3=xp_1+yp_2+p_{3\perp}$, with
+$p_{3\perp}^2=-p_T^2$ and $0<x,y<1$,
+set $\lambda^2=p_T^2/s$.
+Assign Feynman parameters
+$\alpha_k,\alpha_{\bar k},\alpha_r,\alpha_{\bar r}$
+to the four daughter propagators of the scalar box.
+The second Symanzik polynomial is exactly
+\begin{equation}
+\frac{F}{s}=-f_1f_2+\lambda^2(\alpha_k+\alpha_{\bar k})(\alpha_r+\alpha_{\bar r}),
+\qquad
+f_1=x\alpha_k-(1-x)\alpha_{\bar k},\quad
+f_2=y\alpha_r-(1-y)\alpha_{\bar r}.
+\label{eq:pinchparameter}
+\end{equation}
+At $p_T=0$, $F$ and its gradient vanish on
+$f_1=f_2=0$ within the positive Feynman parameter
+domain. These conditions give the longitudinal
+components of the Landau loop equation, describing
+on-shell daughter partons entering two hard
+subprocesses~\cite{Coleman:1965xm,Gaunt:2011xd}.
+The DPS singularity is therefore an interior pinch,
+not an endpoint singularity in the original parameters.
+
+In massless $2\to2$ scattering,
+Ref.~\cite{Gardi:2024dissecting} identified analogous
+parameter-space pinches starting at three loops in
+particular nonplanar graphs. With two massive final
+state particles, the scalar DPS box has such a pinch
+already at one loop. It arises from cancellations
+between terms of opposite sign in $F$, associated
+with two distinct hard subgraphs.
+
+Near the pinch, $f_1,f_2\sim\lambda$ give a normal
+integration measure proportional to $\lambda^2$,
+while $F^{-2}\sim\lambda^{-4}$. The scalar box thus
+scales as $\lambda^{-2}$ in four dimensions. The
+QCD splitting numerators supply two powers of
+transverse momentum, giving $\lambda^0$ up to
+logarithms. The scalar pinch alone does not fix
+the power of the QCD amplitude.
+
+\paragraph{Momentum assignments:}
+The momentum-space survey covers 54 graphs containing
+the DPS box and 16 additional loop-momentum routings.
+It supplies the squared-momentum scalings
+$|p_e^2|\sim\lambda^{w_e}s$ and the reduced graph
+labels. Checks at $(x,y)=(3/7,2/5)$ and $(3/5,2/5)$
+identify the same leading nonscaleless classes in
+the gauges examined in both tests. The Feynman
+parameter analysis takes these scalings and labels
+as inputs. The survey and polynomial checks are
+supplied in \texttt{checks/pinch\_scan/} and
+\texttt{checks/graph\_checks/}.
+
+\paragraph{Two-loop polynomials and local powers:}
+For an $L$-loop scalar graph with $E$ propagators,
+the Feynman parameter integrand, apart from the
+projective measure and overall factors, is
+$U^a/(F-i0)^b$, where $a=E-2(L+1)$ and
+$b=E-2L$ in four dimensions. This form does not
+assume that the scalar integral is finite.
+
+We construct the first and second Symanzik
+polynomials both from spanning trees and spanning
+two-forests (forests with exactly two trees), and
+from the determinant and adjugate of the quadratic
+form in the loop momenta. The constructions agree
+identically in $x,y,\lambda^2$ for all 54 canonical
+two-loop graphs containing the DPS box.
+For a supplied parameter scaling
+$\alpha_e\sim\lambda^{-w_e}$, write
+$U\sim\lambda^{\mu_U}U_0$ and
+$F\sim\lambda^{\mu_F}F_0$.
+
+The leading polynomial can contain two factors
+that change sign inside the positive parameter
+domain. This also occurs in graphs labelled SPS,
+so these factors alone do not identify a DPS
+reduced graph. For the 142 selected DPS assignments
+with a hard, collinear or ultrasoft additional loop,
+the local scalar powers agree with momentum-space
+power counting for unit numerators. This does not
+test the QCD numerator.
+
+To determine the local power near an interior pinch,
+choose two original Feynman parameters $z_1,z_2$
+whose variations span the normal directions locally,
+with the remaining parameters fixed and positive.
+By multiaffinity in these parameters,
+$F=Az_1z_2+Bz_1+Cz_2+D$.
+For $A\ne0$, the stationary point is
+$z_1=-C/A$, $z_2=-B/A$, with critical value
+$F_{\rm crit}=(AD-BC)/A$.
+Only stationary points in the positive parameter
+domain describe interior pinches.
+Suppose the first nonzero term in $F_{\rm crit}$
+occurs at relative order $\lambda^\delta$ with
+respect to $\lambda^{\mu_F}$. For $b\ge2$,
+the resulting local scalar power is
+\begin{equation}
+\omega=-\sum_e w_e+a\mu_U-b\mu_F+\delta(1-b).
+\label{eq:pinchlocalpower}
+\end{equation}
+For $b=1$, the normal integration is logarithmic.
+This analysis applies away from zeros of the
+critical value along tangent directions and from
+tangent boundaries, which require separate analysis.
+
+A complete region classification additionally
+requires dissecting the parameter domain at the
+pinch, converting the interior singularity into
+endpoint singularities. The regions can then be
+identified from Newton polytopes of the dissected
+integrals~\cite{Gardi:2024dissecting}. Here we
+determine the stated local powers without performing
+the full dissection.
+
+\paragraph{Interjet exchange and gauge dependence:}
+For the 16 graphs in which the additional gluon
+connects the incoming jets, we examine their
+common squared-momentum assignments at Glauber
+scaling. The leading polynomial has no stationary
+point with all Feynman parameters strictly positive.
+This follows algebraically at arbitrary interior
+$x,y$: either one derivative has a fixed nonzero
+sign, or imposing a necessary stationary condition
+forces another derivative to have a fixed nonzero sign.
+%
+This excludes stationary points only in the
+positive interior for these scalar configurations.
+It does not exclude boundary pinches or imply that
+the regulated Glauber contribution vanishes. In
+particular, the Glauber phase of
+Sec.~\ref{app:regions} remains possible.
+
+Soft, collinear and Glauber assignments can have
+the same squared-momentum powers, so the scalar
+polynomials alone do not distinguish them.
+The intermediate scaling survey finds no negative
+pointwise power in Feynman gauge. Individual
+daughter self-energy graphs in axial gauge can
+have power $-1/2$ at the survey point. Their
+cancellation is not established by these checks.
+
+\paragraph{Graph coverage:}
+Suppose the two incoming jets and two hard vertices
+are distinct connected subgraphs, with one nonzero
+branch from each jet to each hard vertex.
+Contracting these subgraphs gives a four-cycle,
+with the incoming and outgoing terminals fixed.
+This is a necessary graph condition for the DPS
+configuration, not a sufficient pinch condition.
+%
+An independent enumeration of connected gluon
+graphs with two linear effective insertions and
+two loops yields 72 graphs with this contraction.
+Of these, 22 contain massless tadpoles, two are
+on-shell external self-energies and two vanish by
+$\delta^{ab}f^{abc}=0$. The remaining 46 distinct
+graphs are represented by 54 entries in the survey.
+The absence of the pseudoscalar quartic vertex does
+not change these 46 nonzero, nonscaleless candidates.
+The argument does not classify pinches with different
+matter content or internal fraction endpoints.
+Closed matter loops and counterterms are treated
+separately in the region calculation.
+
+\paragraph{Scope:}
+The scalar checks and input scaling vectors are
+supplied in \texttt{checks/pinch\_regions/}. They
+establish the local scalar statements above, not
+the completeness of the momentum-space survey.
+The classification and renormalised matching of all
+endpoint overlaps remain outside these checks.
+Section~\ref{sec:endpointmatching} evaluates
+specified QCD tensors and overlap integrals beyond
+this local scalar power analysis.

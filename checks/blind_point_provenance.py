@@ -15,7 +15,7 @@ def main():
     assert len(manifest['files']) == 46
     hh = zz = 0
     for path, sha in manifest['files'].items():
-        file = ROOT / path
+        file = ROOT / path.replace("paper2/", "calculations/", 1)
         assert file.is_file(), f'Absent: {path}'
         assert blob_hash(file.read_bytes()) == sha, f'Unexpected changes: {path}'
         hh += '/points_hh/' in path

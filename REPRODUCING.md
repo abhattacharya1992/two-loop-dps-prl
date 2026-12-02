@@ -1,157 +1,48 @@
-# Reproducing the DPS calculations and manuscript
+# Reproduction
 
-The permanent release branch is `main`. It contains the PRL v2 manuscripts,
-the completed reproducibility cleanup and the separate `compression/` research module.
-Use `make release-check` to compare the current branch with frozen PRL v2
-(`d362f551357f80125649e583b22b6dbf8aeccb4e`). The pre-v2 `main` commit
-(`1259ee1fc9dedb42047cd3919f655713dd631f27`) remains available in Git
-history; it is not the current tip of `main`.
+Run from a committed checkout of this repository. Python 3.12 on Linux is the reference environment. The default reproduction uses included evaluated amplitude samples and Laurent coefficients; it does not download or recompute all published two-loop amplitudes.
 
-
-The default reproduction uses the evaluated amplitude points and region Laurent
-coefficients included in this repository. It reruns the scientific comparisons,
-checks the independent analytic derivation, rebuilds the two manuscripts, and
-compiles the arXiv source package in isolation.
-
-## Clean clone
-
-Use Python 3.12 on Linux. The GitHub Actions workflow runs these steps on
-Ubuntu with Python 3.12 and the dependencies in `requirements-pinned.txt`.
-
-```bash
-git clone https://github.com/abhattacharya1992/two-loop-dps-prl.git
-cd two-loop-dps-prl
-# Main is checked out by default; no maintenance branch is required.
+```sh
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-pinned.txt
-```
-
-For a full manuscript build, install GNU Make, Bash, Git, pdfLaTeX, BibTeX,
-REVTeX 4.2, TikZ-Feynman, and the TeX fonts. On Ubuntu, the publication CI
-uses the following packages:
-
-```bash
 sudo apt-get update
 sudo apt-get install -y --no-install-recommends \
-  texlive-latex-base texlive-latex-recommended texlive-latex-extra \
-  texlive-pictures texlive-publishers texlive-science \
-  texlive-plain-generic texlive-fonts-recommended lmodern \
-  poppler-utils libginac-dev
-```
-
-After installation, the complete included reproduction is:
-
-```bash
+  make g++ pkg-config git texlive-latex-base texlive-latex-recommended \
+  texlive-latex-extra texlive-pictures texlive-publishers texlive-science \
+  texlive-plain-generic texlive-fonts-recommended lmodern poppler-utils libginac-dev
 make reproduce PY=python
 ```
 
-This executes the scientific tests, the diagram and analytic matching tests,
-generates the manuscript tables and figures, compiles `letter.pdf` and
-`supplement.pdf`, builds the arXiv source archive, and checks that the archive
-compiles outside the repository. The two PDFs are in
-`paper2/manuscript_prl/`; the archive is in
-`paper2/manuscript_prl/release/`.
+The two PDFs are `manuscript/letter.pdf` and `manuscript/supplement.pdf`; the archive is in `manuscript/release/`. The build checks references, manuscript language and the estimated APS length. The archive is independently compiled. Its ancillary record identifies the committed source.
 
-The arXiv archive records the exact Git commit used for ancillary files. Run
-this command on a committed checkout: changing tracked scientific inputs
-without committing them causes the archive check to stop.
+## Individual operations
 
-## Running parts independently
-
-```bash
-make test-science PY=python
-make -C paper2/r0/derivation test PYTHON=python
+```sh
 make test PY=python
 make build PY=python
 make archive PY=python
 ```
 
-`make test-science` does not need LaTeX. `make test` adds figure compilation.
-`make build` rebuilds the final paper from the stored numerical data.
-`make archive` builds the manuscripts and then tests the isolated source
-package.
+The analytical runner records its execution in a fresh output directory. Set `DPS_CHECK_OUTPUT` to a new absolute directory to retain results at a specified location. The symbolic tensor calculations can take substantially longer than the stored-data tests. The runner does not turn a timeout or an unsuccessful check into a pass. See `checks/analytic_regions/README.md`.
 
-The stored-data tests and the analytic derivation are distinct checks.
-The tests compare coefficients and generated numbers with recorded results;
-they do not silently fetch or recompute all published two-loop amplitudes.
-The HH bookkeeping and RG tests restore their original tracked output files
-after comparing freshly generated values.
+The fit-free amplitude comparisons are reproduced separately with:
 
-The residual check of Sec. S9 of the Supplement compares the stored amplitudes
-with the predicted DPS terms without fits. Its results are stored in
-`virtual_interference_results/`, and `make_tables.py` reads them. To rerun it:
-
-```bash
-python check/virtual_interference/dps_virtual.py --repo . --out virtual_interference_results
-python check/virtual_interference/check_residuals.py virtual_interference_results
+```sh
+out=$(mktemp -d)
+python checks/virtual_interference/dps_virtual.py --repo . --out "$out"
+python checks/virtual_interference/check_residuals.py "$out"
 ```
 
-The first command reads only the stored amplitude points.
-The second must report that all 56 checks pass before the manuscript is rebuilt.
+All 56 checks must pass. The manuscript generator uses the retained `checks/virtual_interference/data/residual_checks.csv` and its corresponding macro. The original amplitude samples, Laurent coefficients and precision records are retained. The original path strings in scientific provenance records identify the historical source, not a requirement for another repository checkout.
 
-## Regenerating the underlying inputs
+## Expensive fresh evaluations
 
-Fresh numerical evaluation of the published HH, AA and ZZ amplitudes is a
-separate, substantially more expensive task. Their full-amplitude backends
-require third-party input expressions not bundled in this repository. In
-contrast, the region-integrand generators under `paper2/r0/theory/` use the
-included source code and do not require those full-amplitude inputs. The
-relevant entry points are:
+The default reproduction uses included data. For fresh amplitude evaluation, the following separate procedures require external published expressions or substantial computing time:
 
-- Scalar pairs: `make -C paper2/hh fetch`, then
-  `make -C paper2/hh test-full`. Full scans are `scan`/`rescan` in
-  `paper2/hh/`; see its README and Makefile.
-- Vector pairs: follow `paper2/zz/README.md` to obtain the VVamp inputs.
-  The directory Makefile provides `inputs`, `build`, `checks`, `scan`
-  and `analyse` targets.
-- Pseudoscalar pairs: `common/dps/README.md` documents the published
-  amplitude inputs; `make -C common/dps aa-scan` re-evaluates the scan
-  after those inputs have been installed.
-- One-loop finite matching from regions:
-  `make -C paper2/r0/theory quarks` and
-  `make -C paper2/r0/theory gluons` recompute the stored Laurent
-  coefficients. These take hours rather than seconds. Other detailed
-  checks are documented in that directory's Makefile.
+- HH: `make -C calculations/hh fetch` and `make -C calculations/hh test-full`; see its README for scan commands.
+- ZZ: follow `calculations/zz/README.md` for VVamp inputs, then use `inputs`, `build`, `checks`, `scan` and `analyse` targets.
+- AA: follow `common/dps/README.md` for the published amplitude inputs, then `make -C common/dps aa-scan`.
+- Finite matching: `make -C calculations/r0/theory quarks` and `make -C calculations/r0/theory gluons` recompute the Laurent coefficients from included region integrands. These calculations can take hours. Region-sector caches regenerate on demand; no previous branch or cache archive is required.
 
-These routes are intentionally not part of `make reproduce`: full-amplitude
-runs require external published expressions, whereas fresh region calculations
-require substantial computing time and the stated numerical precision settings.
-The default reproduction is complete for the publicly included numerical
-records and their interpretation, not a claim to regenerate external
-third-party amplitudes from first principles.
-
-Before committing manually regenerated data, inspect `git status` and the
-numerical differences. The cache checks reject partial results and mismatched
-source fingerprints; do not bypass those safeguards.
-
-## Optional region-sector performance caches
-
-The six large `paper2/r0/theory/secdec_cache_*.pkl` files were removed from
-this distribution because they contain cached sector decompositions, not
-amplitude samples, Laurent coefficients, or matching results. The loader
-rebuilds their entries on cache misses or source changes. Fresh region-integrand
-production uses the included code, precision controls and substantial
-computing time; it does not require the external full-amplitude expressions.
-The default `make reproduce` uses neither these caches nor their archived versions.
-
-The exact six original files remain in Git history at `d362f551357f80125649e583b22b6dbf8aeccb4e`.
-To verify the Git blobs and their SHA-256 checksums:
-
-```bash
-make cache-archive-check PY=python
-```
-
-To recover the original historical cache files for inspection or provenance
-(not necessarily for acceleration of current region runs):
-
-```bash
-python checks/region_cache_archive.py --restore
-```
-
-Restoration requires a clone containing the frozen v2 commit. Each recovered
-file is checked against its pinned Git blob and SHA-256 hash. Recovery preserves
-historical data but does not guarantee immediate reuse: the current
-`sector_cache()` loader rejects missing or incompatible source-provenance
-fingerprints and rebuilds those cache entries. Do not bypass these checks or
-execute untrusted pickle files from other sources.
+The analytic checks concern the particular tensor identities, overlap integrals and regulator prescriptions described in the Supplement. Neither those checks nor agreement with complete amplitudes is a proof of complete two-loop factorisation. The original endpoint contributions not evaluated remain unassigned.

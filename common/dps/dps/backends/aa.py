@@ -21,7 +21,7 @@ at beta >= 1/2, 15 more below 1/2 and another 15 below 1/4, and a control point 
     python3 -m dps.backends.aa --jobs [--workers W]                          the scan, resumable
     python3 -m dps.backends.aa --check --gauge 1 --beta 1/2 --k 4           digit check
 
-The AA evaluator is under common/aa_source of the master folder (legacy: paper1/), or the directory with paper2/ next to
+The AA evaluator is under common/aa_source of the master folder (legacy: paper1/), or the directory with calculations/ next to
 src/ and inputs/), or the directory named by the environment variable P1_ROOT.  Its inputs must be in
 place (inputs/fetch_inputs.sh there).
 """
@@ -37,7 +37,7 @@ from multiprocessing import Pool
 import mpmath as mp
 
 HERE = pathlib.Path(__file__).resolve().parent
-PACKAGE_DIR = HERE.parents[1]                         # paper2/dps
+PACKAGE_DIR = HERE.parents[1]                         # calculations/dps
 sys.path.insert(0, str(PACKAGE_DIR))
 from dps import kinematics                            # noqa: E402
 from dps.colour import N, NF, monomial_name           # noqa: E402

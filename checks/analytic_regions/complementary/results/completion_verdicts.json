@@ -1,0 +1,164 @@
+{
+  "scope": "Fixed-two-loop complementary quark and pseudoscalar continuation",
+  "date": "2026-11-30",
+  "overall": "PARTIALLY COMPLETE",
+  "unblinding_authorized": false,
+  "unblinding_performed": false,
+  "provenance_qualification": "Project-specific conclusions were automatically inserted into coordinator context, disclosed and excluded as scientific inputs. Wholly unexposed blindness is not claimed.",
+  "ordinary_operator_definition": "report/common_conventions.pdf and conventions/common_conventions_definitions.json",
+  "complete_family_operator_subtraction": false,
+  "channels": {
+    "VV": {
+      "calculation_status": "PARTIALLY COMPLETE",
+      "family_remainder_status": "NOT ESTABLISHED",
+      "E_VV_two_loop": null,
+      "full_amplitude_difference": null,
+      "full_delta_R2": null,
+      "full_delta_R1": null,
+      "full_delta_R0": null,
+      "evaluated": [
+        "Actual ordered leading G-gluon tensor and original-source/Wilson comparison",
+        "All four longitudinal integrations in the specified G chart",
+        "Complete tensor-valued nested L-soft overlap, at generic epsilon and finite original widths",
+        "Uniform massless (1-T_L) subtracted G-chart rapidity finite part: zero, in its stated scope",
+        "Original-regulator shifted full-d soft-quark tadpole",
+        "Generic-x remaining W integral and complete noninteger-D angular tensor",
+        "Actual integrated K-soft overlap of the qQ reduced companion",
+        "Uniform (1-T_K) subtracted reduced soft-quark chart: zero rapidity finite part at fixed lambda>0 and q!=0",
+        "Exact ordered finite-width T21 tensor, its hard/soft expansion and distributional bound",
+        "Actual six-factor hard/source contacts, seven-factor width remnants and repeated-Q measures",
+        "Selected exact zero descendant; formal-d u/v infinity coefficients with finite-pole complements"
+      ],
+      "operator_comparison": "Tree/Wilson/Glauber in evaluated charts complete; full loop/contact/forest matrix elements incomplete.",
+      "remaining": [
+        "Other moving alpha,beta,chi,sigma boundary intersections of the applied six-word parameter integrals",
+        "Weighted parent/source-quark infinity integrals with all original support and finite-pole complements",
+        "Full original-coordinate QT.13 Abel/source/region exchange and joint LP limit",
+        "Other shifted soft-quark, contact and inverse-port forest terms",
+        "Remaining ordinary collinear, soft, Glauber and evanescent loop matrix elements",
+        "Full reflected/orientation, field/LSZ, ghost/matter, UV and local-distribution assignments"
+      ]
+    },
+    "axial": {
+      "calculation_status": "PARTIALLY COMPLETE: preparatory, not a completed vector extension",
+      "family_remainder_status": "NOT ESTABLISHED",
+      "E_ax_two_loop": null,
+      "full_amplitude_difference": null,
+      "full_delta_R2": null,
+      "full_delta_R1": null,
+      "full_delta_R0": null,
+      "evaluated": [
+        "Formal BMHV local axial finite renormalisation and sign convention",
+        "Actual original-order leading G-chart hatted tensor difference",
+        "One- and two-transverse-loop hatted masters through pole-relevant epsilon orders",
+        "Actual lower-current finite-Z5 insertion, including its evanescent finite local contact",
+        "Local OG/OJ mixing and required perturbative-order distinction",
+        "Actual BMHV AVV triangle numerator and all parameter moments; zero nonanalytic part for the separate double-triangle class and stated partners"
+      ],
+      "operator_comparison": "Not complete; no equality with vector endpoint inferred.",
+      "remaining": [
+        "Vector family completion and independent six-word BMHV boundary/overlap integration",
+        "Evanescent operator matrix elements and higher pole compensation",
+        "Other current/mixing graph assignments beyond the classified separate AVV pair",
+        "Full renormalised operator comparison"
+      ]
+    },
+    "pseudoscalar": {
+      "calculation_status": "PARTIALLY COMPLETE",
+      "family_remainder_status": "NOT ESTABLISHED",
+      "E_ps_two_loop": null,
+      "full_amplitude_difference": null,
+      "full_delta_R2": null,
+      "full_delta_R1": null,
+      "full_delta_R0": null,
+      "evaluated": [
+        "All 16 actual source-hard covariant tensors with physical epsilon4 and full-d metric",
+        "Original pair12 subtraction and complete quadratic B vertices, including derivative and width terms",
+        "Independent leading G chart numerator and direct ordinary lower tensor",
+        "All four longitudinal integrations and complete tensor L-soft overlap",
+        "Uniform massless (1-T_L) subtracted G-chart rapidity finite part: zero, in its stated scope",
+        "Exact daughter routing and physical regulator transport",
+        "Generic proper source23 contact-plus31 large-energy boundary; all sign-chamber V integrals and exact transported-regulator U integral",
+        "All four longitudinal integrations of that actual proper boundary; original joint causal support and finite-eta Appell/Lauricella functions; explicit pole and finite Laurent coefficients",
+        "Exact common-width transverse log-B convolution of the fixed-transverse eta^0 coefficient; evaluated single/double transverse corners and UV-finite q-squared difference with causal cubic logarithm",
+        "Actual source23 hard23 open tensor T(v), finite-width inverse-port decomposition, and exact cancellation of the hard0 log-B block against its inverse-propagator contact within the outer chart",
+        "Finite-eta six-denominator and contact longitudinal kernels with original causal support; exact cubic v moments as Hermite divided differences, including the k-line chi slope",
+        "Joint-scaled negative-infinity-subtracted boundary of the outer master, including its fixed-lambda cusp and original pole shift; full covariant interpretation remains unestablished",
+        "Uniform two-transverse integrated O(eta) bound for that explicitly subtracted mathematical boundary, with actual T(0), full/barred tensor moments and a defined angular continuation; no compensating 1/eta",
+        "Lower tensor and diagonal coupling/EFT counterterm finite insertion"
+      ],
+      "operator_comparison": "Evaluated G/Wilson/Glauber chart complete; global endpoint and loop subtraction incomplete.",
+      "remaining": [
+        "Original-contour/region comparison after the newly evaluated hard23 kernel, contacts and ordered moments; restoring all discarded daughter slopes and full v=0,y overlap incidences",
+        "Physical forest assignment of the evaluated transverse logarithmic corners and exchange of eta Laurent extraction with full finite-eta transverse integration",
+        "Other soft/collinear/ultrasoft translated and contracted-graph boundaries",
+        "Complete ordered overlap forest and Abel/width comparison",
+        "Ghost/matter, field/LSZ, effective operator, evanescent and local-contact matrix elements"
+      ]
+    },
+    "scalar": {
+      "calculation_status": "NOT REPEATED",
+      "joint_assembly": "AWAITING SEPARATE COMPLETED REPORT AND CONVENTION RECORD",
+      "scheme_equality_assumed": false
+    }
+  },
+  "specific_proven_subtractions": {
+    "G_chart": {
+      "value": 0,
+      "object": "FP_eta integral (1-T_L) T_G^LP (actual QCD-hard-reducible-Wilson)",
+      "domain": "q!=0; compact interior external fractions; common causal/Wilson widths with fixed positive ratios; generic epsilon continuation from 0<Re epsilon<1/4",
+      "not_implied": [
+        "full-family zero",
+        "arbitrary width-path equality",
+        "complete transverse-local distribution equality"
+      ]
+    },
+    "isotropic_p_reduced_chart": {
+      "value": 0,
+      "object": "FP_eta lim_delta (1-T_K) Q_res^MS",
+      "domain": "fixed lambda>0 and q\u00b2>0, interior fractions; 1/3<Re epsilon<1/2 and a small complex eta neighborhood, then continuation",
+      "actual_overlap": "-CF TF delta_ab D(1-x)/4 * calI_delta(x) * exp(gammaE epsilon)mu^(2epsilon)/(4pi)Gamma(epsilon)(-i delta)^(-epsilon) * [-T_delta/(2q\u00b2)+T_qq/q^4]",
+      "overlap_zero_at_finite_regulators": false,
+      "not_implied": [
+        "full soft-quark-family cancellation",
+        "joint lambda/tau/eta interchange of original QT.13",
+        "additional graph/contact equality"
+      ]
+    },
+    "pseudoscalar_subtracted_outer_tail": {
+      "value": 0,
+      "object": "Rapidity finite part of int_MSbar i/(4pi)*(nu/h)^eta F_A(K-L,K-q) B_eta(z)/(A E B), after the stated negative-w outer-constant subtraction",
+      "domain": "q\u00b2>0, compact interior h,y, common causal width; 0<Re epsilon<1/4, |eta|<theta<1/4, then meromorphic continuation",
+      "proof": "Actual bilinear numerator zeros and B_eta(1)=0; explicit endpoint-subtracted azimuthal continuation; uniform sector majorant bounds the full transverse integral by C|eta|.",
+      "not_implied": [
+        "original-covariant boundary equality",
+        "restoration of discarded daughter slopes",
+        "physical QCD/ordinary-operator forest incidence",
+        "full E_ps zero"
+      ]
+    }
+  },
+  "numerator_integral_remaining": {
+    "quark_support": "s_j>0 after all original sigma,u,v,z real integrations and both transverse loops; original real support was R^4",
+    "quark_measure": "(-i)^(N+D)(2nu)^eta c_eta/(4pi)^d * product_j ds_j",
+    "quark_kernel": "exp[-delta sum(s_j)-tau z0\u00b2+i Phi] U^(-d/2) kappa^eta sum_(n=0)^6 P_(rho,kappa,n) H_n",
+    "quark_actual_numerators": "All six literal ordered traces in report/root_completion.tex, eq:root-six-words; executable finite Wick sums in quark/formal_source.py",
+    "quark_denominator_multisets": [
+      "p,r,ell,h,m,r2,rho",
+      "p,r,ell,Q,m,r2,rho"
+    ],
+    "rho": [
+      "Q",
+      "Qbar",
+      "S"
+    ],
+    "repeated_Q_retained": true,
+    "contacts": "Actual N=6 hard and source descendants plus N=7 finite-width remnants; see generated coefficient files and graph inclusion JSON.",
+    "subtractions": "Explicit evaluated G/T_L and reduced p/T_K terms are removed with their opposite forest incidences; other graph-specific ordered forest integrals remain unevaluated, not set to zero.",
+    "pseudoscalar": "Exact sixteen-term original current after J12 and full Wilson subtraction, with physical transported regulator. The source23 proper 0+31 boundary and hard23 tensor/contact kernels are evaluated; the isolated hard0 log-B block cancels its actual inverse-port contact. The surviving Q(v) six-denominator term has exact ordered longitudinal moments. Remaining transverse integrals, lost original daughter slopes, v=0,y subregions, finite-width remnants and full operator forests are not assigned zero.",
+    "axial": "The same actual six words with barred gamma^mu gamma5 at the original hard positions, retaining hatted covariance and current/operator insertions."
+  },
+  "coefficient_rule": "No graph census, passing script, isolated Laurent coefficient, scalar-channel result, known anomalous dimension or amplitude fit supplies an uncomputed coefficient.",
+  "optional_singlet_result_record": "conventions/singlet_triangle/results/classification.json",
+  "additional_boundary_record_directory": "pseudoscalar/final_boundary"
+}

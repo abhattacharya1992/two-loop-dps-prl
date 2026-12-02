@@ -1,0 +1,2164 @@
+{
+  "record_id": "complementary-graph-inclusion-subtractions-20261130-v2",
+  "scope": "Current evaluated Q-vector/axial-preparation and pseudoscalar graph subsets; not a complete graph closure.",
+  "derived_from_convention_record": "conventions/graph_closure_subtractions.json",
+  "null_means": "Unknown or not evaluated, never zero.",
+  "full_family_values": {
+    "E_VV_2": null,
+    "E_ax_2": null,
+    "E_ps_2": null,
+    "delta_R_i": null
+  },
+  "closure_verdict": "NOT ESTABLISHED",
+  "conventions": {
+    "d": "4-2 epsilon",
+    "D": "d-2",
+    "metric": "mostly minus; P.R=1",
+    "pseudoscalar_epsilon": "physical four-dimensional epsilon^(0123)=+1, full and barred transverse invariants independent",
+    "denominator": "D_a=a^2+i delta; every entry in a multiset is an original factor, including repeats",
+    "Wilson": "incoming past pointing; +i sigma damping and additive ordered partial-sum widths",
+    "regulator_rule": "Every region/overlap operator acts on the full original-regulator-and-Abel-weighted integrand, including source dependence and transported cusps. No R_eta is factored outside a subtraction bracket.",
+    "measure": "[dGamma]_MSbar with one w_epsilon=(exp(gammaE)*mu^2/(4pi))^epsilon per loop and the actual routing Jacobian; eq:Jacobian. The coupling S_epsilon is distinct.",
+    "UV_rapidity": "MSbar UV; minimal eta subtraction at generic epsilon; separate UV/IR owners and local transverse distributions",
+    "overall_sewing_phases": {
+      "Q": "-i g_s^4 g_1 g_2 times stated Q color, before orientation/beam/flavor multiplicities",
+      "PS": "+i g_s^4 c_A1 c_A2 C_A^2 delta^(aa_prime), before orientation/beam/symmetry multiplicities"
+    },
+    "references": [
+      "eq:original-reg",
+      "eq:ordered-forest",
+      "eq:Jacobian",
+      "eq:overall-phases"
+    ]
+  },
+  "quark_actual_seed": {
+    "routes": {
+      "p": "Q-ell",
+      "r": "P-Q",
+      "m": "H1-Q",
+      "r2": "R-H1+Q",
+      "h": "H1-Q+ell",
+      "barQ": "P-Q+ell",
+      "S": "P-ell"
+    },
+    "common_denominator_multiset": [
+      "p",
+      "r",
+      "ell",
+      "m",
+      "r2"
+    ],
+    "source_matrices": {
+      "q": "gamma^lambda slash(Q) slash(e)",
+      "barq": "-slash(e) slash(barQ) gamma^lambda",
+      "g": "e^lambda slash(-P-ell)+2(e.ell) gamma^lambda+(2P-ell)^lambda slash(e)"
+    },
+    "hard_matrices": {
+      "h": "gamma_lambda slash(h) Gamma1",
+      "Q": "-Gamma1 slash(Q) gamma_lambda"
+    },
+    "graphs": [
+      {
+        "id": "qh",
+        "source": "q",
+        "hard": "h",
+        "numerator": "Tr[slash(p) (gamma^lambda slash(Q) slash(e)) slash(r) Gamma2 slash(r2) slash(f) slash(m) (gamma_lambda slash(h) Gamma1)]",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "h"
+        ],
+        "color": "C_F*T_F*delta^(ab)",
+        "G_leading_numerator": "4*x*y*T(K,q-K)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:root-six-words",
+          "eq:root-seven-multisets",
+          "eq:qv-applied-source",
+          "eq:qv-six-G"
+        ]
+      },
+      {
+        "id": "barqh",
+        "source": "barq",
+        "hard": "h",
+        "numerator": "Tr[slash(p) (-slash(e) slash(barQ) gamma^lambda) slash(r) Gamma2 slash(r2) slash(f) slash(m) (gamma_lambda slash(h) Gamma1)]",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "h"
+        ],
+        "color": "(C_F-C_A/2)*T_F*delta^(ab)",
+        "G_leading_numerator": "-4*(1-x)*y*T(K-L,q-K)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:root-six-words",
+          "eq:root-seven-multisets",
+          "eq:qv-applied-source",
+          "eq:qv-six-G"
+        ]
+      },
+      {
+        "id": "gh",
+        "source": "g",
+        "hard": "h",
+        "numerator": "Tr[slash(p) (e^lambda slash(-P-ell)+2(e.ell) gamma^lambda+(2P-ell)^lambda slash(e)) slash(r) Gamma2 slash(r2) slash(f) slash(m) (gamma_lambda slash(h) Gamma1)]",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "h"
+        ],
+        "color": "(C_A/2)*T_F*delta^(ab)",
+        "G_leading_numerator": "4*y*(x*T(K,q-K)+(1-x)*T(K-L,q-K))",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:root-six-words",
+          "eq:root-seven-multisets",
+          "eq:qv-applied-source",
+          "eq:qv-six-G"
+        ]
+      },
+      {
+        "id": "qQ",
+        "source": "q",
+        "hard": "Q",
+        "numerator": "Tr[slash(p) (gamma^lambda slash(Q) slash(e)) slash(r) Gamma2 slash(r2) slash(f) slash(m) (-Gamma1 slash(Q) gamma_lambda)]",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "Q"
+        ],
+        "color": "C_F*T_F*delta^(ab)",
+        "G_leading_numerator": "0 at the tested leading G power",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:root-six-words",
+          "eq:root-seven-multisets",
+          "eq:qv-applied-source",
+          "eq:qv-six-G"
+        ]
+      },
+      {
+        "id": "barqQ",
+        "source": "barq",
+        "hard": "Q",
+        "numerator": "Tr[slash(p) (-slash(e) slash(barQ) gamma^lambda) slash(r) Gamma2 slash(r2) slash(f) slash(m) (-Gamma1 slash(Q) gamma_lambda)]",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "Q"
+        ],
+        "color": "(C_F-C_A/2)*T_F*delta^(ab)",
+        "G_leading_numerator": "0 at the tested leading G power",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:root-six-words",
+          "eq:root-seven-multisets",
+          "eq:qv-applied-source",
+          "eq:qv-six-G"
+        ]
+      },
+      {
+        "id": "gQ",
+        "source": "g",
+        "hard": "Q",
+        "numerator": "Tr[slash(p) (e^lambda slash(-P-ell)+2(e.ell) gamma^lambda+(2P-ell)^lambda slash(e)) slash(r) Gamma2 slash(r2) slash(f) slash(m) (-Gamma1 slash(Q) gamma_lambda)]",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "Q"
+        ],
+        "color": "(C_A/2)*T_F*delta^(ab)",
+        "G_leading_numerator": "0 at the tested leading G power",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:root-six-words",
+          "eq:root-seven-multisets",
+          "eq:qv-applied-source",
+          "eq:qv-six-G"
+        ]
+      }
+    ],
+    "source_files": [
+      "quark/formal_source.py",
+      "quark/formal_contact_measures.py",
+      "quark/formal_source_ward.py"
+    ],
+    "note": "Gamma1, Gamma2 retain their original order. The vector source evaluator uses formal d; full axial six-word boundary integrations remain open."
+  },
+  "quark_descendants": {
+    "hard_contact_numerators": {
+      "C_p,rho": "Tr[L_rho(w) slash(r) Gamma2 slash(r2) slash(f) slash(m) Gamma1 slash(Q)]",
+      "C_m,rho": "Tr[slash(p) L_rho(w) slash(r) Gamma2 slash(r2) slash(f) slash(h) Gamma1]",
+      "C_0,rho": "Tr[slash(p) L_rho(w) slash(r) Gamma2 slash(r2) slash(f) slash(m) Gamma1]"
+    },
+    "hard_contact_terms": [
+      {
+        "id": "q_p",
+        "numerator": "-C_p,q",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "Q"
+        ]
+      },
+      {
+        "id": "q_m",
+        "numerator": "+C_m,q",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "r2",
+          "Q",
+          "h"
+        ]
+      },
+      {
+        "id": "q_C_p_Q_width_+",
+        "numerator": "+i*delta*C_p,q",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "Q"
+        ]
+      },
+      {
+        "id": "q_C_m_h_width_-",
+        "numerator": "-i*delta*C_m,q",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "h"
+        ]
+      },
+      {
+        "id": "q_C_0_h_width_+",
+        "numerator": "+i*delta*C_0,q",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "h"
+        ]
+      },
+      {
+        "id": "q_C_0_Q_width_-",
+        "numerator": "-i*delta*C_0,q",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "Q"
+        ]
+      },
+      {
+        "id": "barq_p",
+        "numerator": "-C_p,barq",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "Q"
+        ]
+      },
+      {
+        "id": "barq_m",
+        "numerator": "+C_m,barq",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "r2",
+          "barQ",
+          "h"
+        ]
+      },
+      {
+        "id": "barq_C_p_Q_width_+",
+        "numerator": "+i*delta*C_p,barq",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "Q"
+        ]
+      },
+      {
+        "id": "barq_C_m_h_width_-",
+        "numerator": "-i*delta*C_m,barq",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "h"
+        ]
+      },
+      {
+        "id": "barq_C_0_h_width_+",
+        "numerator": "+i*delta*C_0,barq",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "h"
+        ]
+      },
+      {
+        "id": "barq_C_0_Q_width_-",
+        "numerator": "-i*delta*C_0,barq",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "Q"
+        ]
+      },
+      {
+        "id": "g_p",
+        "numerator": "-C_p,g",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "Q"
+        ]
+      },
+      {
+        "id": "g_m",
+        "numerator": "+C_m,g",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "r2",
+          "S",
+          "h"
+        ]
+      },
+      {
+        "id": "g_C_p_Q_width_+",
+        "numerator": "+i*delta*C_p,g",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "Q"
+        ]
+      },
+      {
+        "id": "g_C_m_h_width_-",
+        "numerator": "-i*delta*C_m,g",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "h"
+        ]
+      },
+      {
+        "id": "g_C_0_h_width_+",
+        "numerator": "+i*delta*C_0,g",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "h"
+        ]
+      },
+      {
+        "id": "g_C_0_Q_width_-",
+        "numerator": "-i*delta*C_0,g",
+        "denominator_multiset": [
+          "p",
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "Q"
+        ]
+      }
+    ],
+    "source_contact_numerators": {
+      "T_h(w)": "-slash(w) slash(h) Gamma1",
+      "T_Q(w)": "Gamma1 slash(Q) slash(w)",
+      "X_q": "Tr[slash(Q) slash(e) slash(r) Gamma2 slash(r2) slash(f) slash(m) T_kappa(w)]",
+      "X_barq": "Tr[slash(p) slash(e) slash(barQ) Gamma2 slash(r2) slash(f) slash(m) T_kappa(w)]",
+      "X_gp": "(ell.e) Tr[slash(r) Gamma2 slash(r2) slash(f) slash(m) T_kappa(w)]",
+      "X_gr": "(ell.e) Tr[slash(p) Gamma2 slash(r2) slash(f) slash(m) T_kappa(w)]"
+    },
+    "source_contact_terms": [
+      {
+        "id": "q_p_h",
+        "numerator": "+X_q",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "h"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "-i*delta*X_q",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "Q",
+            "h"
+          ]
+        }
+      },
+      {
+        "id": "barq_r_h",
+        "numerator": "-X_barq",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "h"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "+i*delta*X_barq",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "barQ",
+            "h"
+          ]
+        }
+      },
+      {
+        "id": "g_p_h",
+        "numerator": "+X_gp",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "h"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "-i*delta*X_gp",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "S",
+            "h"
+          ]
+        }
+      },
+      {
+        "id": "g_r_h",
+        "numerator": "+X_gr",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "h"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "-i*delta*X_gr",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "S",
+            "h"
+          ]
+        }
+      },
+      {
+        "id": "q_p_Q",
+        "numerator": "+X_q",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "Q",
+          "Q"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "-i*delta*X_q",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "Q",
+            "Q"
+          ]
+        }
+      },
+      {
+        "id": "barq_r_Q",
+        "numerator": "-X_barq",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "m",
+          "r2",
+          "barQ",
+          "Q"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "+i*delta*X_barq",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "barQ",
+            "Q"
+          ]
+        }
+      },
+      {
+        "id": "g_p_Q",
+        "numerator": "+X_gp",
+        "denominator_multiset": [
+          "r",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "Q"
+        ],
+        "integrated_value": 0,
+        "status": "EXACT_ODD_TRANSVERSE_ZERO",
+        "reason": "Only ell.e remains in an independent transverse ell integral; original regulators are longitudinal.",
+        "width_partner": {
+          "numerator": "-i*delta*X_gp",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "S",
+            "Q"
+          ]
+        }
+      },
+      {
+        "id": "g_r_Q",
+        "numerator": "+X_gr",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "m",
+          "r2",
+          "S",
+          "Q"
+        ],
+        "integrated_value": null,
+        "status": "ACTUAL_NUMERATOR_APPLIED_PARAMETER_INTEGRAL_UNEVALUATED",
+        "reason": null,
+        "width_partner": {
+          "numerator": "-i*delta*X_gr",
+          "denominator_multiset": [
+            "p",
+            "r",
+            "ell",
+            "m",
+            "r2",
+            "S",
+            "Q"
+          ]
+        }
+      }
+    ],
+    "qQ_inverse_port_identity": "N_qQ=(d-2)[(D_p+D_Q-D_ell)T_Q-D_Q*T_p-i delta*(T_Q-T_p)]",
+    "Wilson_G_descendants": {
+      "numerator": "N_rho,h/(2y)",
+      "denominator_replacement": "D_h^LP -> Z+i zeta in the common 1/(2y) convention; other leading factors unchanged",
+      "actual_identity": "N_rho,W^LP=N_rho,h^LP/[2y(Z+i zeta)]",
+      "full_ordinary_matrix_element": null
+    },
+    "references": [
+      "eq:qv-applied-source",
+      "eq:qv-W-comparison",
+      "eq:qv-qQ-contact"
+    ]
+  },
+  "pseudoscalar_actual_seed": {
+    "common_denominator_multiset": [
+      "p",
+      "ell",
+      "k",
+      "m",
+      "n"
+    ],
+    "source_terms": {
+      "12": {
+        "weight": "1",
+        "addition": [
+          "p+ell"
+        ],
+        "bare_numerator": "V(P,-(p+ell),-k) g V(p+ell,-p,-ell)"
+      },
+      "23": {
+        "weight": "-1/2",
+        "addition": [
+          "ell+k"
+        ],
+        "bare_numerator": "V(P,-(ell+k),-p) g V(ell+k,-ell,-k)"
+      },
+      "31": {
+        "weight": "-1/2",
+        "addition": [
+          "k+p"
+        ],
+        "bare_numerator": "V(P,-(k+p),-ell) g V(k+p,-k,-p)"
+      },
+      "4": {
+        "weight": "3/2",
+        "addition": [],
+        "bare_numerator": "Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)"
+      }
+    },
+    "hard_terms": {
+      "0": {
+        "addition": [],
+        "numerator": "U^(mu nu beta)(p,ell,m)"
+      },
+      "12": {
+        "addition": [
+          "p+ell"
+        ],
+        "numerator": "-V(p,ell,-(p+ell)) g E(p+ell,m)"
+      },
+      "23": {
+        "addition": [
+          "ell+m"
+        ],
+        "numerator": "-V(ell,m,-(ell+m)) g E(ell+m,p)"
+      },
+      "31": {
+        "addition": [
+          "m+p"
+        ],
+        "numerator": "-V(m,p,-(m+p)) g E(m+p,ell)"
+      }
+    },
+    "graphs": [
+      {
+        "id": "A_12_0",
+        "source": "12",
+        "hard": "0",
+        "source_weight": "1",
+        "numerator": "(1) e_alpha f_alphaprime [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] [U^(mu nu beta)(p,ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_12_12",
+        "source": "12",
+        "hard": "12",
+        "source_weight": "1",
+        "numerator": "(1) e_alpha f_alphaprime [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "p+ell"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_12_23",
+        "source": "12",
+        "hard": "23",
+        "source_weight": "1",
+        "numerator": "(1) e_alpha f_alphaprime [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] [-V(ell,m,-(ell+m)) g E(ell+m,p)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "ell+m"
+        ],
+        "G_rational_integrand_order": "lambda^-12",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_12_31",
+        "source": "12",
+        "hard": "31",
+        "source_weight": "1",
+        "numerator": "(1) e_alpha f_alphaprime [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] [-V(m,p,-(m+p)) g E(m+p,ell)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "m+p"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_23_0",
+        "source": "23",
+        "hard": "0",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] [U^(mu nu beta)(p,ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_23_12",
+        "source": "23",
+        "hard": "12",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "p+ell"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_23_23",
+        "source": "23",
+        "hard": "23",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] [-V(ell,m,-(ell+m)) g E(ell+m,p)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "ell+m"
+        ],
+        "G_rational_integrand_order": "lambda^-12",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_23_31",
+        "source": "23",
+        "hard": "31",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] [-V(m,p,-(m+p)) g E(m+p,ell)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "m+p"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_31_0",
+        "source": "31",
+        "hard": "0",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(k+p),-ell) g V(k+p,-k,-p)] [U^(mu nu beta)(p,ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_31_12",
+        "source": "31",
+        "hard": "12",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(k+p),-ell) g V(k+p,-k,-p)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "p+ell"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_31_23",
+        "source": "31",
+        "hard": "23",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(k+p),-ell) g V(k+p,-k,-p)] [-V(ell,m,-(ell+m)) g E(ell+m,p)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "ell+m"
+        ],
+        "G_rational_integrand_order": "lambda^-12",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_31_31",
+        "source": "31",
+        "hard": "31",
+        "source_weight": "-1/2",
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(k+p),-ell) g V(k+p,-k,-p)] [-V(m,p,-(m+p)) g E(m+p,ell)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "m+p"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_4_0",
+        "source": "4",
+        "hard": "0",
+        "source_weight": "3/2",
+        "numerator": "(3/2) e_alpha f_alphaprime [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] [U^(mu nu beta)(p,ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_4_12",
+        "source": "4",
+        "hard": "12",
+        "source_weight": "3/2",
+        "numerator": "(3/2) e_alpha f_alphaprime [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_4_23",
+        "source": "4",
+        "hard": "23",
+        "source_weight": "3/2",
+        "numerator": "(3/2) e_alpha f_alphaprime [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] [-V(ell,m,-(ell+m)) g E(ell+m,p)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+m"
+        ],
+        "G_rational_integrand_order": "O(lambda^-10)",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      },
+      {
+        "id": "A_4_31",
+        "source": "4",
+        "hard": "31",
+        "source_weight": "3/2",
+        "numerator": "(3/2) e_alpha f_alphaprime [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] [-V(m,p,-(m+p)) g E(m+p,ell)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "m+p"
+        ],
+        "G_rational_integrand_order": "lambda^-8",
+        "full_integrated_matrix_element": null,
+        "references": [
+          "eq:ps-exact-remainder",
+          "eq:ps-leading-denominators",
+          "eq:ps-leading-numerators"
+        ]
+      }
+    ],
+    "E_definition": "E^(mu nu)(a,b)=epsilon^(mu nu rho sigma) a_rho b_sigma",
+    "U_definition": "U^(mu nu rho)(a,b,c)=epsilon^(mu nu rho sigma)(a+b+c)_sigma",
+    "opposite_splitting": "E_(rho gamma)(k,n) V^(alpha_prime beta gamma)(R,-m,-n), present in every term",
+    "source_files": [
+      "pseudoscalar/source/tensor_base.py",
+      "pseudoscalar/source/pseudoscalar_tensors.py",
+      "pseudoscalar/source/leading_all16.py"
+    ],
+    "not_used_as_evidence": [
+      "pseudoscalar/source/derive_endpoint.py incomplete deep expansion",
+      "pseudoscalar/source/derive_endpoint_fast.py incomplete deep expansion"
+    ]
+  },
+  "pseudoscalar_descendants": {
+    "ordinary_remainder": "J_A-J_A12-J_W,A; this is only the hard-collinear subtraction subset",
+    "hard12_descendants": [
+      {
+        "id": "A_12_12",
+        "subtraction_sign": "minus J_A12",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "p+ell"
+        ],
+        "numerator": "(1) e_alpha f_alphaprime [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics"
+      },
+      {
+        "id": "A_23_12",
+        "subtraction_sign": "minus J_A12",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "p+ell"
+        ],
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics"
+      },
+      {
+        "id": "A_31_12",
+        "subtraction_sign": "minus J_A12",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "p+ell"
+        ],
+        "numerator": "(-1/2) e_alpha f_alphaprime [V(P,-(k+p),-ell) g V(k+p,-k,-p)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics"
+      },
+      {
+        "id": "A_4_12",
+        "subtraction_sign": "minus J_A12",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell"
+        ],
+        "numerator": "(3/2) e_alpha f_alphaprime [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] [-V(p,ell,-(p+ell)) g E(p+ell,m)] E_(rho gamma)(k,n) V^(alphaprime beta gamma)(R,-m,-n), sewn with full d metrics"
+      }
+    ],
+    "Wilson_definitions": {
+      "Aw": "x-z+i sigma1",
+      "Bw": "z+i sigma2",
+      "Xw": "Aw+Bw=x+i(sigma1+sigma2)",
+      "Yw": "y-v+i sigma_m",
+      "C_A": "x(y-v) epsilon^(lambda tau P R)"
+    },
+    "Wilson_terms": [
+      {
+        "id": "AW_12_K1_P0",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [+R^mu*gperp^(lambda nu)*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Aw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K1_P1",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [-R^mu*gperp^(lambda nu)*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Aw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K2_P0",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [-gperp^(lambda mu)*R^nu*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Bw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K2_P1",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [+gperp^(lambda mu)*R^nu*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Bw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K3_P0",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [+R^mu*R^nu*pperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Bw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K3_P1",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [-R^mu*R^nu*pperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Bw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K4_P0",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [-R^mu*R^nu*ellperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Aw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_12_K4_P1",
+        "source": "12",
+        "numerator": "(1) e f [V(P,-(p+ell),-k) g V(p+ell,-p,-ell)] C_A,lambda tau [+R^mu*R^nu*ellperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "p+ell",
+          "Aw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K1_P0",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [+R^mu*gperp^(lambda nu)*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Aw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K1_P1",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [-R^mu*gperp^(lambda nu)*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Aw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K2_P0",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [-gperp^(lambda mu)*R^nu*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Bw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K2_P1",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [+gperp^(lambda mu)*R^nu*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Bw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K3_P0",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [+R^mu*R^nu*pperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Bw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K3_P1",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [-R^mu*R^nu*pperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Bw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K4_P0",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [-R^mu*R^nu*ellperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Aw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_23_K4_P1",
+        "source": "23",
+        "numerator": "(-1/2) e f [V(P,-(ell+k),-p) g V(ell+k,-ell,-k)] C_A,lambda tau [+R^mu*R^nu*ellperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "ell+k",
+          "Aw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K1_P0",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [+R^mu*gperp^(lambda nu)*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Aw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K1_P1",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [-R^mu*gperp^(lambda nu)*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Aw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K2_P0",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [-gperp^(lambda mu)*R^nu*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Bw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K2_P1",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [+gperp^(lambda mu)*R^nu*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Bw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K3_P0",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [+R^mu*R^nu*pperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Bw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K3_P1",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [-R^mu*R^nu*pperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Bw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K4_P0",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [-R^mu*R^nu*ellperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Aw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_31_K4_P1",
+        "source": "31",
+        "numerator": "(-1/2) e f [V(P,-(k+p),-ell) g V(k+p,-k,-p)] C_A,lambda tau [+R^mu*R^nu*ellperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "k+p",
+          "Aw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K1_P0",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [+R^mu*gperp^(lambda nu)*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Aw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K1_P1",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [-R^mu*gperp^(lambda nu)*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Aw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K2_P0",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [-gperp^(lambda mu)*R^nu*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Bw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K2_P1",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [+gperp^(lambda mu)*R^nu*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Bw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K3_P0",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [+R^mu*R^nu*pperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Bw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K3_P1",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [-R^mu*R^nu*pperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Bw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K4_P0",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [-R^mu*R^nu*ellperp^lambda*gperp^(tau beta)] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Aw",
+          "Xw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      },
+      {
+        "id": "AW_4_K4_P1",
+        "source": "4",
+        "numerator": "(3/2) e f [Q12^(alpha mu nu rho)=g^(alpha nu)g^(mu rho)-g^(alpha mu)g^(nu rho)] C_A,lambda tau [+R^mu*R^nu*ellperp^lambda*mperp^tau*P^beta] E(k,n) V(R,-m,-n)",
+        "denominator_multiset": [
+          "p",
+          "ell",
+          "k",
+          "m",
+          "n",
+          "Aw",
+          "Xw",
+          "Yw"
+        ],
+        "subtraction_sign": "minus J_W in J_A-J_A12-J_W"
+      }
+    ],
+    "finite_width_contacts": {
+      "hard_Ward": "p_mu J_A = (Pi(q)+i delta g) g E(p+q,r)/D_(p+q) - (Pi(r)+i delta g) g E(r+p,q)/D_(r+p)",
+      "building_block_Ward": "p_mu K = gperp - (p+ell)_perp R/Xw - i sigma1 [gperp/Aw + R(p_perp/(Bw Xw)-ell_perp/(Aw Xw))]",
+      "rule": "Every inverse square is D-i delta; original denominator and repeated-pole measures are retained."
+    },
+    "references": [
+      "eq:ps-exact-remainder",
+      "eq:complete-B2",
+      "eq:ps-width-K",
+      "eq:ps-W-numerator-identity",
+      "eq:ps-finite-ward",
+      "eq:ps-finite-wilson-ward"
+    ]
+  },
+  "evaluated_region_subsets": [
+    {
+      "id": "Q_G_L",
+      "channel": "VV quark",
+      "numerator": "Actual three N_rho,h and their QCD colors, eq:qv-six-G; hard-Q leading numerators independently vanish",
+      "operations": [
+        "full original regulator transported into G scaling",
+        "four real longitudinal integrations",
+        "actual lower ordinary-operator tensor sewn",
+        "full L-soft tensor integral evaluated",
+        "explicit (1-T_L)T_G subtraction",
+        "uniform fixed-positive-width-ratio massless limit"
+      ],
+      "restricted_eta_zero_value": 0,
+      "scope": "q != 0; interior x,y; generic epsilon in common massless strip; analytic continuation only of this subtracted chart",
+      "references": [
+        "eq:q-L",
+        "eq:q-color-soft",
+        "eq:q-complete-overlap",
+        "eq:q-nested-forest",
+        "eq:common-strip",
+        "eq:q-G-subtracted-zero",
+        "eq:width-majorant",
+        "eq:hierarchical-majorants"
+      ]
+    },
+    {
+      "id": "PS_G_L",
+      "channel": "pseudoscalar gluon",
+      "numerator": "N12=16hy F_A(K,K-q); N23=-8y(1-h)F_A(K-L,K-q); N31=8y F_A(K-(1-h)L,K-q)",
+      "G_denominator_multiset": [
+        "A_U",
+        "B_0",
+        "C_V",
+        "M_chi",
+        "N_chi",
+        "S_i",
+        "H23 or 2y(Z+i zeta2)"
+      ],
+      "operations": [
+        "all16 actual source-hard tensor expansion",
+        "all8 Wilson pieces/source",
+        "four real longitudinal integrations",
+        "direct lower ordinary-operator tensor identification",
+        "full L-soft hypergeometric overlap",
+        "explicit (1-T_L)T_G subtraction",
+        "uniform fixed-positive-width-ratio massless limit"
+      ],
+      "restricted_eta_zero_value": 0,
+      "scope": "q != 0; h,y interior; full/barred invariants kept; same strip and width qualifications, no distributional extension to full E_ps",
+      "references": [
+        "eq:ps-leading-numerators",
+        "eq:ps-G-kernel",
+        "eq:ps-integrated-boundary",
+        "eq:ps-soft-full-integral",
+        "eq:ps-soft-pole-split",
+        "eq:ps-soft-forest",
+        "eq:ps-subfamily-zero",
+        "eq:width-majorant",
+        "eq:hierarchical-majorants"
+      ]
+    },
+    {
+      "id": "Q_isotropic_p",
+      "channel": "VV quark",
+      "numerator": "N_qQ^(3)=2x(d-2)U*T(K,q-K); cancels actual D_ell^LP=-2xU",
+      "original_denominator_multiset": [
+        "p",
+        "r",
+        "ell",
+        "m",
+        "r2",
+        "Q",
+        "Q"
+      ],
+      "reduced_denominator_multiset": [
+        "E=(q-K)^2-i delta",
+        "Dr=-2(1-x)W-K^2+i delta",
+        "DQ=2xW-K^2+i delta",
+        "DQ=2xW-K^2+i delta"
+      ],
+      "remaining_integrand": "-i D/2 * T(K,q-K) I_d(x-lambda^2 W,lambda,-i delta;eta)/(E Dr DQ^2)",
+      "completed": "Exact full-d shifted soft tadpole; at eta=0 and finite width the W residue and open T21 tensor evaluated in 2F1 form, with separate UV/IR owners.",
+      "ordered_eta_zero_result": "For fixed q!=0, proportional to a^(1-2 epsilon), and as a compact-test-function distribution bounded by const*delta^(1-3 epsilon) for 0<Re epsilon<1/3.",
+      "scope": "The eta=0 finite-width ordered result and the newly completed (1-T_K) reduced-chart theorem have distinct stated limit prescriptions. Neither establishes the full p endpoint or the full family.",
+      "references": [
+        "eq:qv-qQ-contact",
+        "eq:shifted-tad-answer",
+        "eq:q-residual-exact",
+        "eq:correlated-UV",
+        "eq:rq-exact-tensor",
+        "eq:rq-UV-IR-owners",
+        "eq:rq-distribution-bound",
+        "eq:q-p-K-overlap",
+        "eq:q-p-subtracted-zero"
+      ],
+      "K_soft_subtraction": {
+        "status": "COMPLETE_RESTRICTED_REDUCED_CHART",
+        "actual_overlap": "Actual angularly even K-soft coefficient times Gamma(epsilon) transverse tadpole and the shifted full-d I_d(x,lambda,-i delta;eta), with the inherited causal W residue.",
+        "massless_subtracted_strip": "1/3 < Re epsilon < 1/2, with eta in a common neighborhood satisfying Re p>1, p=2-2epsilon-eta.",
+        "restricted_rapidity_finite_part": 0,
+        "reason": "The actual subtracted W Cauchy-power and full-D angular integral have no 1/eta pole; the massless tadpole branch supplies O(eta).",
+        "finite_width_comparison": "Uniform C^(1,alpha) bound through the moving cusp with alpha<Re p-1, local Taylor subtraction at the double W pole, and bounded K=0 remainder terms.",
+        "Abel_scope": "Isolated Abel removal is supported only in its genuine absolute starting domain. The complete QT.13 joint Abel/region exchange and full-family/global-forest assignment remain open.",
+        "references": [
+          "eq:q-p-K-overlap",
+          "eq:q-p-subtracted-zero"
+        ]
+      }
+    },
+    {
+      "id": "PS_transported_p",
+      "channel": "pseudoscalar gluon",
+      "daughter_map": "zprime=x-z, Lprime=K-L, uprime=v-u; sigma1<->sigma2",
+      "transported_regulator": "nu^eta |x-zprime-uprime|^-eta = lambda^-2eta nu^eta |h/lambda^2+chi-Z-U|^-eta",
+      "source_support": {
+        "31": "same-side V poles, sufficiently decaying: integral zero",
+        "12": "finite-width shifted-regulator master evaluated",
+        "23": "Proper hard0+hard31 combination evaluated with original support y-1<v<y split at v=0. The hard23 marginal tail and full original-contour/region forest remain outside this completed combination."
+      },
+      "remaining_operation": "[T_Gp^LP, integral dv/(2pi)] acting on the full transported-regulator-weighted exact remainder",
+      "full_chart_value": null,
+      "references": [
+        "eq:ps-p-regulator",
+        "eq:ps-p-marginal-V",
+        "eq:ps-p-conditional",
+        "eq:ps-p-infinity-remainder"
+      ]
+    },
+    {
+      "id": "PS_proper_0_31",
+      "channel": "pseudoscalar gluon",
+      "numerator": "(e.f) h(1+h)y(v+1-y)(v+2-y)/2",
+      "denominators": [
+        "2hU-A_delta",
+        "-2(1-h)U-A_delta",
+        "2Zv-B_delta",
+        "2chi(v-y)-E_delta",
+        "2chi(v+1-y)-E_delta",
+        "v-y-i0"
+      ],
+      "regulator": "(nu/lambda^2)^eta |h/lambda^2+chi-Z-U|^-eta",
+      "original_integrations": "dU dZ dchi dv/(2pi)^4 over R^4 with joint positive-Schwinger causal continuation",
+      "derived_support": [
+        "0<v<y with Fourier k>0",
+        "y-1<v<0 with k<0"
+      ],
+      "completed": "All four longitudinal integrals; finite-eta Appell/Lauricella answer, exact endpoint pole and finite Laurent coefficients; corrected original-pole maps at independent h,y.",
+      "negative_branch": "c_minus=h/lambda^2+A_delta/[2(1-h)]",
+      "finite_eta_correction": "An earlier 2(1-y) denominator is superseded. Corrected source and outputs rerun; pole and finite Laurent coefficients unchanged.",
+      "renormalized_family_value": null,
+      "remaining": "Full original-width v=0,y and infinity overlaps, Ward/ordinary-operator partners and UV/local assignments.",
+      "references": [
+        "eq:ps-final-proper-kernel",
+        "eq:ps-long-complete",
+        "eq:ps-long-support",
+        "eq:ps-long-Laurent",
+        "eq:ps-long-logB"
+      ]
+    },
+    {
+      "id": "PS_logB_transverse",
+      "channel": "pseudoscalar gluon",
+      "source_coefficient": "i (e.f) h(1+h)(1-y)(2-y)/(32 pi)",
+      "actual_integral": "J(s,a)=int_MSbar d^D t d^D r log(((q-t-r)^2+a)/mu^2)/[(t^2+a)(r^2+a)], a=-i delta",
+      "completed": "Exact candidate corner integrals T*H and T^2 log((s+a)/mu^2); common-strip double-difference convolution evaluated by Riesz operators; independent exact finite-width derivative and uniform small-width asymptotic.",
+      "nonlocal_difference": "J_UV(s,a)-J_UV(s0,a)=[log^3(s/a)-log^3(s0/a)]/[3(4 pi)^2]+o(1)",
+      "causal_phase": "log(s/a)=log(s/delta)+i pi/2",
+      "transverse_subtracted_strip": "0<Re epsilon<1/2",
+      "IR_width_logs_retained": true,
+      "physical_forest_incidence": null,
+      "eta_transverse_exchange_established": false,
+      "full_family_value": null,
+      "references": [
+        "eq:ptb-J-def",
+        "eq:ptb-one-soft-exact",
+        "eq:ptb-Riesz-result",
+        "eq:ptb-nonlocal-difference",
+        "eq:ptb-source-nonlocal"
+      ],
+      "partner_status": "The isolated source hard0 block cancels its actual hard23 inverse-D_H contact before integration in the defined outer chart. This does not assign the surviving Q(v) term or its finite-width descendants."
+    },
+    {
+      "id": "PS_tail_contacts",
+      "channel": "pseudoscalar gluon",
+      "actual_numerator": "n23=-n0 D_H-y g v(v+1) D_n+Q(v), g=(e.f)h(1-h)(1+h), n0=g v(v+1-y)(v+2-y)",
+      "Q": "T(v)-n0 H_delta-y g v(v+1) E_delta; T(v) is the full/barred/probe cubic matrix tensor in tail_completion/results/open_tail_tensor.json",
+      "width_remnant": "+i delta_bar [n0+y g v(v+1)] relative to real transverse invariants; retained",
+      "contact_cancellation": "n0 times the five-denominator hard0 kernel cancels -n0 times the same kernel from the inverse-D_H term, before regulator limits.",
+      "weighted_H31": "C{2/eta+2log(nu/lambda^2)-2log(iE_delta/(2y))+5/2-6y+y^2+2log y}+O(eta); no log B_delta at this Laurent order",
+      "ordered_v_integrals": "All cubic moments evaluated by combined Hermite divided differences at original complex roots; both fixed k pole and restored k chi slope versions included.",
+      "joint_scaled_boundary": "Explicit hypergeometric B_eta(z), regular at eta=0; fixed-lambda cusp is distinguished from the simultaneous lambda limit.",
+      "original_graph_obstruction": "v=lambda^2 w forces the already-contoured Z pole to scale as lambda^-2; original z=lambda^2 Z is O(1), so discarded daughter slopes change by O(1). Restoring only the k chi slope is insufficient.",
+      "full_family_value": null
+    },
+    {
+      "id": "PS_subtracted_outer_tail",
+      "channel": "pseudoscalar gluon",
+      "kernel": "i/(4pi)*(nu/h)^eta F_A(K-L,K-q) B_eta(h C/[h C+(1-h)B])/(A E B)",
+      "completed": "Both transverse integrations controlled by an explicitly derived uniform bound; eta finite part zero with common causal width. Polynomial azimuthal endpoint terms are included before dimensional continuation.",
+      "restricted_rapidity_finite_part": 0,
+      "domain": "0<Re epsilon<1/4, |eta|<theta<1/4; q\u00b2>0 and interior h,y",
+      "original_covariant_graph_assignment": null,
+      "reason_for_scope": "The large original Z and daughter slopes discarded in the outer master have not been restored.",
+      "references": [
+        "eq:ptail-continued-tensor",
+        "eq:ptail-global-majorant",
+        "eq:ptail-domain",
+        "eq:ptail-integrated-zero"
+      ]
+    }
+  ],
+  "orientation_and_reflection_rules": {
+    "quark_reversed_orientation": "VV:+; VA/AV:-; AA:+ after the parent color commutator flip. Maps are not evaluated full integrated multiplicities.",
+    "pseudoscalar_daughter_exchange": "Source and hard/Wilson tensors each change sign, so the sewn contraction is invariant; regulator and Wilson widths are transported.",
+    "beam_reflections": "Full incoming P<->R, current and routing maps with original regulator required; no uncomputed partner replaced by a numerical factor."
+  },
+  "local_counterterm_scope": {
+    "quark_Z5": "Z5=1-4 C_F a_s+...; finite current insertion applied to the actual lower transverse tensor, full hard current not substituted by it",
+    "pseudoscalar_diagonal": "(2 delta Z_g+delta Z_cA1+delta Z_cA2) M_lower = -3 beta0 a_s/epsilon * M_lower; M_lower retained through O(epsilon) with angular finite pieces",
+    "OG_to_OJ": "+6 C_F a_s/epsilon for O_G=(1/2)epsilon GG, O_R=Z O_B; pure gg tree absence is not deletion of quark/contact sectors",
+    "remaining": [
+      "full UV subdivergence and overall forests",
+      "external-state/LSZ factors",
+      "EOM/BRST contacts",
+      "physical/evanescent mixing times actual matrix elements",
+      "remaining hard/ordinary-operator loop insertions"
+    ],
+    "references": [
+      "eq:root-actual-Z5-insertion",
+      "eq:root-GJ",
+      "eq:ps-diagonal-ct",
+      "eq:ps-diagonal-ct-finite"
+    ]
+  },
+  "families": [
+    {
+      "id": "Q6",
+      "channel": "quark",
+      "graph_family": "Six one-orientation same-fermion-loop Q.23 graphs",
+      "status": "All six actual formal-d words and original repeated-denominator multisets applied to a finite-Abel source; leading ell-Glauber/Wilson difference and its transverse-soft overlap integrated. Global parameter-face integration incomplete.",
+      "matrix_element_symbol": "M_Q6[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Qrev",
+      "channel": "quark",
+      "graph_family": "Reverse fermion-loop orientations",
+      "status": "Charge-conjugation, parent-color-commutator and VV/VA/AV/AA parity maps stated; complete reversed-orientation integrals and multiplicities not evaluated.",
+      "matrix_element_symbol": "M_Qrev[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Qbeam",
+      "channel": "quark",
+      "graph_family": "Beam reflections and hard-current attachments",
+      "status": "Routing/attachment partners required; no complete integrated reflected-beam sum or inferred factor of two.",
+      "matrix_element_symbol": "M_Qbeam[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Qcontact",
+      "channel": "quark",
+      "graph_family": "Inverse-fermion/parent Ward descendants, repeated propagators, finite-delta terms",
+      "status": "Six hard and eight source reduced contacts applied with their own six-factor measures; seven-factor finite-width remnants retained. Only the named parent-p/hard-Q source descendant is an exact odd-transverse zero.",
+      "matrix_element_symbol": "M_Qcontact[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Qchi",
+      "channel": "quark",
+      "graph_family": "chi Wilson emissions, collinear seagulls and two-parton operator contacts",
+      "status": "Incoming chi Wilson vertex sewn in the ell-Glauber chart; actual leading numerator comparison established. Remaining collinear contacts and loop ordinary two-parton matrix elements unperformed.",
+      "matrix_element_symbol": "M_Qchi[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Qhard1",
+      "channel": "quark",
+      "graph_family": "One-loop hard qq-current on each hard insertion",
+      "status": "Local nonsinglet Z5 and its actual lower tensor insertion evaluated; complete one-loop hard-current matrix elements remain separate.",
+      "matrix_element_symbol": "M_Qhard1[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Qsing",
+      "channel": "quark",
+      "graph_family": "AA two separate singlet AVV triangles linked by a gluon",
+      "status": "Actual full-d BMHV AVV numerator and parameter monomials evaluated. The separate double-triangle class and stated reflected/crossed/orientation partners have zero nonanalytic contribution at fixed hard invariants. Its analytic hard amplitude is not assigned zero.",
+      "matrix_element_symbol": "M_Qsing[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false,
+      "nonanalytic_class_value": 0,
+      "scope": "Separate AVV pair connected by a hard spacelike gluon; away from threshold and additional hard Landau singularities; not the six-word endpoint family."
+    },
+    {
+      "id": "A16",
+      "channel": "pseudoscalar",
+      "graph_family": "Three cubic source channels plus source quartic, hard three exchanges plus contact",
+      "status": "All sixteen source/hard terms freshly contracted, including opposite splitting, contact and source quartic; complete leading ell-Glauber numerator/denominator kernel integrated. Global endpoint family incomplete.",
+      "matrix_element_symbol": "M_A16[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "AW",
+      "channel": "pseudoscalar",
+      "graph_family": "B linear/quadratic Wilson and pair-12 reducible terms",
+      "status": "Original hard-pair-12 descendant and all eight quadratic-times-linear building-block pieces per source retained. Generic barred/full leading Wilson equality and finite-width Ward remainders verified; full ordinary matrix element unperformed.",
+      "matrix_element_symbol": "M_AW[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Abeam",
+      "channel": "pseudoscalar",
+      "graph_family": "Beam reflections and other hard/source attachment partners",
+      "status": "Exact daughter map and regulator transport checked. The source23 contact-plus31 proper boundary is evaluated over all four longitudinal variables, with original joint support and finite-eta functions. The complete beam/hard-attachment sum and original-width overlap incidences remain open.",
+      "matrix_element_symbol": "M_Abeam[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Act",
+      "channel": "pseudoscalar",
+      "graph_family": "Diagonal OG and coupling/field counterterms",
+      "status": "Diagonal coupling plus two independent c_A counterterms multiply the actual lower tensor through the required epsilon depth; coefficient -3 beta0 a_s/epsilon. External-state/LSZ and complete operator mixing insertions not evaluated.",
+      "matrix_element_symbol": "M_Act[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "AGJ",
+      "channel": "pseudoscalar",
+      "graph_family": "OG->OJ mixing counterterm",
+      "status": "Local OG to OJ coefficient +6 C_F a_s/epsilon derived in OG=(1/2)epsilon GG. Tree gg matrix element of OJ absent by field content, so this pure-gg insertion starts beyond the relative order considered; open-quark/contact insertions remain explicit.",
+      "matrix_element_symbol": "M_AGJ[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "QCDloops",
+      "channel": "both",
+      "graph_family": "Self energies, ghosts, matter loops, coupling and external-state renormalization",
+      "status": "Complete self-energy, ghost, matter, coupling and external-state/LSZ matrix-element sum not evaluated.",
+      "matrix_element_symbol": "M_QCDloops[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Soft",
+      "channel": "both",
+      "graph_family": "Incoming soft Wilson network",
+      "status": "Actual nested L-soft tensors and their finite-width tadpole/hypergeometric integrals evaluated for Q and PS; full incoming soft Wilson network loop matrix element still incomplete.",
+      "matrix_element_symbol": "M_S[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Glauber",
+      "channel": "both",
+      "graph_family": "Tree-normalized Glauber potential and its soft/background completion",
+      "status": "Actual restricted ell-Glauber full/operator differences evaluated with original regulator; massless (1-T_L) chart theorem established with uniform width bounds. Remaining Glauber potentials, background emissions and graph-specific boundaries unperformed.",
+      "matrix_element_symbol": "M_G[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Ultrasoft",
+      "channel": "both",
+      "graph_family": "Ultrasoft boundaries, if the original pinch graph requires them",
+      "status": "Graph-specific existence and overlap incidence not established globally.",
+      "matrix_element_symbol": "M_U[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Forests",
+      "channel": "both",
+      "graph_family": "Every ordered nested/disjoint S,G,U and collinear overlap forest",
+      "status": "Explicit (1-T_L)T_G and restricted isotropic-p (1-T_K) reduced-chart subtractions completed. Formal ordered S/G/U forest fixed, but all graph-specific nested/disjoint collinear, soft, Glauber and UV incidences, and joint Abel/region exchange, remain open.",
+      "matrix_element_symbol": "M_overlap[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Infinity",
+      "channel": "both",
+      "graph_family": "Longitudinal infinity, Abel and transverse contact distributions",
+      "status": "Actual source23 hard23 tensor and contact kernel now evaluated with joint compact causal support, a negative-infinity-subtracted scaled boundary, and exact ordered cubic v moments. Its hard0 contact cancels the earlier isolated log-B block. The original-covariant interpretation still requires all discarded daughter slopes and the full contact/operator forest; no ad hoc infinity PV is used.",
+      "matrix_element_symbol": "M_infinity[R,F]",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    },
+    {
+      "id": "Evanescent",
+      "channel": "both",
+      "graph_family": "Physical/evanescent operator mixing",
+      "status": "Full/barred/hatted tensors retained; local axial evanescent contribution evaluated. Complete physical/evanescent renormalization matrix times lower matrix elements unperformed.",
+      "matrix_element_symbol": "Z_PE*M_E + Z_EP*M_P",
+      "matrix_element_value": null,
+      "null_means": "Unevaluated, never zero",
+      "endpoint_coefficient_assigned": false
+    }
+  ],
+  "formal_ordered_single_collinear_forest": [
+    "T_C",
+    "-T_S T_C",
+    "-T_G T_C",
+    "+T_G T_S T_C",
+    "-T_U T_C",
+    "+T_U T_S T_C",
+    "+T_U T_G T_C",
+    "-T_U T_G T_S T_C"
+  ],
+  "forest_warning": "The ordered operator identity does not determine graph-specific incidences, support or missing overlap integrals. Completed subtractions are (1-T_L)T_G and the explicitly scoped isotropic-p (1-T_K) reduced chart, not the full forest.",
+  "remaining_functional_references": [
+    "eq:root-RQ6",
+    "eq:root-unmatched-operator",
+    "eq:ps-p-infinity-remainder",
+    "eq:ps-remaining",
+    "eq:ps-long-logB"
+  ],
+  "not_claimed": [
+    "formal graph closure",
+    "full ordinary two-parton operator subtraction",
+    "full E_VV, E_ax or E_ps",
+    "any delta R_i",
+    "zero for any uncomputed family",
+    "a local transverse contact distribution inferred from q!=0"
+  ]
+}

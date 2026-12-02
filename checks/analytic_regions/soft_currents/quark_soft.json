@@ -1,0 +1,8 @@
+{
+  "cases": 1536,
+  "nonzero_full_numerators": 64,
+  "termwise_causal_matches": 64,
+  "wrong_sign_controls": 64,
+  "failures": [],
+  "scope": "symbolic d, vector currents, generic homogeneous soft region; no global overlap closure"
+}

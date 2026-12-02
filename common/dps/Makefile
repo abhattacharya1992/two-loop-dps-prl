@@ -8,7 +8,7 @@
 #   make analyse     fits and comparisons for every process with points: results_*.json
 #
 # The published AA evaluator is under <master>/common/aa_source (legacy: paper1/) or the one in
-# which paper2/ sits; another one: make P1_ROOT=/path/to/P1 ...
+# which calculations/ sits; another one: make P1_ROOT=/path/to/P1 ...
 PY ?= python3
 WORKERS ?= 2
 export P1_ROOT

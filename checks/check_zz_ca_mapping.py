@@ -17,7 +17,7 @@ import sys
 import mpmath as mp
 
 ROOT=Path(__file__).resolve().parents[1]
-sys.path.insert(0,str(ROOT/'paper2/zz/scripts'))
+sys.path.insert(0,str(ROOT/'calculations/zz/scripts'))
 from formeval import letters
 from ggvv import GGVV
 from zz_master_families import FAMILY
@@ -78,7 +78,7 @@ def main():
     parser.add_argument('--output',type=Path,required=True)
     args=parser.parse_args();work=args.work.resolve()
     if work.exists():raise ValueError('Use a new work directory')
-    hashes={n:h for h,n in (line.split() for line in (ROOT/'paper2/zz/inputs/SHA256SUMS').read_text().splitlines())}
+    hashes={n:h for h,n in (line.split() for line in (ROOT/'calculations/zz/inputs/SHA256SUMS').read_text().splitlines())}
     sha=lambda p:hashlib.sha256(p.read_bytes()).hexdigest()
     for path in (args.finite,args.bare):
         if hashes.get(path.name)!=sha(path):raise ValueError('Upstream input checksum mismatch: '+str(path))
@@ -142,7 +142,7 @@ def main():
     except ValueError:proof['old_mapping_rejected']=True
     else:raise ValueError('The old mapping unexpectedly passes the primary residue check')
     proof.update(passed=True,mapping=dict(FAMILY),
-        hashes={str(p):sha(p) for p in (args.finite,args.bare,cpp,Path(__file__),ROOT/'paper2/zz/scripts/zz_master_families.py',exe)},
+        hashes={str(p):sha(p) for p in (args.finite,args.bare,cpp,Path(__file__),ROOT/'calculations/zz/scripts/zz_master_families.py',exe)},
         library_hashes={name:sha(p) for name,p in libraries(exe).items()},
         compiler=subprocess.run(['g++','--version'],capture_output=True,text=True,check=True).stdout,
         compile_command=command)

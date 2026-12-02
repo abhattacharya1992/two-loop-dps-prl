@@ -18,7 +18,7 @@ equal those with two vector couplings. The sum of the two orientations is `(L1 L
 function that does not depend on the couplings. The same holds with a gluon attached twice to the loop.
 
 This is the reason why the coefficient functions of von Manteuffel and Tancredi (arXiv:1503.08835), which
-`paper2/zz` and `paper2/unequal_virtuality` evaluate without electroweak couplings, describe
+`calculations/zz` and `calculations/unequal_masses` evaluate without electroweak couplings, describe
 `gamma* gamma*`, `Z gamma*`, `ZZ` and `W+ W-` production through massless quark loops.
 
 ## `check_dpd_kernels.py`

@@ -1,0 +1,28 @@
+Ward polynomial identities: 152
+TT leading eikonal numerator identities: 66
+Splitting projection identities: 29
+Parent-emission same-jet identities: 37
+PASS (including missing-contact, unprojected-splitting and conjugate-current negative controls)
+All connected distinct rooted multigraphs: 484
+Rooted box minor: 72 by number of vertices: {4: 8, 5: 36, 6: 28}
+Box-plus-chord input entries: 54 distinct rooted graphs: 46
+Omitted rooted classes: 26 {'massless tadpole': 22, 'on-shell incoming self-energy': 2, 'one-coloured-line singlet bridge': 2}
+PASS: all rooted classes covered apart from scaleless or colour-zero omissions; missing cross-exchange control detected
+Scope: rooted K2,2 minor only, distinct external terminals, no species/colour/numerator/Landau completeness implied.
+Leading scaling polytope vertices: [(0, 2, 1), (2, 0, 1), (2, 2, 1), (2, 2, 2)]
+Rational-grid consistency checks: 1521
+PASS: no additional generic balance in this scalar cross-pair chart.
+Static PV integrals: 9
+Regulated attachment sums: 3
+Cross-pair longitudinal integrals: 3
+eta 0.02 region-sum error 8.6191927
+eta 0.002 region-sum error 0.85269262
+eta 0.0002 region-sum error 0.085186237
+eta 2.0e-5 region-sum error 0.0085178027
+Regulated cross-pair region sums: 4
+lambda 0.1 error 0.0210025467 bound 0.03144802876 error/[lambda^2 log^2(1/lambda)] 0.3961326
+lambda 0.03 error 0.003534718479 bound 0.005246357013 error/[lambda^2 log^2(1/lambda)] 0.31941131
+lambda 0.01 error 0.0006183952273 bound 0.0008918957208 error/[lambda^2 log^2(1/lambda)] 0.29159143
+lambda 0.003 error 8.394889401e-5 bound 0.0001169913918 error/[lambda^2 log^2(1/lambda)] 0.27640655
+lambda 0.001 error 1.281842611e-5 bound 1.73546113e-5 error/[lambda^2 log^2(1/lambda)] 0.2686339
+PASS: subtracted scalar model only; no full transverse or renormalised overlap closure claimed.

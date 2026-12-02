@@ -7,24 +7,24 @@ It does not use a finite C++ amplitude value to choose the mapping.
 ## Retained evidence and fresh evaluation
 
 The compact result is
-`paper2/zz/scripts/fixtures/nonplanar_weight4_residues.json`.
+`calculations/zz/scripts/fixtures/nonplanar_weight4_residues.json`.
 The default test suite compares its six retained coefficients, rejects the
 interchanged mapping, and rejects incomplete or nonfinite records:
 
 ```bash
-python3 paper2/zz/scripts/test_master_families.py
+python3 calculations/zz/scripts/test_master_families.py
 ```
 
 That test rechecks the retained result. To regenerate the coefficients from the
 published expressions, obtain these two checksum-pinned files in
-`paper2/zz/inputs/`:
+`calculations/zz/inputs/`:
 
 - `gg_Aj_A-1.0.inc.gz`
 - `gg_Aj_A_qT-1.0.inc.gz`
 
-The checker validates both files against `paper2/zz/inputs/SHA256SUMS` before
+The checker validates both files against `calculations/zz/inputs/SHA256SUMS` before
 evaluating them. The files are external inputs; they are not redistributed here.
-See the input instructions in `paper2/zz/README.md`.
+See the input instructions in `calculations/zz/README.md`.
 
 The restoration was also validated on 15 November 2026 by downloading those
 published expressions, checking both hashes, and evaluating all six comparisons
@@ -44,8 +44,8 @@ From the repository root, use a fresh working directory:
 ```bash
 validation_dir=$(mktemp -d)
 python3 checks/check_zz_ca_mapping.py \
-  --finite paper2/zz/inputs/gg_Aj_A_qT-1.0.inc.gz \
-  --bare paper2/zz/inputs/gg_Aj_A-1.0.inc.gz \
+  --finite calculations/zz/inputs/gg_Aj_A_qT-1.0.inc.gz \
+  --bare calculations/zz/inputs/gg_Aj_A-1.0.inc.gz \
   --work "$validation_dir/run" \
   --output "$validation_dir/zz_ca_mapping.json"
 ```
@@ -61,7 +61,7 @@ interchanged mapping. The `--work` path must not already exist.
 The parser checks can run without the large published amplitude expressions:
 
 ```bash
-make -C paper2/zz native-parser-test
+make -C calculations/zz native-parser-test
 ```
 
 This target compiles the reader in a temporary directory and removes the build

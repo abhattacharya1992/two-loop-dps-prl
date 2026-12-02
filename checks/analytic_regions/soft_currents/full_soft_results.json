@@ -1,0 +1,6 @@
+{
+  "cases": 192,
+  "unique_integrands": 1152,
+  "failures": [],
+  "scope": "symbolic homogeneous integrand leading power only; no overlap or exceptional-boundary result"
+}

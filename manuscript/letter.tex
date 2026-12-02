@@ -1,0 +1,892 @@
+\documentclass[%
+ twocolumn,
+ superscriptaddress,
+%groupedaddress,
+%unsortedaddress,
+%runinaddress,
+%frontmatterverbose,
+%showpacs,
+ preprintnumbers,
+ nofootinbib,
+%nobibnotes,
+%bibnotes,
+ amsmath,amssymb,
+ aps,
+ prl,
+%pra,
+%prb,
+%rmp,
+%prstab,
+%prstper,
+%floatfix,
+]{revtex4-2}
+\usepackage{psfrag,slashed,cancel,array,graphicx,hyperref}
+\usepackage{subfigure}
+%\usepackage[justification=justified]{subcaption}
+% \usepackage[labelfont=bf,labelsep=quad,justification=justified]{caption}
+\usepackage[utf8]{inputenc}
+\usepackage{mathtools}
+\usepackage{mathrsfs}
+\usepackage{multirow}
+\usepackage{braket}
+\usepackage{booktabs} %nice tables
+\usepackage[normalem]{ulem}
+\hypersetup{pdftitle={},pdfcreator={},linkcolor=black,colorlinks=true,citecolor=black,urlcolor=black}
+
+% The Letter of the single-paper layout (REVTeX 4.2, PRL). Every number quoted in the text and in Table I
+% is a macro defined in numbers.tex, and the two tables of the End Matter are in tables/; all are written
+% by make_tables.py from the result files, through the shared generators
+% (../calculations/generators). Fig. 1 is a TikZ-Feynman diagram (figures/dps_diagram_tikz.tex), compiled by make_figure.py
+% from figures/dps_diagram.tex. `make` rebuilds everything and asserts the PRL length limits with
+% count_words.py.
+\input{numbers.tex}
+
+\newcommand{\LL}{\mathcal L}
+\newcommand{\G}{\mathcal G}
+\newcommand{\M}{\mathcal M}
+\newcommand{\kk}{\boldsymbol k}
+\newcommand{\qq}{\boldsymbol q}
+\newcommand{\bb}{\boldsymbol b}
+\newcommand{\DD}{\Delta_C}
+\newcommand{\DG}{D_\gamma}
+\newcommand{\Kt}{\widetilde{\mathcal K}}
+
+\begin{document}
+
+\title{Double parton scattering singularities in two-loop gluon-fusion amplitudes}
+
+\author{Arunima Bhattacharya\,\href{https://orcid.org/0000-0003-4409-0901}{\includegraphics[scale=0.05]{orcidid.pdf}}}
+\affiliation{Theory Division, IFIC, University of Valencia-CSIC,\\
+E-46980 Paterna, Valencia, Spain}
+%
+%\author{Arunima Bhattacharya}
+\email{arunimab@ific.uv.es}
+%\affiliation{Theory Division, IFIC, University of Valencia-CSIC, E-46980 Paterna, Valencia, Spain}
+
+
+\begin{abstract}
+In gluon fusion into pairs of massive colour singlets, double parton scattering can give rise to logarithmic singularities as the transverse momentum $p_T$ vanishes, even after infrared subtraction. To address these singularities, we calculate finite corrections to a common two-loop tensor kernel using the method of regions. For equal masses, the kernel, infrared evolution and the tree and one-loop $2\to1$ amplitudes predict the coefficients of the logarithms of $p_T$ and the finite angular terms without expanding the two-loop integrals for each process. We also find that the same colour factor governs the normalised cubic logarithmic coefficient and the Glauber phase, with opposite signs for gluon and quark splittings. Comparison with two-loop amplitudes for $gg\to HH,AA$ with effective gluon vertices and $gg\to ZZ$ with massless quark loops confirms these predictions.
+\end{abstract}
+
+\maketitle
+
+\textit{Introduction:}
+In soft and collinear limits, the singular parts of scattering amplitudes admit a simple factorised form. These factorisation relations form the basis of infrared (IR) subtraction in perturbative calculations at hadron colliders~\cite{Catani:1996vz,Catani:1998bh}. The subtraction of IR poles, however, does not remove all singularities in the physical region. In gluon fusion into a pair of massive colour singlets, a Landau singularity can arise as the transverse momentum $p_T$ of either produced particle vanishes. In this double parton scattering (DPS) configuration, each incoming gluon splits into two nearly on-shell massless partons, which fuse pairwise at two hard vertices [Fig.~\ref{fig:dps}]. Gaunt and Stirling~\cite{Gaunt:2011xd} factorised the one-loop singularity according to this Coleman--Norton picture~\cite{Coleman:1965xm,Diehl:2011yj}.
+At two loops, gluon exchange between the splittings correlates partons entering different hard vertices. Related correlations occur in generalised
+space-like splitting amplitudes, where the
+collinear partons are external~\cite{Henn:2024scl,Duhr:2025dsl,Cieri:2026catani}.
+IR evolution fixes the scale dependence of the corrections but not their finite parts. The question is whether the singular behaviour can still be reconstructed from the amplitudes of the two fusion subprocesses and a common kernel.
+
+In this Letter, we calculate finite corrections
+to a common two-loop DPS tensor kernel for
+$g\to gg$ and $g\to q\bar q$. We find that
+these corrections depend on the splitting
+fractions and parton representations, but are
+independent of the hard subprocesses.
+For equal final-state masses, the kernel and the tree and one-loop $2\to1$ subprocess amplitudes predict the leading nonanalytic terms without a separate expansion of the two-loop integrals for each process. We recover the gluon splitting logarithms identified in our $gg\to AA$ study~\cite{P1}, and test the predictions against complete two-loop $gg\to HH$ and $gg\to AA$ amplitudes with effective gluon vertices and $gg\to ZZ$ amplitudes with massless quark loops.
+
+The two-loop DPS terms contain logarithms up to cubic order.
+The cubic coefficient, normalised to the one-loop logarithmic coefficient, changes
+sign between gluon and quark splittings and is suppressed by a factor of $1/N_c^2$ for quark splitting.
+The same colour factor governs the Glauber phase, in agreement with IR evolution~\cite{Becher:2009qa,Becher:2009cu}. The finite corrections also reveal a difference in helicity dependence: a rational term in the gluon splitting current distinguishes scalar and pseudoscalar production after contraction with the hard amplitudes, whereas the normalised finite correction for quark splitting is independent of helicity. The angular structure of the kernel also reproduces known logarithmic coefficients in the self-crossing limit of planar six-gluon amplitudes in $\mathcal N=4$ super Yang--Mills theory, with checks through five loops~\cite{Korchemskaya:1994qp,Dixon:2016epj,CaronHuot:2019vjl}.
+
+
+%For $gg\to ZZ$, lower DPS logarithms and the finite angular term improve the approximation to the finite virtual interference at small $p_T$.
+For $gg\to ZZ$, the predicted nonanalytic DPS terms
+reproduce nearly $90\%$ of the finite virtual
+interference at three small-$p_T$ benchmark points,
+substantially more than the two highest logarithms
+alone. % (see below).
+The predicted nonanalytic terms therefore provide
+analytic benchmarks for numerical two-loop
+calculations~\cite{Caola:2015zz,SM}.
+We also test the two highest logarithms for
+unequal vector boson masses~\cite{SM}.
+These checks are relevant beyond $ZZ$ production,
+since the same massless quark coefficient functions
+enter $\gamma^*\gamma^*$ and $W^+W^-$ production,
+up to electroweak coupling
+factors~\cite{vonManteuffel:2015msa}.
+
+
+Perturbative splitting in both incoming hadrons
+creates an overlap between single and double
+parton scattering contributions that must be
+subtracted~\cite{Diehl:2017kgu}.
+Unlike the splitting kernels of double parton
+distributions~\cite{Diehl:2019rdh,Diehl:2021non,Diehl:2026quant},
+our kernel describes the singularity of scattering
+amplitudes. Together with the hard amplitudes,
+it gives the virtual correction to the squared
+leading DPS term in the projections studied,
+providing an ingredient for DPS subtraction
+at higher orders~\cite{SM}.
+
+
+\begin{figure*}[!htb]
+\centering
+\includegraphics[width=0.95\textwidth]{figures/dps_diagram.pdf}
+\caption{DPS configuration in two-loop gluon-fusion amplitudes.
+(a) gluon splittings, $gg\to HH$ with effective vertices (crossed circles;
+$A$ replaces $H$ for $gg\to AA$); (b) quark splittings, $gg\to ZZ$.
+At the equal-mass pinch, $k=xp_1$, $\bar k=(1-x)p_1$, $r=(1-x)p_2$ and
+$\bar r=xp_2$ are on shell. Without the additional gluon $\ell$ (red, one
+attachment), each panel is the one-loop diagram.}
+\label{fig:dps}
+\end{figure*}
+
+
+
+\textit{Two-loop DPS structure:}
+Let $\bb$ be the transverse position conjugate to
+$\boldsymbol p_T$, with $b=|\bb|$.
+We work at fixed hard scales, away from threshold
+and the endpoints of the external momentum fractions,
+and retain the leading terms that are nonanalytic at
+$\boldsymbol p_T=0$ in the IR-subtracted amplitude.
+In impact parameter space, we write these DPS terms as
+%
+\begin{equation}
+\widetilde{\mathcal A}_{\rm DPS}(\bb)=
+\sum_{I,J}\mathcal H_1^I\mathcal H_2^J
+\,\Kt_{IJ}(\bb).
+\label{eq:factorised}
+\end{equation}
+Here $\mathcal H_{1,2}$ are the IR-subtracted
+amplitudes of the two $2\to1$ hard subprocesses
+producing colour-singlet bosons of masses
+$m_1$ and $m_2$, respectively.
+The indices $I,J$ collectively denote the colour
+and helicity indices of the partons entering the
+respective hard vertices; those of the incoming
+gluons are suppressed.
+The kernel starts at order $a_s=\alpha_s/(4\pi)$.
+At this order, Eq.~(\ref{eq:factorised}) reproduces
+the one-loop factorisation of Ref.~\cite{Gaunt:2011xd}.
+
+We expand the two-loop integrals about the DPS
+pinch, where the four partons produced by the
+splittings become on shell (Fig.~\ref{fig:dps}),
+retaining the leading power in
+$\lambda=p_T/\sqrt{s}$, with $s=(p_1+p_2)^2$.
+Hard corrections confined to either subprocess
+enter $\mathcal H_i$, while exchanges connecting
+the hard vertices through uniformly hard propagators
+produce no leading nonanalytic term.
+We evaluate the collinear splitting corrections
+and the soft and Glauber contributions, with the
+relevant cancellations, ultrasoft terms and overlap
+subtractions detailed in the Supplemental
+Material~\cite{SM}.
+%We test the predicted nonanalytic terms against complete two-loop amplitudes in the projections studied.
+The complete treatment of internal momentum
+fraction endpoints and overlap subtractions
+remains to be established.
+
+
+In minimal subtraction, the one-loop anomalous
+dimensions of IR-subtracted amplitudes are determined
+by the external coloured partons and their
+kinematics~\cite{Becher:2009cu}.
+Subtracting the anomalous dimensions of the two hard subprocesses from that of the full $2\to2$ amplitude gives $d\Kt/d\ln\mu=\gamma_{\mathcal K}\Kt$, where
+\begin{equation}
+\gamma_{\mathcal K}=a_s\Big[-4\DD\ln\frac{Q_*^2}{\mu^2}+4i\pi\DD+2\DG\Big],
+\label{eq:gammaK}
+\end{equation}
+with $\DD=C_{R_1}+C_{R_2}-C_a$ and $\DG=\gamma_a-\gamma_{R_1}-\gamma_{R_2}$.
+Here $C_a=C_A$ is the Casimir of the incoming gluons, and $C_{R_i}$ is the Casimir of the partons entering hard subprocess $i$. The one-loop non-cusp anomalous dimensions are $\gamma_g=-\beta_0$ and $\gamma_q=-3C_F$, with $\beta_0=\frac{11}{3}C_A-\frac43T_Fn_f$.
+For the crossed pair of partons $k$ and $\bar r$
+in Fig.~\ref{fig:dps}, colour conservation gives
+$2T_k\cdot T_{\bar r}=\DD$, where $T_k$ and
+$T_{\bar r}$ are their colour charge operators.
+This relates the colour factor to crossed Wilson
+lines~\cite{Korchemskaya:1994qp}.
+The scale $Q_*$ is defined by
+$\DD\ln Q_*^2=C_{R_1}\ln m_1^2+C_{R_2}\ln m_2^2-C_a\ln s$.
+
+
+We solve the renormalisation group equation with
+the anomalous dimension in Eq.~(\ref{eq:gammaK}),
+evolving from $\mu_b=b_0/b$ to $\mu$,
+where $b_0=2e^{-\gamma_E}$, and including the
+running of the lowest-order coupling.
+Through $\mathcal O(a_s^2)$, this gives
+\begin{equation}
+\Kt=a_s\Kt_0\big\{1+a_s\big[\DD X_\mu^2-2\DD XX_\mu+BX_\mu\big]\big\}+a_s^2\widetilde R.
+\label{eq:kernel}
+\end{equation}
+%
+Here $X=\ln(Q_*^2e^{-i\pi}b^2/b_0^2)$,
+$X_\mu=\ln(\mu^2b^2/b_0^2)$ and $B=\beta_0+\DG$.
+At $\mu=\mu_b$, the evolution terms vanish,
+leaving the boundary correction $\widetilde R$
+undetermined. At this order, the pole structure
+of the region integrals allows linear and quadratic
+terms in $X$ (\hyperref[sec:endmatter]{End Matter}).
+For each projection with a nonzero lowest-order
+contribution, we therefore parametrise the boundary as
+$\widetilde R=\Kt_0(r_0+r_1X+r_2X^2)$,
+where $r_0$ is the finite matching coefficient.
+
+
+
+The lowest-order kernel has components proportional
+to $e^{i\nu\phi_b}/b^2$, where $\phi_b$ is the
+azimuth of $\bb$ and $\nu=0$ or $|\nu|=2$.
+We denote the corresponding amplitude projections
+by $\M_1$ and $\M_2$.
+For scalar and pseudoscalar pairs, they correspond
+to equal and opposite helicities of the incoming
+gluons; for spin-one pairs, $\nu=\Delta J_z$ also
+depends on the outgoing helicities~\cite{SM}.
+Defining $\G=\ln(p_T/Q_*)+i\pi/2$, the one-loop
+DPS terms are $C_1\G$ in $\M_1$ and $K$ in $\M_2$.
+The latter multiplies $e^{i\nu\phi_q}$, where
+$\phi_q$ is the azimuth of $\boldsymbol p_T$,
+and is nonanalytic at $\boldsymbol p_T=0$.
+For each power of $X$, the isotropic Fourier
+transform produces one more power of $\G$
+than the angular transform
+(\hyperref[sec:endmatter]{End Matter}).
+Consequently, $r_0$ contributes to the single
+logarithm in $\M_1^{(2)}$ and the finite angular
+term in $\M_2^{(2)}$, while nonzero $r_1$ or
+$r_2$ would also affect higher logarithms.
+
+
+
+The region integrals evaluated below give
+$r_1=r_2=0$ for the calculated contributions.
+Fits to the complete $gg\to ZZ$ amplitudes,
+with both coefficients left free, agree with
+this result within numerical precision~\cite{SM}.
+The two highest logarithms in each projection
+therefore follow from evolution, starting at
+cubic order in $\M_1^{(2)}$ and quadratic
+order in $\M_2^{(2)}$:
+\begin{equation}
+\begin{aligned}
+\M_1^{(2)}&\supset C_1\Big[-\tfrac43\DD\,\G^3-B\,\G^2\Big],\\
+\M_2^{(2)}&\supset K\Big[-4\DD\,\G^2+(4\DD-2B)\,\G\Big].
+\end{aligned}
+\label{eq:rg}
+\end{equation}
+For equal masses $m_1=m_2=m$, gluon splitting
+gives $\DD=C_A$, $B=2\beta_0$ and $Q_*^2=m^4/s$.
+For quark splitting,
+$\DD=2C_F-C_A=-1/N_c$, $B=6C_F$ and
+$Q_*^2=s^{N_c^2}/m^{2(N_c^2-1)}$.
+The running coupling and non-cusp anomalous
+dimensions combine in $B$, so that $\beta_0$
+drops out of the quadratic coefficient
+for quark splitting.
+The cubic coefficients in $\M_1^{(2)}/C_1$
+are $-\frac43C_A$ and $\frac4{3N_c}$,
+respectively.
+
+
+
+The one-loop coefficients $C_1$ and $K$ entering
+Eq.~(\ref{eq:rg}) follow from the residues of the
+DPS pinch~\cite{Gaunt:2011xd}. For two effective
+gluon vertices and equal final-state masses $m$,
+the daughter partons carry momentum fractions $x$
+and $1-x$, with $x(1-x)=m^2/s$ [Fig.~\ref{fig:dps}(a)].
+We obtain
+\begin{equation}
+\begin{aligned}
+C_1&=-4\pi iN_c\,x(1-x)\,F_0(x)\,\M_1^{(0)},\\
+|K|&=2\pi N_c\,x(1-x)\,F_2(x)\,|\M_1^{(0)}|,
+\end{aligned}
+\label{eq:oneloop}
+\end{equation}
+where $\M_1^{(0)}$ is the tree-level amplitude,
+$F_0=\frac1{x(1-x)}+2x(1-x)$ for $gg\to HH$,
+and $F_0$ is replaced by
+$F_A=\frac1{x(1-x)}-2x(1-x)$ for $gg\to AA$.
+For both processes,
+$F_2=\frac{x^4+(1-x)^4}{x(1-x)}$.
+These functions arise from the helicity overlaps
+of the two splittings~\cite{SM}.
+In the helicity conventions of the Supplemental
+Material, $K>0$ for both processes.
+%
+For $gg\to ZZ$ through massless quark loops,
+with overall coupling factors removed
+~\cite{Gaunt:2011xd,SM}, the coefficients are
+\begin{equation}
+\begin{aligned}
+C_1^{++++}&=-16\pi i x^2,\quad
+C_1^{++--}=-16\pi i(1-x)^2,\\
+K^{+-++}&=K^{+---}=-8\pi i x(1-x),
+\end{aligned}
+\label{eq:oneloopZZ}
+\end{equation}
+with the same coefficients for their parity partners.
+
+
+
+
+\textit{Boundary term and phase:}
+The vanishing of $r_1$ and $r_2$ in the
+calculated regions follows from two separate
+cancellations. In the static eikonal approximation,
+an ultrasoft gluon cannot resolve the transverse
+separation of the two splittings.
+The sum over its exchanges with the incoming
+gluons and the partons produced by their
+splittings vanishes in the regulated static
+approximation, eliminating a possible
+$X^2$ boundary term.
+The soft and collinear rapidity poles also
+cancel, and their sum contains no finite
+rapidity logarithm at $\mu_b$
+(\hyperref[sec:endmatter]{End Matter}).
+
+Glauber exchange, in contrast, produces an
+imaginary phase. In this region, the exchanged
+gluon carries transverse momentum of order $p_T$,
+while its longitudinal momentum components are
+much smaller~\cite{Rothstein:2016glauber,Becher:2024kmk}.
+We retain the transverse recoil of both splittings.
+With the regulator prescription and overlap
+subtractions described in the Supplemental
+Material~\cite{SM}, the Glauber pole
+contributions involving one or both incoming
+gluons vanish when the rapidity regulator
+is removed at fixed $\epsilon$.
+For exchanges between the partons produced by
+the two splittings, the part depending on $b$
+has the weight
+$\DD[\cos(\boldsymbol\ell\cdot\bb)-1]\Kt_0$,
+where $\boldsymbol\ell$ is the transverse
+momentum of the exchanged gluon.
+Integration with the transverse propagator
+$1/\boldsymbol\ell^2$ gives the bare phase
+of the kernel correction, independently of
+the hard subprocesses:
+\begin{equation}
+i\,{\rm Im}\,\frac{\Kt^{(1)}_{\rm bare}}{\Kt_0}
+=2\pi i\DD\Big[\frac1\epsilon+X_\mu\Big]
++\mathcal{O}(\epsilon).
+\label{eq:imK}
+\end{equation}
+Here $\Kt^{(1)}_{\rm bare}$ is the coefficient
+of $a_s^2$ in the bare kernel.
+The $1/\epsilon$ pole is removed by the IR
+subtraction of the full amplitude relative
+to the two hard subprocesses~\cite{Catani:1998bh}.
+The remaining phase, $2\pi i\DD X_\mu$,
+reproduces the imaginary part of the
+$-2\DD XX_\mu$ term in Eq.~(\ref{eq:kernel}),
+in agreement with IR evolution~\cite{Becher:2009qa,Becher:2009cu}.
+The finite matching from the calculated
+regions is real at $\mu_b$.
+The quark colour factor
+$\DD=2C_F-C_A=-1/N_c$ also appears in
+Glauber contributions to space-like
+collinear splitting~\cite{Becher:2025igg}.
+
+
+
+
+\textit{Two-loop QCD amplitudes:}
+We test the logarithmic coefficients predicted
+by Eq.~(\ref{eq:rg}) against the published
+finite two-loop amplitudes for
+$gg\to HH$~\cite{Banerjee:2018lfq},
+$gg\to AA$~\cite{Bhattacharya:2019oun} and
+$gg\to ZZ$~\cite{vonManteuffel:2015msa}.
+At fixed final-state velocity
+$\beta=\sqrt{1-4m^2/s}$, with $x=(1+\beta)/2$,
+we extract these coefficients as $p_T\to0$
+by fitting the complex amplitudes with power
+corrections, leaving the logarithmic
+coefficients free~\cite{SM}.
+For $HH$ and $AA$, the two highest logarithms
+in each projection agree separately in the
+$N_c^2$, $N_cn_f$, $n_f/N_c$ and $n_f^2$
+colour structures at $\beta=1/4,1/2,2/3$,
+including coefficients predicted to vanish.
+For $ZZ$, all eight helicity components with
+DPS terms, including parity partners, agree
+separately in the $C_F$ and $C_A$ parts,
+including the predicted $\ln[x(1-x)]$
+dependence from the quark scale $Q_*$.
+Two configurations with unequal vector boson
+masses also reproduce the predicted cubic
+and quadratic logarithms separately in
+the $C_F$ and $C_A$ parts~\cite{SM}.
+Figure~\ref{fig:threeprocess} shows the sign
+reversal of the cubic coefficient and the
+different $x$ dependence of the quadratic
+coefficient for $ZZ$.
+Table~\ref{tab:tests} summarises the deviations
+from the analytic predictions and the stability
+of the fits, including the finite matching
+tests discussed below.
+
+
+\begin{table}[!htb]
+\centering
+\small
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lccc}
+\toprule
+& $gg\to HH$ & $gg\to AA$ & $gg\to ZZ$\\
+\midrule
+Logarithms, Eq.~(\ref{eq:rg}) & $\devLeadMax$ & $\rzAAlead$ & $\zzDevMax$\\
+Change of window & $\shiftMax$ & $\rzAALogShift$ & $\zzShiftMax$\\
+$r_0$, fitted points & $\rzFitHH$ & $\rzFitAA$ & $\rzFitZZ$\\
+$r_0$, extra velocities & $\rzBlindHH$ & $\rzBlindAA$ & $\rzBlindZZ$\\
+\bottomrule
+\end{tabular}
+\caption{Maximum deviations from the analytic
+predictions and changes under shifts of the
+fit window. For the logarithms at
+$\beta=\scanBetas$, deviations are relative
+to nonzero predictions for $HH$ and $AA$,
+and in units of $C_1$ or $K$ for $ZZ$.
+For $HH$, fit-window changes are normalised
+to the $N_c^2$ coefficient of each logarithmic
+power; for $AA$ and $ZZ$, the first-row
+normalisations apply. Window changes test
+stability, not error bounds. The $r_0$ differences
+are absolute, at the fitted
+and additional velocities specified in the
+Supplemental Material.}
+\label{tab:tests}
+\end{table}
+
+
+
+\begin{figure*}[!htb]
+\centering
+\includegraphics[width=0.9\textwidth]{figures/three_process_comparison.pdf}
+\caption{Coefficients of the cubic and quadratic DPS
+logarithms in the two-loop $gg\to HH$, $gg\to AA$
+and $gg\to ZZ$ amplitudes, divided by the corresponding
+one-loop coefficient $C_1$, with $N_c=3$ and $n_f=5$.
+All three processes are expressed in
+$\mathcal G_g=\ln(p_T\sqrt{s}/m^2)+i\pi/2$, with
+$\mathcal M_1^{(2)}\supset c_3\mathcal G_g^3+c_2\mathcal G_g^2$.
+Lines are the predictions of Eq.~(\ref{eq:rg})
+expressed in this common logarithm; symbols are
+coefficients extracted from the complete amplitudes.
+The $HH$ and $AA$ predictions coincide, and their
+markers are displaced slightly in $\beta$ to
+show both sets.}
+\label{fig:threeprocess}
+\end{figure*}
+
+
+
+
+\textit{Finite matching and parity:}
+We calculate the finite coefficient $r_0$
+from collinear and soft contributions and
+parton self-energy corrections, without using
+the coefficients extracted in the earlier
+amplitude fits~\cite{SM}.
+For equal masses, the projected matching
+coefficients are
+%
+\begin{align}
+r_0^{g\to gg}&=C_A\Big[\tfrac{134}9-5\zeta_2-4\ln x\ln(1-x)\Big]-\tfrac{40}9T_Fn_f\notag\\
+&\quad+\frac{2(C_A-2T_Fn_f)}{3F_\nu(x)},\label{eq:r0g}\\
+r_0^{g\to q\bar q}&=C_F\Big[12-6\zeta_2+2\ln^2\tfrac{x}{1-x}\Big]\notag\\
+&\quad+C_A\Big[2+\zeta_2-2\ln^2x-2\ln^2(1-x)\Big].\label{eq:r0q}
+\end{align}
+Here $F_\nu=F_0$ for $\nu=0$ and $F_\nu=F_2$
+for $|\nu|=2$. Equation~(\ref{eq:r0g}) is written
+for $HH$, with the changes for $AA$ given below.
+
+In minimal subtraction, let $c_{11}$ be the
+coefficient of $\G$ in $\M_1^{(2)}/C_1$ and
+$c_{20}$ the constant angular coefficient
+in $\M_2^{(2)}/K$.
+For equal masses, with $r_1=r_2=0$, we obtain
+\begin{equation}
+\begin{aligned}
+c_{11}&=2h+\DD L_*^2+BL_*+r_0^{(0)},\\
+c_{20}&=c_{11}+B-2\DD+r_0^{(2)}-r_0^{(0)}.
+\end{aligned}
+\label{eq:fullnonanalytic}
+\end{equation}
+Here $r_0^{(0)}$ and $r_0^{(2)}$ denote the
+$\nu=0$ and $|\nu|=2$ projections,
+$L_*=\ln[\mu^2/(Q_*^2e^{-i\pi})]$, and
+$h=\mathcal H_i^{(1)}/\mathcal H_i^{(0)}$
+for either of the identical hard subprocesses. With
+$L_m=\ln(m^2/\mu^2)-i\pi$, the hard coefficients are
+\begin{equation}
+\begin{aligned}
+h_{gg\to H}&=C_A(-L_m^2+\zeta_2),\\
+h_{gg\to A}&=C_A(-L_m^2+4+\zeta_2),\\
+h_{q\bar q\to Z}&=C_F(-L_m^2+3L_m-8+\zeta_2).
+\end{aligned}
+\label{eq:hardcoefficients}
+\end{equation}
+
+The last term of Eq.~(\ref{eq:r0g}) comes from
+the rational part of the one-loop $g\to gg$
+splitting amplitude~\cite{Bern:1999ry,Buccioni:2026mfg}.
+Its contraction with the hard amplitudes
+determines the helicity dependence.
+For $gg\to AA$, $F_A$ replaces $F_0$ for
+$\nu=0$, while the rational term changes sign
+for $|\nu|=2$, reflecting the relative sign
+$M_{--}/M_{++}$ of the hard-vertex helicity
+amplitudes. In contrast, $r_0^{g\to q\bar q}$
+is helicity independent.
+
+The collinear and soft rapidity poles of these
+contributions cancel analytically.
+Direct numerical integration and comparisons
+with complete amplitudes after IR scheme
+conversion confirm the matching for both
+splitting channels~\cite{SM}.
+The fitted imaginary parts of $r_0$ are
+consistent with zero, in agreement with
+the region calculation.
+As a separate threshold check, we take the
+$x\to1/2$ limit ($\beta\to0$) of
+Eq.~(\ref{eq:fullnonanalytic}), using
+Eq.~(\ref{eq:r0g}) at $\mu_R=m_A$
+and the finite IR scheme conversion.
+The coefficient of $\G$ agrees exactly
+with Eq.~(4.6) of Ref.~\cite{P1}.
+%
+Subtracting the predicted DPS terms from the
+complete amplitudes leaves an analytic constant
+for $\nu=0$ and residuals consistent with zero
+for $|\nu|=2$ as $p_T\to0$.
+Without $r_0$, a single logarithm and a
+nonzero second angular harmonic remain,
+respectively~\cite{SM}.
+
+At three small-$p_T$ points for $gg\to ZZ$,
+with $p_T=4.2$--$5.3$~GeV, the two highest
+logarithms in each projection account for only
+$30$--$37\%$ of the helicity-summed interference
+between the one-loop and finite two-loop amplitudes.
+The predicted nonanalytic terms account for
+$89$--$90\%$, compared with $82$--$88\%$
+when $r_0$ is omitted.
+These ratios use the $q_T$ subtraction scheme
+at $\mu^2=s$, with the isotropic analytic
+constant omitted when the logarithms are
+written in $\ln(p_T\sqrt{s}/m_Z^2)+i\pi/2$~\cite{SM}.
+
+
+
+\textit{Planar $\mathcal N=4$ amplitudes:}
+The DPS configuration also occurs in the
+self-crossing limit of planar six-gluon amplitudes
+in $\mathcal N=4$ super Yang--Mills theory.
+Here the hard subprocesses are $2\to2$ scatterings,
+and the singularity is governed by intersecting
+Wilson lines~\cite{Korchemskaya:1994qp,Dixon:2016epj,CaronHuot:2019vjl}.
+We use the BDS-like normalisation, which divides
+the amplitude by a modified Bern-Dixon-Smirnov
+(BDS) factor. In terms of the planar coupling
+$a=g^2N_c/(8\pi^2)$, where $g$ is the Yang--Mills
+coupling, the Sudakov factor is~\cite{Dixon:2016epj}
+%
+\begin{equation}
+\begin{aligned}
+\mathcal S(a,X)
+&=\exp\left[-\frac{\gamma_K(a)}8X^2+B(a)X\right],\\
+\gamma_K(a)
+&=4a-4\zeta_2a^2+22\zeta_4a^3
++\gamma_K^{(4)}a^4+\ldots .
+\end{aligned}
+\label{eq:n4exp}
+\end{equation}
+%
+Here $\gamma_K$ is the cusp anomalous
+dimension~\cite{Beisert:2006ez}, distinct from
+$\gamma_{\mathcal K}$ in Eq.~(\ref{eq:gammaK}),
+and $B(a)=\sum_{n\ge2}B^{(n)}a^n$.
+The factor multiplying $\mathcal S$ is
+$a\Kt_0(1+\sum_{n\ge1}\kappa_na^n)$,
+where the coefficients $\kappa_n$ include
+the hard corrections and BDS-like normalisation.
+In $3\to3$ kinematics, the phase cancels,
+giving $\G=\tfrac12\ln|\delta_*|$, with
+$\delta_*=p_T^2/Q_*^2$.
+The maximally helicity violating (MHV) singularity
+corresponds to $\nu=0$, with $C_1=2\pi i$.
+Combining the region calculation with the hard
+amplitudes and BDS-like normalisation, we obtain
+$\kappa_1=\zeta_2$ without fitting self-crossing
+coefficients.
+With the normalisation and the eight parameters
+marked in Table~\ref{tab:n4letter} taken as inputs,
+the planar kernel reproduces all \nFourPass{}
+remaining MHV coefficients through five loops
+(\hyperref[sec:endmatter]{End Matter}).
+
+In the overlap with multi-Regge kinematics,
+where the cross ratio $v\to0^-$, the selected
+next-to-MHV (NMHV) component carries
+$|\Delta J_z|=2$.
+Using the same parameters as for the MHV
+amplitude and the one-loop normalisation $K$,
+the $\nu=2$ transform reproduces
+\nFourNmhvChecked{} further coefficients through
+four loops and \nFourNmhvFiveCount{} at five loops,
+including the finite angular terms, without an
+additional matching constant.
+The five-loop comparison uses an independent
+expansion of the published multi-Regge
+amplitude~\cite{CaronHuot:2019vjl}.
+The comparison excludes terms proportional
+to $\ln|v|$.
+The two angular transforms thus relate the
+leading nonanalytic terms through
+\begin{equation}
+ \dfrac{\M_2(\G)}{K}=\int_0^\infty d\tau\,e^{-\tau}C_1^{-1}
+\partial_\G\M_1(\G-\tau/2),
+\end{equation}
+%$\M_2(\G)/K=\int_0^\infty d\tau\,e^{-\tau}C_1^{-1} \partial_\G\M_1(\G-\tau/2)$,
+in agreement with the known multi-Regge
+helicity relation~\cite{Basso:2014bfkl,CaronHuot:2019vjl}.
+
+
+
+
+\textit{Three loops:}
+Provided the factorised description
+persists and the relative order $a_s^2$ boundary is at most
+quadratic in $X$, the two highest three-loop logarithmic
+powers are fixed in each angular component. The third is
+fixed if the quadratic boundary term vanishes.
+These conditions remain to be tested~\cite{SM}.
+
+Under both conditions, the relative boundary correction
+is $a_sr_0+a_s^2(r_0^{(3)}+r_1^{(3)}X)$, with $a_s$
+evaluated at $\mu_b$.
+Evolving with the two-loop cusp anomalous dimension
+$\gamma_{\rm cusp}(a_s)=4a_s+\Gamma_1a_s^2$,
+where $\Gamma_1=4[(67/9-2\zeta_2)C_A-20T_Fn_f/9]$,
+and including the running coupling, we obtain in
+minimal subtraction
+\begin{equation}
+\begin{aligned}
+\M_1^{(3)}&\supset C_1\Big[\tfrac85\DD^2\G^5+c_4\G^4+c_3^{(0)}\G^3\Big],\\
+\M_2^{(3)}&\supset K\Big[8\DD^2\G^4+(4c_4-16\DD^2)\G^3\\
+&\qquad+\big(3c_3^{(2)}-4\DD(3B+2\beta_0-6\DD)\big)\G^2\Big].
+\end{aligned}
+\label{eq:threeloop}
+\end{equation}
+Here
+$c_4=2\DD(B+\frac23\beta_0)$ and
+$c_3^{(\nu)}=\frac23B(B+\beta_0)-\frac13\DD\Gamma_1-\frac83\DD h-\frac43\DD r_0^{(\nu)}-\frac43\DD L_*(B+\beta_0+\DD L_*)$,
+with $r_0^{(\nu)}$, $h$ and $L_*$ as defined above.
+
+For gluon splittings with $T_F=\frac12$, the
+coefficients of the two highest powers are
+$\frac85C_A^2$ and
+$\frac{176}9C_A^2-\frac{32}9C_An_f$
+in $\M_1^{(3)}/C_1$, and $8C_A^2$ and
+$\frac{560}9C_A^2-\frac{128}9C_An_f$
+in $\M_2^{(3)}/K$.
+These coefficients are independent of the
+renormalisation scale and of conventional changes of the IR subtraction
+scheme. Table~\ref{tab:threeloop}
+(\hyperref[sec:endmatter]{End Matter})
+gives the third coefficient for $gg\to HH$.
+
+
+
+\textit{Conclusion:}
+The common DPS kernel and lower-loop subprocess amplitudes
+reproduce the leading nonanalytic terms in the equal-mass
+projections studied, including the single logarithm and
+finite angular term that require finite matching.
+The colour factor governing the normalised cubic coefficient
+and the Glauber phase changes sign between gluon and quark
+splittings. In planar $\mathcal N=4$ theory, the MHV
+parameters also reproduce selected NMHV coefficients
+through five loops in the multi-Regge overlap.
+The three-loop QCD predictions provide further tests
+of the kernel and the assumed boundary conditions.
+
+
+
+\begin{acknowledgments}
+I thank IFIC, University of Valencia, and Prof. Francisco Campanario for providing the computing resources used in this work.
+%
+Claude Opus 5.5 (Anthropic) and ChatGPT 6 (OpenAI) were used to carry out and check parts of the analytical and numerical calculations, develop and test the code, and draft and edit the manuscript.
+The author directed their use, checked the outputs and takes full responsibility for the content of this Letter.
+\end{acknowledgments}
+
+
+
+
+\textit{Data availability:}
+The scripts, numerical values of the amplitudes,
+results and validation tests are available in the
+arXiv source archive (\texttt{anc/}) and at
+\url{https://github.com/abhattacharya1992/two-loop-dps-prl},
+archived at \href{https://doi.org/10.5281/zenodo.24630401}{doi:10.5281/zenodo.24630401}.
+Re-evaluation from the original published two-loop
+amplitudes requires the external inputs listed in
+the repository README.
+
+
+\bibliography{references,sm}
+
+\section*{End Matter}\phantomsection\label{sec:endmatter}
+
+% The planar N = 4 table is input before its text: as a two-column float it can only go to the top of a
+% page, so defined here, on the page where the references end, it lands at the top of the next one.
+\input{tables/table_n4_letter.tex}
+%
+\textit{Appendix A: Transforms:}
+The Fourier transforms of the $\nu=0,2$ components
+of $X^n\Kt_0$ follow from the $n$th derivative of
+\begin{equation}
+\begin{aligned}
+\Phi_\nu(\alpha)&=\int\!\frac{d^2\bb}{2\pi}\frac{e^{i\boldsymbol p_T\cdot\bb+i\nu\phi_b}}{b^2}
+\Big(\frac{Q_*^2e^{-i\pi}b^2}{b_0^2}\Big)^{\!\alpha}\\
+&=\frac{i^\nu e^{i\nu\phi_q}}{2}\,e^{2(\gamma_E-\G)\alpha}\,
+\frac{\Gamma(\frac\nu2+\alpha)}{\Gamma(1+\frac\nu2-\alpha)}
+\end{aligned}
+\label{eq:Fm}
+\end{equation}
+at $\alpha=0$, after subtracting the $p_T$-independent
+pole for $\nu=0$, which corresponds to a contact
+term in impact parameter space.
+The isotropic transform produces one more power
+of $\G$ than the $\nu=2$ transform, which has no pole.
+
+
+
+\input{tables/table_threeloop_letter.tex}
+
+
+\textit{Appendix B: The boundary term from the regions:}
+We apply the method of regions~\cite{Beneke:1997zp}
+to the two-loop DPS term at leading power in $\lambda$.
+We use dimensional regularisation and a common
+rapidity regulator, with scaleless integrals set to
+zero in the adopted prescription. Collinear, soft
+and Glauber gluons have transverse momenta of order
+$p_T$ and resolve the separation $b$. Their transverse
+scale is $\mu_b$, while the hard-scale dependence
+enters via a regulated rapidity logarithm at
+this order~\cite{Chiu:2012ir}.
+
+An ultrasoft gluon has light-cone and transverse
+momentum components
+$\ell^+\sim\ell^-\sim|\boldsymbol\ell_\perp|
+\sim p_T^2/\sqrt{s}$.
+Since $|\boldsymbol\ell_\perp|b\ll1$,
+it does not resolve the transverse separation $b$.
+However, $p_1^+\ell^-$ and $p_2^-\ell^+$
+are of order $p_T^2$ and therefore contribute
+to the denominators of the nearly on-shell
+parton propagators.
+Denoting the dimensionful
+light-cone energy denominators of the two splittings
+by $\sigma_1$ and $\sigma_2$, their product scales as
+$\sigma_1\sigma_2\sim\mu_b^4s/(m_1^2m_2^2)$, or
+$\mu_b^4/Q_*^2$ for gluon splittings.
+An individual exchange between daughter partons
+contains a factor
+$\Gamma(\epsilon)^2\Gamma(1-\epsilon)
+(\sigma_1\sigma_2e^{i\pi}/\mu^2)^{-\epsilon}$,
+which can generate an $X^2$ boundary term.
+
+At leading eikonal power, colour conservation
+combines the daughter charges into their parent
+charge, $T_k+T_{\bar k}=T_{p_1}$, and similarly
+for the second splitting. With the same regulator
+for all attachments, the static daughter-daughter
+contribution $-2\pi^2$ cancels the parent-parent
+term $+2\pi^2$; mixed terms vanish~\cite{SM}.
+The Glauber phase is treated separately in Appendix C.
+
+For the calculated regions and overlap subtractions, the
+Laurent expansions have the form
+\begin{equation}
+ (\mu^2/\Lambda^2)^\epsilon (e_2/\epsilon^2+e_1/\epsilon+e_0).
+\end{equation}
+For the collinear, soft and Glauber contributions,
+$\Lambda=\mu_b$. Their hard-scale dependence enters
+through the rapidity logarithm
+$(g/\epsilon+g_1)\ln(Q_*^2e^{-i\pi}/\mu_b^2)$;
+the ultrasoft terms, with coefficients $e_n^{\rm us}$, use
+$\Lambda^2=\mu_b^4/(\kappa Q_*^2e^{-i\pi})$,
+with $\kappa$ independent of $b$.
+Independence of the IR poles from $b$, followed
+by subtraction, gives $r_2=e_2^{\rm us}/2$ and
+$r_1=g_1+e_1^{\rm us}+e_2^{\rm us}\ln\kappa$.
+The regulated ultrasoft cancellation gives
+$r_2=0$ and $r_1=g_1$ for the calculated terms.
+
+The calculated soft and collinear rapidity poles cancel.
+Their sum yields $2\DD$ times the Fourier
+transform of $1/\boldsymbol\ell^2$ in
+$2-2\epsilon$ dimensions at separation $b$,
+\begin{equation}
+\Big(\frac{\mu^2b^2}{b_0^2}\Big)^\epsilon e^{-\epsilon\gamma_E}\Gamma(-\epsilon)
+=\Big(\frac{\mu^2}{\mu_b^2}\Big)^\epsilon\Big(-\frac1\epsilon-\frac{\zeta_2}2\epsilon+\mathcal{O}(\epsilon^2)\Big).
+\label{eq:rapcoef}
+\end{equation}
+At $\mu=\mu_b$, the finite part vanishes,
+giving $g_1=r_1=0$ for the calculated terms.
+Multiplying Eq.~(\ref{eq:rapcoef}) by $-2\pi i\DD$
+gives the phase in Eq.~(\ref{eq:imK}).
+
+
+
+\textit{Appendix C: Glauber exchange:}
+In the rapidity-regulator and overlap-subtraction scheme
+of Ref.~\cite{Chiu:2012ir}, the phase in
+Eq.~(\ref{eq:imK}) arises from the Glauber region.
+For an exchange between a daughter parton from each
+incoming splitting, the off-shell propagators reduce
+at leading power to eikonal denominators with positive
+light-cone energy offsets $\sigma_1$ and $\sigma_2$.
+Integrating over the longitudinal components of the
+exchanged gluon gives
+\begin{equation}
+\frac{2\pi i}{\boldsymbol\ell^2+\sigma_1\sigma_2}\Big[\ln\frac{\boldsymbol\ell^2}{\sigma_1\sigma_2}-i\pi\Big],
+\label{eq:glauberpair}
+\end{equation}
+where the pole at $\ell^-=\sigma_1$ lies within the
+integration range and produces the $-i\pi$ term.
+The product of offsets scales as $\mu_b^4s/(m_1^2m_2^2)$,
+which is $\mu_b^4/Q_*^2$ for gluon splittings.
+%
+For this exchange integral, the soft and collinear rapidity
+poles cancel. The Glauber contribution contains equal terms
+from the product of delta functions and the correlated
+principal values. The homogeneous overlaps vanish after
+combining their UV and IR pieces in the stated prescription.
+The phase cancels for an incoming and an outgoing parton
+($\sigma_2<0$). The Supplemental Material derives the pole
+attachment sum with transverse recoil and its Fourier
+transform~\cite{SM}.
+
+\textit{Appendix D: Finite matching in planar $\mathcal N=4$ theory:}
+The region calculation in planar $\mathcal N=4$ theory,
+combined with the hard amplitudes and BDS-like
+normalisation, yields $\kappa_1=\zeta_2$, with
+deviations below \kappaOneReg{} for \nFourRegPairs{}
+pairs of splitting fractions in the four-dimensional
+helicity scheme. The $\mathcal N=4$ field content
+cancels the rational helicity-dependent term, giving
+identical finite matching coefficients for the two
+angular components. The Supplemental Material details
+the normalisation and analytic continuation to $2\to4$
+kinematics, including the phase in
+Eq.~(\ref{eq:imK}).
+
+%\input{tables/table_threeloop_letter.tex}
+
+\input{sm_nocite.tex}
+\end{document}

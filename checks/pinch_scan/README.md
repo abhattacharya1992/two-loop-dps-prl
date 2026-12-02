@@ -12,8 +12,8 @@ These files enumerate the stated graph family and checked pinch labellings.
 They do not establish completeness of all momentum regions, integrated
 factorisation, rapidity subtraction, or regulated Glauber overlaps.
 
-Run `make -C checks/prl_items test` from the repository root.
+Run `make -C checks/graph_checks test` from the repository root.
 
-The suite contains the power and class runners in `../prl_items/survey_modules/`
-and the shared kinematic binding in `../prl_items/scan_point.py`. The extra
+The suite contains the power and class runners in `../graph_checks/survey_modules/`
+and the shared kinematic binding in `../graph_checks/scan_point.py`. The extra
 `scalings.py` module supplies the class definitions; its bytes are unchanged.

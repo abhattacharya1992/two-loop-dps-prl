@@ -8,11 +8,11 @@ __pycache__/
 .DS_Store
 
 # Temporary PRL LaTeX files only
-/paper2/manuscript_prl/*.aux
-/paper2/manuscript_prl/*.blg
-/paper2/manuscript_prl/*.log
-/paper2/manuscript_prl/*.out
-/paper2/manuscript_prl/*Notes.bib
+/manuscript/*.aux
+/manuscript/*.blg
+/manuscript/*.log
+/manuscript/*.out
+/manuscript/*Notes.bib
 
 # Temporary repository-only derivation build files
 /derivations/*.aux
@@ -21,35 +21,34 @@ __pycache__/
 /derivations/*.toc
 
 # Generated plots: fit_windows.pdf is included in the Supplement; other plots are retained for reference
-/paper2/manuscript_prl/figures/fit_windows.pdf
-/paper2/manuscript_prl/figures/forward_approach.pdf
-/paper2/manuscript_prl/figures/zz_coefficients.pdf
+/manuscript/figures/fit_windows.pdf
+/manuscript/figures/forward_approach.pdf
+/manuscript/figures/zz_coefficients.pdf
 
 # Generated publication documents and upload package
-/paper2/manuscript_prl/letter.pdf
-/paper2/manuscript_prl/supplement.pdf
-/paper2/manuscript_prl/release/
+/manuscript/letter.pdf
+/manuscript/supplement.pdf
+/manuscript/release/
 
-# Temporary baseline-equivalence reports and logs
-/release-check/
 
 # Fig. 1 is built deterministically from its retained TikZ source.
-/paper2/manuscript_prl/figures/dps_diagram.pdf
+/manuscript/figures/dps_diagram.pdf
 
 # The PRL v2 publication files are generated from tracked source and data.
-/paper2/manuscript_prl/numbers.tex
-/paper2/manuscript_prl/sm.bib
-/paper2/manuscript_prl/letter_labels.tex
-/paper2/manuscript_prl/*.bbl
-/paper2/manuscript_prl/sm_nocite.tex
+/manuscript/numbers.tex
+/manuscript/sm.bib
+/manuscript/letter_labels.tex
+/manuscript/*.bbl
+/manuscript/sm_nocite.tex
 
-# Regenerated region-sector acceleration caches; the original bytes are in frozen v2 Git history.
-/paper2/r0/theory/secdec_cache_*.pkl
-/phase2-check/
+/calculations/r0/theory/secdec_cache_*.pkl
 
-# Optional historical size and runtime reports.
-/benchmark-results/
 
-# Independent compression research and separate upstream AA checkout.
-/compression-results/
 /ggAA-threshold/
+
+/validation/
+/manuscript/figures/three_process_comparison.pdf
+/manuscript/figures/zz_prediction.pdf
+
+# Generated analytical execution record
+/checks/analytic_regions/complementary/results/latest_reproduction.json

@@ -20,8 +20,8 @@ the chain once, with one backend per process:
 | `dps/provenance.py`, `tests/test_provenance.py` | actual input/source hashes, run parameters, runtime records, atomic writes and regressions for safe cache reuse |
 
 This package is `common/dps/` of the master folder, next to `common/aa_source/` (the published AA evaluator, whose
-evaluator it uses for gg → AA) and `paper2/` (whose `hh/` and `zz/` points it reads); it also runs
-inside `paper2/` or inside the task folder `L_unified_code_ggAA/` (`dps/layout.py` finds the files in
+evaluator it uses for gg → AA) and `calculations/` (whose `hh/` and `zz/` points it reads); it also runs
+inside `calculations/` or inside the task folder `L_unified_code_ggAA/` (`dps/layout.py` finds the files in
 each layout).
 
 The gg → HH and gg → ZZ points are those of `hh/` and `zz/`, evaluated by the scan drivers there

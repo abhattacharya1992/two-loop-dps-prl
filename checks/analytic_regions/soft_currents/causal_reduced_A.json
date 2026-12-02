@@ -1,0 +1,7 @@
+{
+  "cases": 96,
+  "strict_group_passes": 96,
+  "cases_with_coincident_opposite_sign_denominators": 0,
+  "cases_with_cross_term_sign_conflicts": 0,
+  "diagnostics": []
+}
