@@ -1,0 +1,59 @@
+name: Scientific and manuscript validation
+on:
+  push:
+    branches: [prl-release-candidate, main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env:
+      PYTHONHASHSEED: '0'
+      PYTHONDONTWRITEBYTECODE: '1'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: requirements-pinned.txt
+      - name: Install dependencies
+        run: |
+          python -m pip install -r requirements-pinned.txt
+          sudo apt-get update -qq
+          sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends make g++ pkg-config texlive-latex-base texlive-latex-recommended texlive-latex-extra texlive-pictures texlive-publishers texlive-science texlive-plain-generic texlive-fonts-recommended lmodern poppler-utils libginac-dev
+      - name: Record exact source and environment
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          mkdir -p validation
+          { git rev-parse HEAD; python --version; python -m pip freeze; pdflatex --version; bibtex --version; } > validation/environment.txt
+      - name: Reproduce amplitude comparisons
+        shell: bash
+        run: |
+          set -euo pipefail
+          python checks/virtual_interference/dps_virtual.py --repo . --out validation/amplitudes | tee validation/amplitude.log
+          python checks/virtual_interference/check_residuals.py validation/amplitudes | tee validation/residual.log
+          cmp checks/virtual_interference/data/residual_checks.csv validation/amplitudes/residual_checks.csv
+          cmp checks/virtual_interference/data/residual_numbers.tex validation/amplitudes/residual_numbers.tex
+      - name: Scientific tests, manuscripts and isolated arXiv source
+        shell: bash
+        run: |
+          set -euo pipefail
+          DPS_CHECK_OUTPUT="$GITHUB_WORKSPACE/validation/analytic" make reproduce PY=python |& tee validation/reproduce.log
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: publication-files
+          path: |
+            manuscript/letter.pdf
+            manuscript/supplement.pdf
+            manuscript/release/
+            manuscript/*.log
+            validation/
+          if-no-files-found: warn
