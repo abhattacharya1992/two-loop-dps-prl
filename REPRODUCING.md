@@ -24,7 +24,7 @@ make build PY=python
 make archive PY=python
 ```
 
-The analytical runner records its execution in a fresh output directory. Set `DPS_CHECK_OUTPUT` to a new absolute directory to retain results at a specified location. The symbolic tensor calculations can take substantially longer than the stored-data tests. The runner does not turn a timeout or an unsuccessful check into a pass. See `checks/analytic_regions/README.md`.
+The analytical runner records its execution in a fresh output directory. Set `DPS_CHECK_OUTPUT` to a new absolute directory to retain results at a specified location. The symbolic tensor calculations can take substantially longer than the stored-data tests. The runner does not turn a timeout or an unsuccessful check into a pass. On slower systems the scalar diagnostic (`diagnostic/derive_open.py`, 600 s) or the complementary suite (10,800 s) may exceed its wall-clock limit. Inspect the saved logs and rerun in the reference environment rather than interpreting a timeout as an identity failure or a successful check. The final scientific snapshot completed all seven analytical groups in the [public reference run](https://github.com/abhattacharya1992/two-loop-dps-prl/actions/runs/47006136503). See `checks/analytic_regions/README.md`.
 
 The fit-free amplitude comparisons are reproduced separately with:
 
