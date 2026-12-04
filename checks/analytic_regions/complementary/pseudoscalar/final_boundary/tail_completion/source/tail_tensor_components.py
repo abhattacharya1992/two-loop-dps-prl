@@ -85,10 +85,13 @@ def calc(N=5,source=23):
   if name=='H23':nums[name]=contract({k:trunc(val) for k,val in H.items()})
  den={name:dot(a,a) for name,a in [('p',p),('ell',ell),('k',k),('m',m),('n',n),('S12',add(p,ell)),('S23',Q23),('S31',add(k,p)),('H23',H23),('H31',H31)]}
  n=nums['H23']
- n2=sum((c*s.prod(s.Symbol(str(var))**mon[j] for j,var in enumerate((la,v,UU,ZZ,XX,hh,yy,Kx,Ky,Kh,Lx,Ly,Lh,Qx,Qy,Qh)) if j>0) for mon,c in n.items() if mon[0]==2),s.S.Zero)
- return {'dimension':N,'source':source,'numerator_lambda2':str(s.factor(n2)),
-  'coordinate_coefficients':{str(z):str(s.factor(s.diff(n2,s.Symbol(z)))) for z in ('U','Z','chi')},
-  'constant_term':str(s.factor(n2.subs({s.Symbol('U'):0,s.Symbol('Z'):0,s.Symbol('chi'):0}))),
+ # Extract lambda^2 directly in the exact sparse polynomial ring.
+ n2=rr.from_dict({(0,*mon[1:]):c for mon,c in n.items() if mon[0]==2}).as_expr()
+ # Keep an exact polynomial representation; avoid multivariate factorisation
+ # of the large generic-probe numerator. Downstream comparisons expand it.
+ return {'dimension':N,'source':source,'numerator_lambda2':str(n2),
+  'coordinate_coefficients':{str(z):str(s.factor_terms(s.diff(n2,s.Symbol(z)))) for z in ('U','Z','chi')},
+  'constant_term':str(n2.subs({s.Symbol('U'):0,s.Symbol('Z'):0,s.Symbol('chi'):0})),
   'linearity_check':str(s.expand(n2-sum(s.Symbol(z)*s.diff(n2,s.Symbol(z)) for z in ('U','Z','chi'))-n2.subs({s.Symbol('U'):0,s.Symbol('Z'):0,s.Symbol('chi'):0}))),
   'data':{k:str(z) for k,z in DATA.items()},'truncation':'Exact numerator polynomial truncation at lambda^2 after tensor products; no propagator expansion or archived output.'}
 def main():
